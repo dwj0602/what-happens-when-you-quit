@@ -101,7 +101,7 @@ statistic, a timeline step or a quote.
 {"episode": 1, "slug": "smoking", "topic": "Smoking",
  "title": "What Happens When You Quit Smoking", "next_topic": "Caffeine",
  "short_kicker": "WHAT HAPPENS WHEN YOU QUIT SMOKING",
- "highlight": ["half"], "voice": "af_bella", "speed": 1.0,
+ "highlight": ["half"], "voice": "af_bella", "speed": 0.96,
  "thumb": {"left": ["c1", 5.0], "right": ["c8", 6.0], "word": "DAY BY DAY", "left_label": "DAY 1", "right_label": "YEAR 1"},
  "shorts": ["c3", "c6"],
  "scenes": [
@@ -132,7 +132,7 @@ calm, encouraging narrator; honest about the hard days. Short lines, one idea pe
   question (which day would be hardest for you?), and the tease for tomorrow's topic.
 - Line = `["what the voice says", "caption"]`: numbers spelled out in the voice text, digits in the caption.
 - `fact` + `fact_at` on 3-5 chapters, under 60 characters, each with its source in meta.json.
-- Runtime target **5-7 minutes**. Voice `af_bella`, speed 1.0, every video (the channel's voice).
+- Runtime target **5-7 minutes**. Voice `af_bella`, speed 0.96, every video (the channel's voice).
 
 **Engagement rules.** "Entertaining" on this channel means surprising, relatable and hopeful. The content rules win
 over every rule here.

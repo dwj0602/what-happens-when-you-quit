@@ -741,5 +741,5 @@ def pose_breathe(t, k=1.0):
     return dict(larm=12 + 10 * s * k, larm2=8 + 6 * s * k, rarm=-12 - 10 * s * k, rarm2=-8 - 6 * s * k)
 
 
-POSE_ARMS_UP = dict(larm=160, larm2=170, rarm=-160, rarm2=-170)
+POSE_ARMS_UP = dict(larm=-150, larm2=-165, rarm=150, rarm2=165)
 POSE_HEAD_DOWN = dict(larm=-10, larm2=-30, rarm=10, rarm2=30)
