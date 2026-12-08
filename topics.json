@@ -1,0 +1,128 @@
+[
+ {
+  "slug": "smoking",
+  "topic": "Smoking",
+  "angle": "last cigarette -> 20 minutes -> 12 hours -> days 1-3 (withdrawal peaks) -> weeks 2-4 -> months 1-12 -> year 1 -> years 10-15, on the CDC / 2020 Surgeon General timeline; cravings and what helps; how many succeed",
+  "why": "New Year 'quit season': health groups (American Lung Association 'Kick the Nic', Truth Initiative) push quitting in late December and most people who smoke want to quit. Also the format's biggest search.",
+  "status": "todo"
+ },
+ {
+  "slug": "caffeine",
+  "topic": "Caffeine",
+  "angle": "last cup -> 12-24 hours (withdrawal headache) -> days 1-2 (peak) -> day 9 (most symptoms gone) -> week 2-4: sleep, energy without the crash, money; research on caffeine withdrawal (Johns Hopkins), FDA daily limit context. No brands, no diet talk",
+  "status": "todo"
+ },
+ {
+  "slug": "social-media",
+  "topic": "Social Media",
+  "angle": "day 1 phantom checks -> week 1 -> weeks 2-3 (studies that limited or paused social media: mood, loneliness, sleep) -> month 1-3: attention, time back; no app names",
+  "why": "Dec 10 is one year since Australia's under-16 social media ban took effect; people are discussing what happens when you log off.",
+  "best_window": ["12-10", "12-12"],
+  "status": "todo"
+ },
+ {
+  "slug": "vaping",
+  "topic": "Vaping",
+  "angle": "last puff -> hours (heart rate, blood pressure) -> days 1-3 nicotine withdrawal peak -> weeks 2-4 -> month 3 -> year 1; how vaping nicotine compares with cigarettes; quit support that works (CDC, Truth Initiative, FDA). No device brands",
+  "status": "todo"
+ },
+ {
+  "slug": "phone-in-bed",
+  "topic": "Using Your Phone in Bed",
+  "angle": "night 1 -> week 1 -> week 2-4: falling asleep faster, melatonin, sleep quality, morning mood; research from sleep medicine (AASM, NIH, sleep studies)",
+  "status": "todo"
+ },
+ {
+  "slug": "energy-drinks",
+  "topic": "Energy Drinks",
+  "angle": "last can -> day 1-2 withdrawal -> week 1 heart rate and sleep -> week 2-4 steady energy -> money; caffeine amounts vs FDA guidance; no brands, no sugar or diet talk",
+  "status": "todo"
+ },
+ {
+  "slug": "weed",
+  "topic": "Weed",
+  "angle": "day 1 -> days 2-6 (cannabis withdrawal peak: sleep, vivid dreams, irritability) -> weeks 2-3 -> month 1: memory and focus, money; NIDA and published studies. Neutral, no how-to",
+  "status": "todo"
+ },
+ {
+  "slug": "nail-biting",
+  "topic": "Biting Your Nails",
+  "angle": "day 1 -> week 1 -> month 1 -> month 6: how fast nails really grow (dermatology sources), skin heals, fewer germs from hands to mouth, habit-reversal tricks that research supports. Light and fun",
+  "status": "todo"
+ },
+ {
+  "slug": "nicotine-pouches",
+  "topic": "Nicotine Pouches",
+  "angle": "last pouch -> hours -> days 1-3 nicotine withdrawal -> weeks 2-4 -> month 3: gums and mouth, heart rate, money; FDA and dental research. No brands",
+  "status": "todo"
+ },
+ {
+  "slug": "gambling",
+  "topic": "Gambling",
+  "angle": "day 1 urges -> week 1 -> month 1 -> month 6 -> year 1: the brain's reward system, sleep, money and debt recovery, relationships; WHO / NCPG research; 1-800-GAMBLER in the description. No sites or apps named",
+  "status": "todo"
+ },
+ {
+  "slug": "snooze",
+  "topic": "Hitting Snooze",
+  "angle": "morning 1 -> week 1 -> week 2-4: sleep inertia, fragmented sleep, consistent wake times and the body clock; sleep research",
+  "status": "todo"
+ },
+ {
+  "slug": "video-games",
+  "topic": "Video Games",
+  "angle": "for heavy gamers: day 1 -> week 1 -> month 1: time back, sleep, focus; WHO gaming disorder facts and abstinence studies; balanced (games aren't bad), no titles named",
+  "status": "todo"
+ },
+ {
+  "slug": "chewing-tobacco",
+  "topic": "Chewing Tobacco",
+  "angle": "last dip -> hours -> days 1-3 withdrawal -> weeks 2-4 -> months: mouth and gums, heart, cancer risk over years (NCI, CDC, ADA). Nothing graphic, no brands",
+  "status": "todo"
+ },
+ {
+  "slug": "knuckle-cracking",
+  "topic": "Cracking Your Knuckles",
+  "angle": "myth-busting timeline: what the pop really is (gas in joint fluid), the doctor who cracked only one hand for 60 years, what studies found about arthritis; light and fun",
+  "status": "todo"
+ },
+ {
+  "slug": "all-nighters",
+  "topic": "Pulling All-Nighters",
+  "angle": "after the last all-nighter: night 1 recovery sleep -> week 1 -> month 1: memory, mood, reaction time, immune system; CDC / NIH sleep research",
+  "status": "todo"
+ },
+ {
+  "slug": "alcohol",
+  "topic": "Drinking",
+  "angle": "last drink -> day 1-3 (safety note: heavy daily drinkers need a doctor) -> week 1 sleep -> weeks 2-4 -> month 1 (blood pressure, liver, mood) -> year 1; NIAAA, CDC, peer-reviewed studies; SAMHSA helpline. Safety note mandatory",
+  "why": "Dry January starts Jan 1: publish in the last week of December when people search for it.",
+  "best_window": ["12-26", "01-03"],
+  "status": "todo"
+ },
+ {
+  "slug": "hookah",
+  "topic": "Hookah",
+  "angle": "one session vs cigarettes (CDC/FDA facts on smoke and carbon monoxide) -> what changes in the days, weeks and months after quitting; no brands, nothing glamorous",
+  "status": "todo"
+ },
+ {
+  "slug": "smoking-after-20-years",
+  "topic": "Smoking After 20 Years",
+  "angle": "follow-up to video 1: is it ever too late? Life-years gained by the age you quit (large cohort studies), what still recovers after decades, real odds",
+  "status": "todo"
+ },
+ {
+  "slug": "phone-for-a-week",
+  "topic": "Your Phone for a Week",
+  "angle": "day 1 to day 7 without a smartphone: phantom vibrations, boredom, attention, sleep, conversations; published digital-detox studies; honest about what doesn't change",
+  "status": "todo"
+ },
+ {
+  "slug": "drinking-30-days",
+  "topic": "Drinking for 30 Days",
+  "angle": "follow-up for Dry January: day 1 -> week 1 -> week 2 -> week 4, studies of month-long breaks (sleep, blood pressure, mood, drinking less afterwards). Safety note mandatory",
+  "best_window": ["01-08", "01-25"],
+  "status": "todo"
+ }
+]
