@@ -4,7 +4,8 @@
   "topic": "Smoking",
   "angle": "last cigarette -> 20 minutes -> 12 hours -> days 1-3 (withdrawal peaks) -> weeks 2-4 -> months 1-12 -> year 1 -> years 10-15, on the CDC / 2020 Surgeon General timeline; cravings and what helps; how many succeed",
   "why": "New Year 'quit season': health groups (American Lung Association 'Kick the Nic', Truth Initiative) push quitting in late December and most people who smoke want to quit. Also the format's biggest search.",
-  "status": "todo"
+  "status": "done",
+  "episode": 1
  },
  {
   "slug": "caffeine",
@@ -17,7 +18,10 @@
   "topic": "Social Media",
   "angle": "day 1 phantom checks -> week 1 -> weeks 2-3 (studies that limited or paused social media: mood, loneliness, sleep) -> month 1-3: attention, time back; no app names",
   "why": "Dec 10 is one year since Australia's under-16 social media ban took effect; people are discussing what happens when you log off.",
-  "best_window": ["12-10", "12-12"],
+  "best_window": [
+   "12-10",
+   "12-12"
+  ],
   "status": "todo"
  },
  {
@@ -97,7 +101,10 @@
   "topic": "Drinking",
   "angle": "last drink -> day 1-3 (safety note: heavy daily drinkers need a doctor) -> week 1 sleep -> weeks 2-4 -> month 1 (blood pressure, liver, mood) -> year 1; NIAAA, CDC, peer-reviewed studies; SAMHSA helpline. Safety note mandatory",
   "why": "Dry January starts Jan 1: publish in the last week of December when people search for it.",
-  "best_window": ["12-26", "01-03"],
+  "best_window": [
+   "12-26",
+   "01-03"
+  ],
   "status": "todo"
  },
  {
@@ -122,7 +129,10 @@
   "slug": "drinking-30-days",
   "topic": "Drinking for 30 Days",
   "angle": "follow-up for Dry January: day 1 -> week 1 -> week 2 -> week 4, studies of month-long breaks (sleep, blood pressure, mood, drinking less afterwards). Safety note mandatory",
-  "best_window": ["01-08", "01-25"],
+  "best_window": [
+   "01-08",
+   "01-25"
+  ],
   "status": "todo"
  }
 ]

@@ -1,0 +1,404 @@
+{
+ "episode": 1,
+ "slug": "smoking",
+ "topic": "Smoking",
+ "title": "What Happens When You Quit Smoking (Day by Day)",
+ "next_topic": "Caffeine",
+ "short_kicker": "WHAT HAPPENS WHEN YOU QUIT SMOKING",
+ "highlight": [
+  "half",
+  "Half",
+  "zero",
+  "hardest",
+  "Less",
+  "Sharply",
+  "normal"
+ ],
+ "voice": "af_bella",
+ "speed": 0.96,
+ "thumb": {
+  "left": [
+   "c3",
+   2.6
+  ],
+  "right": [
+   "c7",
+   14.5
+  ],
+  "word": "IT GETS EASIER",
+  "left_label": "HARDEST",
+  "right_label": "PAYOFF"
+ },
+ "shorts": [
+  "c3",
+  "c8"
+ ],
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Twenty minutes after your last cigarette, your body starts to change.",
+     "20 minutes after your last cigarette, your body starts to change."
+    ],
+    [
+     "Not in a year. Today."
+    ],
+    [
+     "We'll follow it from the first hour to fifteen years.",
+     "We'll follow it from the first hour to 15 years."
+    ],
+    [
+     "One of those days is harder than all the others."
+    ],
+    [
+     "And at the end, one number makes it all worth it."
+    ],
+    [
+     "This is what happens when you quit, day by day."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "20 MINUTES",
+   "name": "Your Heart Slows Down",
+   "fact": "Heart rate and blood pressure drop in 20 min (WHO)",
+   "fact_at": 1,
+   "lines": [
+    [
+     "Your last cigarette is out. Your heart is already slowing down."
+    ],
+    [
+     "Within twenty minutes, your heart rate drops.",
+     "Within 20 minutes, your heart rate drops."
+    ],
+    [
+     "Your blood pressure starts coming down too."
+    ],
+    [
+     "You don't feel it. No fireworks. No reward."
+    ],
+    [
+     "You're just standing in your kitchen, a little restless."
+    ],
+    [
+     "You check the time. Only twenty minutes? It feels like an hour.",
+     "You check the time. Only 20 minutes? It feels like an hour."
+    ],
+    [
+     "But inside, the repair work has quietly begun."
+    ],
+    [
+     "Enjoy it. Because in an hour or two, something else wakes up."
+    ],
+    [
+     "The first craving."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "24 HOURS",
+   "name": "Nicotine Hits Zero",
+   "fact": "Nicotine in your blood drops to zero in 24 hours (CDC)",
+   "fact_at": 0,
+   "lines": [
+    [
+     "One day in, the nicotine in your blood hits zero."
+    ],
+    [
+     "And that empty space is exactly what your brain notices."
+    ],
+    [
+     "Cravings come in waves. Your hands don't know what to do."
+    ],
+    [
+     "Meanwhile, something else is leaving your body."
+    ],
+    [
+     "Carbon monoxide. The same gas that comes out of a car's exhaust."
+    ],
+    [
+     "It sticks to your red blood cells, in the place where oxygen should be."
+    ],
+    [
+     "Within a few days, your carbon monoxide level is back to normal."
+    ],
+    [
+     "More room for oxygen, in every cell that needs it."
+    ],
+    [
+     "But the next forty-eight hours are the real test.",
+     "But the next 48 hours are the real test."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 3",
+   "name": "The Hardest Day",
+   "fact": "Withdrawal peaks in the first 3 days (NCI)",
+   "fact_at": 1,
+   "lines": [
+    [
+     "Day three. For most people, this is the hardest day.",
+     "Day 3. For most people, this is the hardest day."
+    ],
+    [
+     "Withdrawal is usually worst in the first week, peaking in the first three days.",
+     "Withdrawal is usually worst in the first week, peaking in the first 3 days."
+    ],
+    [
+     "You're irritable. You can't focus. Sleep is rough."
+    ],
+    [
+     "Everything reminds you. Your coffee. Your car. The end of a meal."
+    ],
+    [
+     "Then a big craving hits."
+    ],
+    [
+     "What do you actually do?"
+    ],
+    [
+     "Take ten slow breaths. In through your nose, out through your mouth.",
+     "Take 10 slow breaths. In through your nose, out through your mouth."
+    ],
+    [
+     "Drink some water. Go for a walk. Text someone."
+    ],
+    [
+     "And remind yourself: the moment will pass."
+    ],
+    [
+     "It does. And every day after this gets a little easier."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "WEEK 2",
+   "name": "Food Tastes Like Food",
+   "fact": "Tongue-tip taste was back in about 2 weeks (study)",
+   "fact_at": 1,
+   "lines": [
+    [
+     "Two weeks in, your food starts tasting different.",
+     "2 weeks in, your food starts tasting different."
+    ],
+    [
+     "In one study, taste at the tip of the tongue was back to normal in about two weeks.",
+     "In one study, taste at the tip of the tongue was back to normal in about 2 weeks."
+    ],
+    [
+     "Other parts of the tongue took longer. But it comes back."
+    ],
+    [
+     "Your blood is flowing better, too."
+    ],
+    [
+     "Somewhere between week two and month three, your lung function goes up.",
+     "Somewhere between week 2 and month 3, your lung function goes up."
+    ],
+    [
+     "Climbing the stairs might feel a little easier."
+    ],
+    [
+     "Your cravings are still there. But they're farther apart."
+    ],
+    [
+     "And next comes a surprise most people don't expect."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "MONTH 1",
+   "name": "Calmer, Not Crankier",
+   "fact": "Quitting is linked to less anxiety and stress (Cochrane)",
+   "fact_at": 5,
+   "lines": [
+    [
+     "One month in, the withdrawal is fading.",
+     "1 month in, the withdrawal is fading."
+    ],
+    [
+     "On average, symptoms last three to four weeks. For some people, a bit longer.",
+     "On average, symptoms last 3 to 4 weeks. For some people, a bit longer."
+    ],
+    [
+     "Now, the surprise."
+    ],
+    [
+     "Lots of people smoke to feel calm."
+    ],
+    [
+     "So they expect quitting to make them more stressed."
+    ],
+    [
+     "But a big review of studies, with thousands of people, found the opposite."
+    ],
+    [
+     "People who quit ended up with less anxiety, depression and stress than people who kept smoking."
+    ],
+    [
+     "Not more. Less."
+    ],
+    [
+     "Your wallet notices too: about three hundred dollars a month, at a pack a day.",
+     "Your wallet notices too: about $300 a month, at a pack a day."
+    ],
+    [
+     "You're halfway. And the biggest change on this timeline is still years away."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "MONTHS 1-12",
+   "name": "You Can Breathe",
+   "fact": "Coughing and shortness of breath decrease (CDC)",
+   "fact_at": 1,
+   "lines": [
+    [
+     "Somewhere in the first year, your cough starts to fade."
+    ],
+    [
+     "Between month one and month twelve, coughing and shortness of breath decrease.",
+     "Between month 1 and month 12, coughing and shortness of breath decrease."
+    ],
+    [
+     "Breathing takes less effort."
+    ],
+    [
+     "You laugh without coughing at the end."
+    ],
+    [
+     "You run for the bus, and you can still talk when you get there."
+    ],
+    [
+     "One day you realize you haven't thought about smoking all morning."
+    ],
+    [
+     "Your clothes, your car, your hair. None of it smells like smoke."
+    ],
+    [
+     "But the biggest news for your heart comes around year one."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "YEAR 1",
+   "name": "Heart Attack Risk Drops",
+   "fact": "Heart attack risk drops sharply in 1-2 years (CDC)",
+   "fact_at": 0,
+   "lines": [
+    [
+     "One to two years in, your heart attack risk drops sharply.",
+     "1 to 2 years in, your heart attack risk drops sharply."
+    ],
+    [
+     "Not a little. Sharply."
+    ],
+    [
+     "No more carbon monoxide. No more nicotine. Every single day."
+    ],
+    [
+     "Your one-year anniversary. Some people celebrate it like a birthday."
+    ],
+    [
+     "Now, a guess. How much money have you kept this year?"
+    ],
+    [
+     "Guess."
+    ],
+    [
+     "At a pack a day, about three thousand seven hundred dollars.",
+     "At a pack a day, about $3,700."
+    ],
+    [
+     "That's a vacation. Or a real emergency fund."
+    ],
+    [
+     "But the number that matters most isn't money."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "YEAR 10",
+   "name": "Years of Life Back",
+   "fact": "Extra lung cancer risk halves after 10-15 years (CDC)",
+   "fact_at": 0,
+   "lines": [
+    [
+     "Ten to fifteen years in, your extra lung cancer risk drops by half.",
+     "10 to 15 years in, your extra lung cancer risk drops by half."
+    ],
+    [
+     "Think about that. Half."
+    ],
+    [
+     "Your risk of stroke has been falling for years."
+    ],
+    [
+     "At fifteen years, your heart disease risk is close to someone who never smoked.",
+     "At 15 years, your heart disease risk is close to someone who never smoked."
+    ],
+    [
+     "Which brings us to the number we promised."
+    ],
+    [
+     "Quitting can add as much as ten years to your life.",
+     "Quitting can add as much as 10 years to your life."
+    ],
+    [
+     "More birthdays. More mornings. More time with the people you love."
+    ],
+    [
+     "And it's never too late. Even quitting in your sixties gives you years back.",
+     "And it's never too late. Even quitting in your 60s gives you years back."
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 99,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Each year, fewer than one in ten people who smoke manage to quit.",
+     "Each year, fewer than 1 in 10 people who smoke manage to quit."
+    ],
+    [
+     "So if it takes you more than one try, that's normal. Keep going."
+    ],
+    [
+     "Talk to a doctor or pharmacist. Counseling and medicine together give you the best chance."
+    ],
+    [
+     "Which day would be the hardest for you? Tell me in the comments."
+    ],
+    [
+     "Tomorrow: what happens when you quit caffeine. Subscribe, and I'll see you there."
+    ]
+   ]
+  }
+ ]
+}
