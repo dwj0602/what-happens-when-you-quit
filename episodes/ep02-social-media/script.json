@@ -1,0 +1,385 @@
+{
+ "episode": 2,
+ "slug": "social-media",
+ "topic": "Social Media",
+ "title": "What Happens When You Quit Social Media for 30 Days",
+ "next_topic": "Caffeine",
+ "short_kicker": "WHAT HAPPENS WHEN YOU QUIT SOCIAL MEDIA",
+ "highlight": [
+  "less",
+  "Less",
+  "lonely",
+  "better",
+  "quarter",
+  "slip"
+ ],
+ "voice": "af_bella",
+ "speed": 0.96,
+ "thumb": {
+  "left": [
+   "c1",
+   1.6
+  ],
+  "right": [
+   "c6",
+   3.2
+  ],
+  "word": "AN HOUR BACK",
+  "left_label": "DAY 1",
+  "right_label": "DAY 30"
+ },
+ "shorts": [
+  "c7",
+  "c5"
+ ],
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "One week without social media can lift your mood."
+    ],
+    [
+     "Not just a feeling. Scientists measured it."
+    ],
+    [
+     "We'll follow it from the first hour to day thirty.",
+     "We'll follow it from the first hour to day 30."
+    ],
+    [
+     "Some days are harder than you'd think."
+    ],
+    [
+     "And the biggest surprise comes after you go back."
+    ],
+    [
+     "This is what happens when you quit, day by day."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "HOUR 1",
+   "name": "Your Thumb Remembers",
+   "fact": "Before the break: about 8 hours a week on it (study)",
+   "fact_at": 5,
+   "lines": [
+    [
+     "One hour in, your thumb reaches for an app that's gone."
+    ],
+    [
+     "You didn't decide to. It's pure habit."
+    ],
+    [
+     "You check the time. Then the weather. Then the time again."
+    ],
+    [
+     "Now, a guess. How much time a week did people in one study spend on social media?"
+    ],
+    [
+     "Guess."
+    ],
+    [
+     "About eight hours. Every week.",
+     "About 8 hours. Every week."
+    ],
+    [
+     "That's a full workday, spent scrolling."
+    ],
+    [
+     "No wonder your day suddenly feels so empty."
+    ],
+    [
+     "And tonight, that empty feeling gets a name."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 1",
+   "name": "Bored. Really Bored.",
+   "fact": "Craving and boredom rose during a week off (study)",
+   "fact_at": 1,
+   "lines": [
+    [
+     "Day one. The boredom hits harder than you expected.",
+     "Day 1. The boredom hits harder than you expected."
+    ],
+    [
+     "In one study, during a week off social media, cravings and boredom both went up."
+    ],
+    [
+     "Waiting in line has never felt this long."
+    ],
+    [
+     "People also felt pressure to go back, as if friends expected them online."
+    ],
+    [
+     "What if someone posts something, and you miss it?"
+    ],
+    [
+     "That's the fear of missing out. It's real, and it's normal."
+    ],
+    [
+     "Your hands want something to do. Your brain wants something new."
+    ],
+    [
+     "But the real test comes when a craving hits."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 3",
+   "name": "The Slip",
+   "fact": "Almost 60% slipped at least once in a week (study)",
+   "fact_at": 1,
+   "lines": [
+    [
+     "Day three. You open the app, just to check one thing.",
+     "Day 3. You open the app, just to check one thing."
+    ],
+    [
+     "In one study, almost six in ten people slipped at least once.",
+     "In one study, almost 6 in 10 people slipped at least once."
+    ],
+    [
+     "So if you slip, you're completely normal."
+    ],
+    [
+     "On average, a slip lasted about three minutes. Then the app closed again.",
+     "On average, a slip lasted about 3 minutes. Then the app closed again."
+    ],
+    [
+     "Then a real craving hits. You're bored, and alone with your phone."
+    ],
+    [
+     "What do you do?"
+    ],
+    [
+     "Turn off notifications, so nothing pulls you back in."
+    ],
+    [
+     "Move the apps off your home screen, or log out."
+    ],
+    [
+     "Then text a friend, or go for a walk."
+    ],
+    [
+     "Keep going. Because day seven is where it starts to pay off.",
+     "Keep going. Because day 7 is where it starts to pay off."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 7",
+   "name": "Your Mood Lifts",
+   "fact": "1 week off: better well-being, less anxiety (trial)",
+   "fact_at": 2,
+   "lines": [
+    [
+     "After seven days off social media, people felt measurably better.",
+     "After 7 days off social media, people felt measurably better."
+    ],
+    [
+     "In a trial, some adults stopped for a week. Others kept scrolling."
+    ],
+    [
+     "The ones who stopped had better well-being, and fewer symptoms of anxiety and depression."
+    ],
+    [
+     "Their social media time? Twenty-one minutes, for the whole week.",
+     "Their social media time? 21 minutes, for the whole week."
+    ],
+    [
+     "Down from hours. That time had to go somewhere."
+    ],
+    [
+     "A book. A longer walk. An actual conversation."
+    ],
+    [
+     "You're halfway. And the most surprising change comes after the break ends."
+    ],
+    [
+     "But tonight, something changes in bed."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "NIGHT 7",
+   "name": "Sleep Gets Easier",
+   "fact": "1 week off: insomnia symptoms down about 15% (2025 study)",
+   "fact_at": 1,
+   "lines": [
+    [
+     "By night seven, falling asleep can get easier.",
+     "By night 7, falling asleep can get easier."
+    ],
+    [
+     "In a recent study of young adults, insomnia symptoms dropped by about fifteen percent.",
+     "In a recent study of young adults, insomnia symptoms dropped by about 15%."
+    ],
+    [
+     "No glow on your face at midnight. Just a dark, quiet room."
+    ],
+    [
+     "Depression symptoms in that study fell by about a quarter."
+    ],
+    [
+     "Here's the strange part. Their total screen time barely changed."
+    ],
+    [
+     "They were still on their phones. Just not on social media."
+    ],
+    [
+     "And results varied a lot. For some people, nothing changed."
+    ],
+    [
+     "But week three brings a change that sounds backwards.",
+     "But week 3 brings a change that sounds backwards."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "WEEK 3",
+   "name": "Less Lonely, Not More",
+   "fact": "30 min a day for 3 weeks: less lonely (UPenn study)",
+   "fact_at": 2,
+   "lines": [
+    [
+     "Three weeks in, you might feel less lonely. Not more.",
+     "3 weeks in, you might feel less lonely. Not more."
+    ],
+    [
+     "In a study at a US university, students cut social media to thirty minutes a day.",
+     "In a study at a US university, students cut social media to 30 minutes a day."
+    ],
+    [
+     "By the end, they felt less lonely and less depressed."
+    ],
+    [
+     "Especially the people who felt worst at the start."
+    ],
+    [
+     "The lead researcher called it a little ironic: less social media, less lonely."
+    ],
+    [
+     "You call a friend instead of watching their life through a screen."
+    ],
+    [
+     "And that was just cutting back, not even quitting."
+    ],
+    [
+     "By week four, you find something you thought you'd lost.",
+     "By week 4, you find something you thought you'd lost."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "WEEK 4",
+   "name": "An Hour a Day, Back",
+   "fact": "4 weeks off freed about 60 minutes a day (study)",
+   "fact_at": 0,
+   "lines": [
+    [
+     "Four weeks off, and you get about an hour a day back.",
+     "4 weeks off, and you get about 1 hour a day back."
+    ],
+    [
+     "That's from a big US experiment. People switched off their account for four weeks.",
+     "That's from a big US experiment. People switched off their account for 4 weeks."
+    ],
+    [
+     "So what did they do with that hour?"
+    ],
+    [
+     "They spent more time with friends and family, offline."
+    ],
+    [
+     "And, honestly, more time watching TV."
+    ],
+    [
+     "Their well-being went up too. A small change, but a real one."
+    ],
+    [
+     "One person put it simply: I realized how much time I was wasting.",
+     "One person put it simply: \"I realized how much time I was wasting.\""
+    ],
+    [
+     "But the biggest surprise came after the month was over."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "AFTER DAY 30",
+   "name": "You Use It Less",
+   "fact": "After the break, use stayed lower for weeks (study)",
+   "fact_at": 2,
+   "lines": [
+    [
+     "After the month, most people went back. But they used it less.",
+     "After the month, most people went back. But they used it less."
+    ],
+    [
+     "Nobody told them to cut down. They just did."
+    ],
+    [
+     "Weeks later, they still used it less than people who never took the break."
+    ],
+    [
+     "And in another study, there was no big binge when the break ended."
+    ],
+    [
+     "A break doesn't just pause the habit. It can reset it."
+    ],
+    [
+     "To be honest, not every study finds a big change."
+    ],
+    [
+     "And for some people, social media is how they stay close to friends."
+    ],
+    [
+     "But now you know what's on the other side of the scroll."
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 99,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "A rough first few days. Then better sleep, a better mood, and an hour back."
+    ],
+    [
+     "If your mood stays low, or cutting back feels impossible, talk to a doctor."
+    ],
+    [
+     "Which day would be the hardest for you? Tell me in the comments."
+    ],
+    [
+     "Tomorrow: what happens when you quit caffeine. Subscribe, and I'll see you there."
+    ]
+   ]
+  }
+ ]
+}
