@@ -1,0 +1,411 @@
+{
+ "episode": 3,
+ "slug": "caffeine",
+ "topic": "Caffeine",
+ "title": "What Happens When You Quit Caffeine (Day by Day)",
+ "next_topic": "Vaping",
+ "short_kicker": "WHAT HAPPENS WHEN YOU QUIT CAFFEINE",
+ "highlight": [
+  "half",
+  "Half",
+  "normal",
+  "hardest",
+  "peaks",
+  "slowly",
+  "choice",
+  "zero",
+  "notice",
+  "jitters"
+ ],
+ "voice": "af_bella",
+ "speed": 0.96,
+ "thumb": {
+  "left": [
+   "c2",
+   3.0
+  ],
+  "right": [
+   "c6",
+   3.0
+  ],
+  "word": "REAL ENERGY",
+  "left_label": "DAY 1",
+  "right_label": "DAY 9"
+ },
+ "shorts": [
+  "c6",
+  "c5"
+ ],
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Your morning coffee may not make you more alert at all."
+    ],
+    [
+     "In one study, it only brought regular drinkers back to normal."
+    ],
+    [
+     "So what happens when you quit? And which day is hardest?"
+    ],
+    [
+     "Within a day, your head starts to protest."
+    ],
+    [
+     "By day nine, you learn what your coffee was really doing.",
+     "By day 9, you learn what your coffee was really doing."
+    ],
+    [
+     "This is what happens when you quit, day by day."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "HOUR 6",
+   "name": "Half Is Still in You",
+   "fact": "About half the caffeine is still there after 6 hours",
+   "fact_at": 1,
+   "lines": [
+    [
+     "Six hours after your last coffee, half its caffeine remains.",
+     "6 hours after your last coffee, half its caffeine remains."
+    ],
+    [
+     "That afternoon cup? It's still working at dinner."
+    ],
+    [
+     "Here's what it does. All day, your brain builds up a sleepy signal called adenosine."
+    ],
+    [
+     "Caffeine blocks it. So you don't feel tired."
+    ],
+    [
+     "But your brain adapts. Regular users make more adenosine."
+    ],
+    [
+     "So you need more caffeine to feel the same kick."
+    ],
+    [
+     "Now the caffeine is fading. The extra adenosine isn't."
+    ],
+    [
+     "You walk past the coffee maker. Twice."
+    ],
+    [
+     "And tomorrow morning, your head is going to notice."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "HOUR 12",
+   "name": "The Headache Arrives",
+   "fact": "About 50% got a withdrawal headache in studies",
+   "fact_at": 2,
+   "lines": [
+    [
+     "Twelve to twenty-four hours without caffeine, and a headache can start.",
+     "12 to 24 hours without caffeine, and a headache can start."
+    ],
+    [
+     "It's the most common sign of withdrawal."
+    ],
+    [
+     "How common? In studies, about half of people got one."
+    ],
+    [
+     "So if your head hurts, you're not weak. You're normal."
+    ],
+    [
+     "Scientists measured why. Without caffeine, more blood flows through your brain."
+    ],
+    [
+     "Caffeine had been narrowing those blood vessels a little."
+    ],
+    [
+     "That change may be part of why your head aches."
+    ],
+    [
+     "Morning comes. No coffee smell. Just a dull, slow start."
+    ],
+    [
+     "But the worst usually comes on day two.",
+     "But the worst usually comes on day 2."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 2",
+   "name": "The Hardest Day",
+   "fact": "Withdrawal peaks about 1 to 2 days after quitting",
+   "fact_at": 1,
+   "lines": [
+    [
+     "Day two is usually the hardest. Withdrawal peaks.",
+     "Day 2 is usually the hardest. Withdrawal peaks."
+    ],
+    [
+     "You're tired. Foggy. Short-tempered."
+    ],
+    [
+     "You read the same email three times.",
+     "You read the same email 3 times."
+    ],
+    [
+     "Some people feel a little flu-like too: achy, or queasy."
+    ],
+    [
+     "For about thirteen percent, it got bad enough to disrupt their day.",
+     "For about 13%, it got bad enough to disrupt their day."
+    ],
+    [
+     "Rough, yes. But for most people, it's manageable."
+    ],
+    [
+     "And it doesn't take a lot of coffee to get here."
+    ],
+    [
+     "Even one small cup a day can be enough to cause withdrawal."
+    ],
+    [
+     "From here, it eases. But tomorrow brings a craving."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 3",
+   "name": "The Craving",
+   "fact": "FDA: withdrawal isn't dangerous; cut back gradually",
+   "fact_at": 6,
+   "lines": [
+    [
+     "Day three, mid-afternoon. Your eyelids feel heavy.",
+     "Day 3, mid-afternoon. Your eyelids feel heavy."
+    ],
+    [
+     "The coffee pot is right there."
+    ],
+    [
+     "What do you do?"
+    ],
+    [
+     "Drink some water first. Being low on fluids can make you tired too."
+    ],
+    [
+     "Make a warm cup of something without caffeine, like herbal tea."
+    ],
+    [
+     "Check your headache pills. Some contain caffeine too."
+    ],
+    [
+     "And if quitting all at once is too much, cut back slowly instead."
+    ],
+    [
+     "Mix in decaf, a little more every few days."
+    ],
+    [
+     "You're almost halfway. And the biggest surprise is about your morning cup."
+    ],
+    [
+     "But first, tonight, something changes in bed."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "NIGHT 3",
+   "name": "The Sleep You Were Missing",
+   "fact": "Caffeine 6 hours before bed cut sleep by over 1 hour",
+   "fact_at": 6,
+   "lines": [
+    [
+     "Tonight, there's no caffeine left in your blood at bedtime."
+    ],
+    [
+     "That matters more than you'd think."
+    ],
+    [
+     "In a sleep lab, people took caffeine six hours before bed.",
+     "In a sleep lab, people took caffeine 6 hours before bed."
+    ],
+    [
+     "How much sleep did that cost them?"
+    ],
+    [
+     "Guess."
+    ],
+    [
+     "More than an hour.",
+     "More than 1 hour."
+    ],
+    [
+     "And they didn't even notice."
+    ],
+    [
+     "To be fair, it was a big dose, about two to three cups of coffee.",
+     "To be fair, it was a big dose, about 2 to 3 cups of coffee."
+    ],
+    [
+     "Still, your afternoon cup may have been quietly costing you sleep."
+    ],
+    [
+     "And by day nine, you learn the truth about your morning cup.",
+     "And by day 9, you learn the truth about your morning cup."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 9",
+   "name": "Your Real Energy",
+   "fact": "Study: caffeine just brought regular users back to normal",
+   "fact_at": 6,
+   "lines": [
+    [
+     "By day nine, for most people, withdrawal is over.",
+     "By day 9, for most people, withdrawal is over."
+    ],
+    [
+     "No headache. No fog. Just you."
+    ],
+    [
+     "So here's the truth about your morning cup."
+    ],
+    [
+     "Scientists in England studied hundreds of people who skipped caffeine overnight."
+    ],
+    [
+     "Regular drinkers who got no caffeine felt less alert, and had more headaches."
+    ],
+    [
+     "The ones who got caffeine felt normal again."
+    ],
+    [
+     "But no more alert than people who barely use caffeine."
+    ],
+    [
+     "The morning cup was mostly undoing the withdrawal from the day before."
+    ],
+    [
+     "Without a daily cup, there's no morning withdrawal to undo."
+    ],
+    [
+     "But week two brings something you feel in your chest.",
+     "But week 2 brings something you feel in your chest."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "WEEK 2",
+   "name": "No More Jitters",
+   "fact": "FDA: up to 400 mg a day not generally linked to harm",
+   "fact_at": 6,
+   "lines": [
+    [
+     "Two weeks in, no more caffeine jitters.",
+     "2 weeks in, no more caffeine jitters."
+    ],
+    [
+     "Too much caffeine can make your heart race and your hands shake."
+    ],
+    [
+     "It can make you anxious, and keep you awake."
+    ],
+    [
+     "Now that edge is gone. Your heartbeat is just your heartbeat."
+    ],
+    [
+     "And your mornings get simpler. No line. No refill. No rush."
+    ],
+    [
+     "But let's be fair. For most healthy adults, caffeine isn't the enemy."
+    ],
+    [
+     "The FDA says up to four hundred milligrams a day isn't generally linked to harm.",
+     "The FDA says up to 400 mg a day isn't generally linked to harm."
+    ],
+    [
+     "So quitting isn't a must. It's a choice."
+    ],
+    [
+     "And a month in, you get to make it."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "MONTH 1",
+   "name": "Your Choice Now",
+   "fact": "Decaf still has about 2 to 15 mg per 8 oz cup (FDA)",
+   "fact_at": 5,
+   "lines": [
+    [
+     "One month in, caffeine is a choice. Not a need.",
+     "1 month in, caffeine is a choice. Not a need."
+    ],
+    [
+     "Some people stay off it for good."
+    ],
+    [
+     "Others go back to a cup or two, and keep it early."
+    ],
+    [
+     "Sleep doctors suggest no caffeine after five p.m.",
+     "Sleep doctors suggest no caffeine after 5 PM."
+    ],
+    [
+     "And watch for hidden caffeine, in some teas, sodas, energy drinks and cold medicines."
+    ],
+    [
+     "Even decaf isn't zero. It still has a little caffeine."
+    ],
+    [
+     "Whatever you choose, now you know how your body feels without it."
+    ],
+    [
+     "You got through day two. You can handle a coffee pot.",
+     "You got through day 2. You can handle a coffee pot."
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 99,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "A headache, a hard day two, then clearer days and quieter nights.",
+     "A headache, a hard day 2, then clearer days and quieter nights."
+    ],
+    [
+     "If you're pregnant, take medicine, or have a health condition, ask your doctor or pharmacist about the best way to cut back."
+    ],
+    [
+     "Which day would be the hardest for you? Tell me in the comments."
+    ],
+    [
+     "Tomorrow: what happens when you quit vaping. Subscribe, and I'll see you there."
+    ]
+   ]
+  }
+ ]
+}
