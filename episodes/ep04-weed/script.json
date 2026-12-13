@@ -1,0 +1,426 @@
+{
+ "episode": 4,
+ "slug": "weed",
+ "topic": "Weed",
+ "title": "What Happens When You Quit Weed (Day by Day)",
+ "next_topic": "Vaping",
+ "short_kicker": "WHAT HAPPENS WHEN YOU QUIT WEED",
+ "highlight": [
+  "half",
+  "Half",
+  "peak",
+  "dreams",
+  "normal",
+  "back",
+  "fast",
+  "first",
+  "linger",
+  "milestone",
+  "limited",
+  "common"
+ ],
+ "voice": "af_bella",
+ "speed": 0.96,
+ "thumb": {
+  "left": [
+   "c3",
+   6.0
+  ],
+  "right": [
+   "c8",
+   3.5
+  ],
+  "word": "YOUR BRAIN",
+  "left_label": "DAY 3",
+  "right_label": "MONTH 1"
+ },
+ "shorts": [
+  "c6",
+  "c2"
+ ],
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Two days after you quit weed, your brain starts bouncing back.",
+     "2 days after you quit weed, your brain starts bouncing back."
+    ],
+    [
+     "The rest of the first week? That's another story."
+    ],
+    [
+     "So which day is the hardest? And what comes back?"
+    ],
+    [
+     "One strange symptom shows up at night, and lingers."
+    ],
+    [
+     "And this month, the World Health Organization's cancer agency weighed in."
+    ],
+    [
+     "This is what happens when you quit, day by day."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "DAY 1",
+   "name": "The First Restless Day",
+   "fact": "Meta-analysis: 47% of regular users had withdrawal",
+   "fact_at": 6,
+   "lines": [
+    [
+     "Within a day or two, withdrawal can start.",
+     "Within a day or 2, withdrawal can start."
+    ],
+    [
+     "You feel restless. Edgy. Easily annoyed."
+    ],
+    [
+     "Wait. Withdrawal? From weed?"
+    ],
+    [
+     "Here's the surprise. Among people who use it regularly, how many get withdrawal symptoms?"
+    ],
+    [
+     "Guess."
+    ],
+    [
+     "About half."
+    ],
+    [
+     "So if this feels hard, it's not in your head. It's common."
+    ],
+    [
+     "Cravings show up at your usual times, in your usual places."
+    ],
+    [
+     "Evening comes, and your hands don't know what to do."
+    ],
+    [
+     "But inside your brain, something is already changing."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 2",
+   "name": "Your Brain Bounces Back",
+   "fact": "Brain scans: receptors start to recover within 2 days",
+   "fact_at": 5,
+   "lines": [
+    [
+     "By day two, your brain is already bouncing back.",
+     "By day 2, your brain is already bouncing back."
+    ],
+    [
+     "THC works by latching onto receptors in your brain."
+    ],
+    [
+     "Use it every day, and your brain pulls some of those receptors back."
+    ],
+    [
+     "In a small brain-scan study, daily users had about fifteen percent fewer.",
+     "In a small brain-scan study, daily users had about 15% fewer."
+    ],
+    [
+     "Then they stopped."
+    ],
+    [
+     "After just two days, those receptors were already coming back.",
+     "After just 2 days, those receptors were already coming back."
+    ],
+    [
+     "That's fast. Your brain isn't stuck this way."
+    ],
+    [
+     "Your sleep, though? In one study, sleep trouble peaked around day two.",
+     "Your sleep, though? In one study, sleep trouble peaked around day 2."
+    ],
+    [
+     "You stare at the ceiling, wide awake."
+    ],
+    [
+     "And the next few days are usually the hardest."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 3",
+   "name": "The Hardest Stretch",
+   "fact": "Studies: about as rough as quitting tobacco",
+   "fact_at": 5,
+   "lines": [
+    [
+     "Day three. For many people, this is the peak.",
+     "Day 3. For many people, this is the peak."
+    ],
+    [
+     "Irritable. Anxious. A short fuse over nothing."
+    ],
+    [
+     "The microwave beeps, and it feels personal."
+    ],
+    [
+     "Studies find withdrawal usually peaks somewhere in the first week."
+    ],
+    [
+     "How rough is it? Researchers compared it to quitting cigarettes."
+    ],
+    [
+     "For many people, it was about as hard."
+    ],
+    [
+     "That's real. So go easy on yourself."
+    ],
+    [
+     "The good news? It's uncomfortable, but not life-threatening."
+    ],
+    [
+     "And it doesn't last."
+    ],
+    [
+     "Tomorrow, a craving puts you to the test."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 4",
+   "name": "The Craving",
+   "fact": "Cleveland Clinic: cravings don't last long",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day four, Friday night. A friend texts: come over.",
+     "Day 4, Friday night. A friend texts: come over."
+    ],
+    [
+     "You know what's there."
+    ],
+    [
+     "The craving hits. What do you do?"
+    ],
+    [
+     "First, know this. A craving feels endless, but it doesn't last long."
+    ],
+    [
+     "Move away from the trigger. Skip tonight, or suggest something else."
+    ],
+    [
+     "Distract yourself. Take a walk, take a shower, call someone."
+    ],
+    [
+     "Tell the people around you that you're quitting."
+    ],
+    [
+     "And clear out your stash and your gear at home."
+    ],
+    [
+     "You're past the halfway point. And the strangest change is still coming, while you sleep."
+    ],
+    [
+     "But first, your head starts to clear."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "WEEK 1",
+   "name": "A Clearer Head",
+   "fact": "Memory improved, mostly in week 1 (2018 study)",
+   "fact_at": 6,
+   "lines": [
+    [
+     "One week in, your thinking can start to clear.",
+     "1 week in, your thinking can start to clear."
+    ],
+    [
+     "Where did you put your keys? You might actually remember."
+    ],
+    [
+     "A big review looked at young people who used cannabis often."
+    ],
+    [
+     "Once they'd gone more than three days without it, the thinking gap was very small.",
+     "Once they'd gone more than 3 days without it, the thinking gap was very small."
+    ],
+    [
+     "Another study in Boston asked young users to stop completely."
+    ],
+    [
+     "Their memory got better. Learning new things got easier."
+    ],
+    [
+     "And most of that came in the very first week."
+    ],
+    [
+     "Not everything changed. Their attention stayed about the same."
+    ],
+    [
+     "But at least some of the fog isn't permanent."
+    ],
+    [
+     "Meanwhile, at night, something strange is building."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "DAY 9",
+   "name": "The Dreams Come Back",
+   "fact": "One study: strange dreams peaked around day 9",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day nine. Your dreams are vivid, and very strange.",
+     "Day 9. Your dreams are vivid, and very strange."
+    ],
+    [
+     "You wake up remembering every detail."
+    ],
+    [
+     "Strange dreams are a common part of quitting cannabis."
+    ],
+    [
+     "In one study, they peaked right around day nine.",
+     "In one study, they peaked right around day 9."
+    ],
+    [
+     "Why? Scientists are still working that out."
+    ],
+    [
+     "Unsettling? Sometimes. But it's a normal part of withdrawal."
+    ],
+    [
+     "And this is the symptom that can linger."
+    ],
+    [
+     "For some people, the dreams last for weeks."
+    ],
+    [
+     "But by week two, most of the rest has faded.",
+     "But by week 2, most of the rest has faded."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "WEEK 2",
+   "name": "Most of It Fades",
+   "fact": "IARC (WHO): cannabis smoking 'probably carcinogenic'",
+   "fact_at": 6,
+   "lines": [
+    [
+     "Two weeks in, most withdrawal symptoms have faded.",
+     "2 weeks in, most withdrawal symptoms have faded."
+    ],
+    [
+     "The short fuse, the restlessness: mostly behind you."
+    ],
+    [
+     "In one study, sleep trouble had settled back down by day twelve.",
+     "In one study, sleep trouble had settled back down by day 12."
+    ],
+    [
+     "And if you smoked it, your lungs get a break."
+    ],
+    [
+     "The CDC says cannabis smoke carries many of the same toxins as tobacco smoke."
+    ],
+    [
+     "Coughing and mucus generally improve when people quit."
+    ],
+    [
+     "This month, the World Health Organization's cancer agency called smoking cannabis a probable cause of cancer."
+    ],
+    [
+     "The evidence in people is still limited. But that's smoke you're no longer breathing."
+    ],
+    [
+     "Your clothes and your car stop smelling like smoke."
+    ],
+    [
+     "And by month one, your brain reaches a milestone.",
+     "And by month 1, your brain reaches a milestone."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "MONTH 1",
+   "name": "Your Brain Resets",
+   "fact": "Brain scans: receptors back to normal after ~4 weeks",
+   "fact_at": 5,
+   "lines": [
+    [
+     "One month in, your brain hits a milestone.",
+     "1 month in, your brain hits a milestone."
+    ],
+    [
+     "Remember those receptors that pulled back?"
+    ],
+    [
+     "How long until they're back to normal levels?"
+    ],
+    [
+     "Guess."
+    ],
+    [
+     "About four weeks.",
+     "About 4 weeks."
+    ],
+    [
+     "In a brain-scan study of daily users, that's when they looked normal again."
+    ],
+    [
+     "Your brain wasn't broken. It was adapting. Now it's adapting back."
+    ],
+    [
+     "Cravings can still pop up, on hard days or at parties."
+    ],
+    [
+     "And if you slip, you haven't failed. Many people need several tries to quit."
+    ],
+    [
+     "Talk therapy can help too. Free help is in the description."
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 99,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "A rough first week, strange dreams, then a clearer head and a brain that resets."
+    ],
+    [
+     "Talk to a doctor or pharmacist about the best way to quit, especially if you used weed for stress, anxiety or sleep."
+    ],
+    [
+     "Which day would be the hardest for you? Tell me in the comments."
+    ],
+    [
+     "Tomorrow: what happens when you quit vaping. Subscribe, and I'll see you there."
+    ]
+   ]
+  }
+ ]
+}

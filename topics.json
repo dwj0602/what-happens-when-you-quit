@@ -27,6 +27,14 @@
   "episode": 2
  },
  {
+  "slug": "weed",
+  "topic": "Weed",
+  "angle": "day 1 -> days 2-6 (cannabis withdrawal peak: sleep, vivid dreams, irritability) -> weeks 2-3 -> month 1: memory and focus, money; NIDA and published studies. Neutral, no how-to",
+  "status": "done",
+  "why": "Dec 4, 2026: the WHO's cancer agency (IARC) classified cannabis smoking as 'probably carcinogenic' (Group 2A); still in the news this week (Dec 11), so people are asking what quitting does.",
+  "episode": 4
+ },
+ {
   "slug": "vaping",
   "topic": "Vaping",
   "angle": "last puff -> hours (heart rate, blood pressure) -> days 1-3 nicotine withdrawal peak -> weeks 2-4 -> month 3 -> year 1; how vaping nicotine compares with cigarettes; quit support that works (CDC, Truth Initiative, FDA). No device brands",
@@ -42,12 +50,6 @@
   "slug": "energy-drinks",
   "topic": "Energy Drinks",
   "angle": "last can -> day 1-2 withdrawal -> week 1 heart rate and sleep -> week 2-4 steady energy -> money; caffeine amounts vs FDA guidance; no brands, no sugar or diet talk",
-  "status": "todo"
- },
- {
-  "slug": "weed",
-  "topic": "Weed",
-  "angle": "day 1 -> days 2-6 (cannabis withdrawal peak: sleep, vivid dreams, irritability) -> weeks 2-3 -> month 1: memory and focus, money; NIDA and published studies. Neutral, no how-to",
   "status": "todo"
  },
  {
