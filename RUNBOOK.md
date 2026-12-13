@@ -194,6 +194,13 @@ python3 engine/make_vo.py episodes/epNN-slug      # build/vo/*.wav + build/timel
 ```
 If the total is under 4:45 or over 8:00, adjust the script and run it again.
 
+
+**Voice engine (added Dec 13, 2026).** `engine/make_vo.py` gets its audio from `engine/tts.py`. Kokoro (free, local) is the
+default. Qwen TTS (paid API) is used only when `channel.json` has a `"tts"` block with `"engine": "qwen"` AND the build
+environment has `DASHSCOPE_API_KEY` set. Never add or change the `"tts"` block yourself: Daniel switches it on after
+hearing samples. If the make_vo.py output shows a line starting `!! VOICE`, the episode fell back to Kokoro: say so in
+your end summary.
+
 ## 6. Draw the scenes: `scenes.py`
 
 Start from the channel kit `engine/quitkit.py` (read its docstring) and the latest episode's `scenes.py` (video 1:
