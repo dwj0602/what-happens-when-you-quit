@@ -6,16 +6,29 @@
  "raw": "https://raw.githubusercontent.com/dwj0602/what-happens-when-you-quit/media",
  "cadence": "daily",
  "publish_hour": 15,
- "make_check": [10, 47],
+ "make_check": [
+  10,
+  47
+ ],
  "make_scenario": 7349891,
  "make_datastore": 221730,
  "short_slots": [
-  [0, 19],
-  [1, 11]
+  [
+   0,
+   19
+  ],
+  [
+   1,
+   11
+  ]
  ],
  "shorts_count": 2,
- "short_tags": ["shorts", "what happens when you quit", "health"],
- "music": "hopeful",
+ "short_tags": [
+  "shorts",
+  "what happens when you quit",
+  "health"
+ ],
+ "music": "uplift",
  "comment_prompt": "Which day would be the hardest for you? Tell me in the comments.",
  "close_chapter": "Which day is hardest?",
  "disclaimer": "General information, not medical advice. Everyone is different: talk to a doctor or pharmacist about the best way for you to quit.",

@@ -101,7 +101,7 @@ statistic, a timeline step or a quote.
 {"episode": 1, "slug": "smoking", "topic": "Smoking",
  "title": "What Happens When You Quit Smoking", "next_topic": "Caffeine",
  "short_kicker": "WHAT HAPPENS WHEN YOU QUIT SMOKING",
- "highlight": ["half"], "voice": "af_bella", "speed": 0.96,
+ "highlight": ["half"], "voice": "af_bella", "speed": 1.0,
  "thumb": {"left": ["c1", 5.0], "right": ["c8", 6.0], "word": "DAY BY DAY", "left_label": "DAY 1", "right_label": "YEAR 1"},
  "shorts": ["c3", "c6"],
  "scenes": [
@@ -132,7 +132,7 @@ calm, encouraging narrator; honest about the hard days. Short lines, one idea pe
   question (which day would be hardest for you?), and the tease for tomorrow's topic.
 - Line = `["what the voice says", "caption"]`: numbers spelled out in the voice text, digits in the caption.
 - `fact` + `fact_at` on 3-5 chapters, under 60 characters, each with its source in meta.json.
-- Runtime target **5-7 minutes**. Voice `af_bella`, speed 0.96, every video (the channel's voice).
+- Runtime target **5-7 minutes**. Voice `af_bella`, speed 1.0 (0.96 until Dec 13, 2026), every video (the channel's voice).
 
 **Engagement rules.** "Entertaining" on this channel means surprising, relatable and hopeful. The content rules win
 over every rule here.
@@ -155,6 +155,34 @@ over every rule here.
 - **Every chapter must work as a Short** (2 become Shorts, watched by people who never saw the video). Line 1 of each
   chapter is a vivid change or surprising number under 12 words that makes sense with no context; the chapter's last
   line lands on its own.
+
+**Story rules (added Dec 13, 2026: Daniel asked for videos that tell a story and are entertaining, not just facts).**
+These sit on top of the hook and engagement rules; the content rules above still win over every rule here.
+- **One story, one main character: you.** Before writing lines, write the story in 3 sentences in your notes: what
+  you want, what goes wrong or gets harder, how it ends. If you can't, the video is a list of facts; rethink it.
+- **Shape:** the cold open drops the viewer into the most intense moment, then rewinds. Chapters climb: each one
+  raises the stakes or adds a new problem. Around two thirds in comes a turn (a setback, a surprise, a hard choice).
+  The last chapter is the climax and pays off the cold open.
+- **Every chapter is a scene, not a topic.** Open on a specific moment (where you are, what is happening, what you
+  want right now), put something at risk (time, money, safety, pride, a choice), let the facts happen to you inside
+  that moment, and end on a turn or a punch. "The reactor splits uranium" is a topic; "Your first watch in the
+  reactor room. One gauge flickers." is a scene that can then explain the reactor.
+- **Every Short is a complete micro-story** (each chapter becomes a Short): hook in the first line, a problem by
+  line 3, a turn in the middle, and a last line that pays off or leaves a sharp question. Read each chapter alone and
+  ask: would a stranger watch to the end?
+- **Recurring people and objects.** Give the story 1-2 recurring, fictional, ordinary characters or objects (a
+  sister, a crewmate, a coach, an old controller) that come back and pay off at the end. Never real individuals.
+- **Show the feeling, then the fact.** A sensory beat (cold air, shaking hands, a buzzing phone) before the number,
+  then a reaction after it. Short quoted lines of dialogue are welcome ("Your coach just says: again.").
+- **Narrator energy:** confident, conversational, contractions, present tense. Never "In this chapter", "Let's look
+  at", "It's important to note".
+- **Music is part of the story** (see step 9): punch lines of 3 words or fewer get the beat cut out under them, so
+  save them for the moments that should hit hardest.
+- **What Happens When You Quit: one personal journey, day by day.** In the cold open, give "you" one concrete,
+  everyday reason to quit (to stop waking up tired, to save for something, to keep up with a kid). Chapters are moments
+  from that journey: the first temptation, the hardest day dramatized (where you are, what you almost do), a small
+  win, and the reason paid off at the end. The body facts are what is happening to you in each moment. Still not
+  medical advice, no diet or body-shape content, and the help-line and doctor lines stay.
 
 ## 5. Voice
 
@@ -221,6 +249,9 @@ python3 engine/assemble.py episodes/epNN-slug   # -> build/final.mp4
 python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg (Read it)
 python3 engine/shorts.py episodes/epNN-slug     # -> build/short1.mp4, short2.mp4
 ```
+
+Music (changed Dec 13, 2026, Daniel found the old ambient pad sleepy): `engine/score.py` generates a beat-driven score in the style set by channel.json `"music"`. It builds in the cold open, drops on the title line and on every chapter, breaks down under each chapter's last line, and stops under punch lines of 3 words or fewer. In sfx.py, `STOPS(L, D)` adds extra silent beats before a big reveal and `DRIVE(L, D)` adds double-time hats for climaxes. Never go back to slow ambient music.
+
 Thumbnail: the left half is a "before" moment (early, smoky), the right half an "after" moment (late, healthy); set
 `left_label`/`right_label` (e.g. "DAY 1" / "YEAR 1") and a 1-3 word `word` that adds to the title, never repeats it.
 Set `"shorts"` in script.json to the 2 most gripping chapters (strongest first: it posts at 7 PM the day the video
