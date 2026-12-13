@@ -1,10 +1,11 @@
-"""Shorts: vertical clips (1080x1920, under 60 s) cut from build/final.mp4 -> build/short1.mp4, short2.mp4
+"""Shorts: vertical clips (1080x1920, under 60 s) cut from build/final.mp4 -> build/short1.mp4, short2.mp4 ...
 
 Usage: python engine/shorts.py EP
 Each Short is one full chapter: the 16:9 video in the middle, a blurred copy behind it, the chapter tag on top and
 "FULL VIDEO ON THE CHANNEL" below. Pick the chapters with script.json "shorts": ["scene_id", ...] (strongest first;
-Short 1 posts the evening the video goes public, Short 2 the next morning). How many: channel.json "shorts_count"
-(2), or script.json "shorts_count".
+Shorts are spread over the two days until the next video). How many: channel.json "shorts_count"
+(6, fewer when there are fewer chapters of 16 s or more), or script.json "shorts_count". script.json "shorts" lists the
+chapters to use first; the rest are picked automatically.
 Also writes build/shorts.json with each clip's title and description, and a preview frame per clip in build/check/.
 """
 import json
@@ -33,7 +34,7 @@ pick = []
 for i in order:
     if 0 <= i < n and long_enough[i]['id'] not in pick:
         pick.append(long_enough[i]['id'])
-pick = S.get('shorts') or pick
+pick = [i for i in (S.get('shorts') or []) if i in by_id] + [i for i in pick if i not in (S.get('shorts') or [])]
 topic = S.get('topic', '')
 os.makedirs(os.path.join(BUILD, 'check'), exist_ok=True)
 VW, VH = 1080, 1920

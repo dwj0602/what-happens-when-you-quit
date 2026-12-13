@@ -1,4 +1,4 @@
-"""Hand the finished video to Make: force-push episode.mp4, thumbnail.jpg, short1-2.mp4 and episode.json to the
+"""Hand the finished video to Make: force-push episode.mp4, thumbnail.jpg, the Shorts and episode.json to the
 `media` branch, then record the video on `main`.
 
 Usage: python engine/publish.py EP [--dry-run] [--force]
@@ -8,8 +8,9 @@ The Make scenario "What Happens When You Quit - Daily YouTube Upload" (channel.j
 once a day at channel.json make_check (10:47 AM New York). When the video number is new, it uploads episode.mp4 as a
 scheduled video that goes public at publish_at, then each Short at its own publish_at.
 
-Daily schedule: publish_at is the next free 3:00 PM New York slot after Make's next check, so Make has the files
-before the slot. A slot is taken when a video in episodes.json already has it. meta.json "publish_at" overrides.
+Schedule (since Dec 13, 2026): one video every other day. publish_at is the next free 3:00 PM New York slot on this
+channel's posting days (channel.json cycle_anchor, see engine/schedule.py) after Make's next check, so Make has the
+files before the slot. A slot is taken when a video in episodes.json already has it. meta.json "publish_at" overrides.
 The media branch holds one video. publish.py refuses to replace a video that Make has not had a chance to pick up
 (pushed after Make's last check), because that video would never reach YouTube. --force skips that check: use it only
 when you know Make already uploaded the video on the media branch.
@@ -44,20 +45,14 @@ if subprocess.run([sys.executable, os.path.join(ENGINE, 'validate.py'), EP]).ret
     sys.exit('Not publishing: validation failed.')
 
 
-def parse_utc(s):
-    return dt.datetime.fromisoformat(s.replace('Z', '+00:00'))
+import schedule  # noqa: E402
+
+parse_utc = schedule.parse_utc
 
 
 def next_check(after):
-    """First Make check (make_check, New York time) strictly after `after`."""
-    h, m = CHANNEL['make_check']
-    d = after.astimezone(NY).date()
-    for i in range(0, 4):
-        day = d + dt.timedelta(days=i)
-        cand = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=NY)
-        if cand > after:
-            return cand
-    raise RuntimeError('no Make check found')
+    """First Make check (channel.json make_check, New York time) strictly after `after`."""
+    return schedule.next_check(after, CHANNEL['make_check'])
 
 
 epj = os.path.join(REPO, 'episodes.json')
@@ -66,17 +61,9 @@ NOW = dt.datetime.now(NY)
 
 
 def next_slot():
-    # 20 min margin: the push and the raw.githubusercontent cache must settle before Make reads episode.json
-    check = next_check(NOW + dt.timedelta(minutes=20))
-    taken = {parse_utc(e['publish_at']).astimezone(NY).date() for e in LOG
-             if e.get('episode') != int(S['episode']) and parse_utc(e['publish_at']) > NOW}
-    day = check.date()
-    for _ in range(60):
-        cand = dt.datetime(day.year, day.month, day.day, CHANNEL['publish_hour'], 0, tzinfo=NY)
-        if cand > check + dt.timedelta(hours=1) and day not in taken:
-            return cand
-        day += dt.timedelta(days=1)
-    raise RuntimeError('no free slot in 60 days')
+    # every other day at publish_hour on this channel's posting days (engine/schedule.py, channel.json cycle_anchor)
+    return schedule.next_slot(NOW, LOG, S['episode'], CHANNEL['cycle_anchor'], CHANNEL['make_check'],
+                              CHANNEL['publish_hour'])
 
 
 publish_at = dt.datetime.fromisoformat(M['publish_at']).astimezone(NY) if M.get('publish_at') else next_slot()
@@ -130,17 +117,12 @@ if len(desc) > 4900:
     desc = desc[:4900].rsplit('\n', 1)[0]
 title = M['title'].replace('<', '').replace('>', '')[:100]
 
-# Shorts: channel.json short_slots = [days after the video, hour in New York] (never in the past)
+# Shorts: spread evenly over the two days until this channel's next video, 8 AM-9 PM New York (engine/schedule.py)
 shorts = []
 sj = os.path.join(BUILD, 'shorts.json')
 if os.path.exists(sj):
-    slots = [tuple(x) for x in CHANNEL['short_slots']]
-    floor = NOW + dt.timedelta(hours=3)
-    for sh, (days, hour) in zip(json.load(open(sj)), slots):
-        d = (publish_at + dt.timedelta(days=days)).date()
-        when = dt.datetime(d.year, d.month, d.day, hour, 0, tzinfo=NY)
-        while when < floor:
-            when += dt.timedelta(days=1)
+    have = json.load(open(sj))
+    for sh, when in zip(have, schedule.short_times(publish_at, len(have), NOW)):
         sh['publish_at'] = when.astimezone(UTC).strftime('%Y-%m-%dT%H:%M:%SZ')
         sh['publish_at_local'] = when.strftime('%a %b %d %I:%M %p ET')
         sh['description'] = sh['description'].replace('<', '').replace('>', '')

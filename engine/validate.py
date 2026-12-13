@@ -77,7 +77,7 @@ sj = os.path.join(BUILD, 'shorts.json')
 if os.path.exists(sj):
     want = int(S.get('shorts_count', CHANNEL.get('shorts_count', 2)))
     have = json.load(open(sj))
-    check(len(have) == want, '%d Shorts (channel makes %d per video)' % (len(have), want))
+    check(min(2, want) <= len(have) <= want, '%d Shorts (channel makes up to %d per video, at least 2)' % (len(have), want))
     for sh in have:
         f = os.path.join(BUILD, sh['file'])
         if not os.path.exists(f):

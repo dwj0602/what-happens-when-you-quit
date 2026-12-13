@@ -1,9 +1,9 @@
 # What Happens When You Quit
 
 This repo makes videos for the What Happens When You Quit YouTube channel (@WhatHappensWhenYouQuit: "What Happens When
-You Quit ___", a day-by-day timeline of what changes in your body and life after quitting a habit). One video a day.
+You Quit ___", a day-by-day timeline of what changes in your body and life after quitting a habit). One video every other day (since Dec 13, 2026) and Shorts every day.
 
-- Making the daily video: follow `RUNBOOK.md` step by step, including its content rules (accurate science from health
+- Making the video: follow `RUNBOOK.md` step by step, including its content rules (accurate science from health
   agencies and studies, not medical advice, the alcohol safety note, no diet or body-shape content, no brands, nothing
   graphic). Do not skip the visual checks.
 - `engine/` is the shared pipeline (from the sister channels); `engine/quitkit.py` is this channel's visual kit;

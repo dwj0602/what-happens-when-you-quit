@@ -1,17 +1,20 @@
-# Daily video runbook: What Happens When You Quit
+# Video runbook: What Happens When You Quit
 
 You are making the next video for **What Happens When You Quit** (@WhatHappensWhenYouQuit), a faceless YouTube
 channel: "What Happens When You Quit ___", a day-by-day timeline of what changes in your body and your life after
-quitting a habit. Daniel asked for **one video every day**. Nobody reviews the video before it goes public, so the
+quitting a habit. Daniel asked for **one video every other day** (since Dec 13, 2026), with Shorts every day. Nobody reviews the video before it goes public, so the
 quality bar is yours. If you cannot reach it, **do not publish**: end with a clear message saying what went wrong.
 
-How it reaches YouTube: `engine/publish.py` force-pushes `episode.mp4`, `thumbnail.jpg`, `short1.mp4`, `short2.mp4`
+How it reaches YouTube: `engine/publish.py` force-pushes `episode.mp4`, `thumbnail.jpg`, the Shorts (`short1.mp4` ...)
 and `episode.json` to the `media` branch. The Make.com scenario "What Happens When You Quit - Daily YouTube Upload"
 (id 7349891, team 2335878) reads `media/episode.json` every day at **10:47 AM New York time**. For a new video number
-it uploads the video scheduled for its `publish_at` (**3:00 PM New York**, the next free day after that check) and the
-2 Shorts (7 PM the same day, 11 AM the next day), and remembers them in data store 221730 ("What Happens When You
+it uploads the video scheduled for its `publish_at` (**3:00 PM New York** on this channel's posting days: every other
+day from Dec 14, 2026, `cycle_anchor` in channel.json; the sister channels What If It Was You and Inside Out post on
+the days in between) and up to 6 Shorts, spread evenly from 8 AM to 9 PM over the two days until the next video
+(about 3 a day, see `engine/schedule.py`), and remembers them in data store 221730 ("What Happens When You
 Quit uploads", keys `ep<N>` and `<N>-shorts`). Schedule and labels live in `channel.json`.
-This task runs at 10:13 PM New York, so a normal run's video goes public at 3 PM the next day.
+This task runs every night at 10:13 PM New York. Step 0 makes it a no-op while the last video is still queued, so it
+builds on the evening a video goes public, and the new video goes public at 3 PM two days later.
 
 Budget: about 2-3 hours. Rendering takes 15-30 minutes on 2 CPUs.
 
@@ -72,7 +75,7 @@ bash setup.sh          # packages, Kokoro model (~350 MB), fonts. Must end with 
 ## 2. Pick the topic
 
 1. **Dated topics first.** If a `todo` in `topics.json` has a `"best_window"` (`["MM-DD", "MM-DD"]`) that contains
-   tomorrow's date (the publish day), take it.
+   the publish day's date (two days after this run), take it.
 2. **Timely check.** Otherwise spend 3-5 WebSearches on what people are searching and watching this week that
    touches a `todo` topic or a new topic that fits the format and rules: health news and new studies, awareness days
    (Great American Smokeout on the third Thursday of November, Dry January, Sober October, World No Tobacco Day on May
@@ -129,7 +132,7 @@ calm, encouraging narrator; honest about the hard days. Short lines, one idea pe
 - Each chapter: 7-10 lines (30-45 s): what changes in the body, one surprising real fact, one sensory or everyday
   detail ("Food starts tasting like something again."), and a turn.
 - Close: 3-4 lines: the honest summary, the line to talk to a doctor or pharmacist (if not said earlier), the comment
-  question (which day would be hardest for you?), and the tease for tomorrow's topic.
+  question (which day would be hardest for you?), and the tease for the next video's topic (never say "tomorrow": the next video is two days away).
 - Line = `["what the voice says", "caption"]`: numbers spelled out in the voice text, digits in the caption.
 - `fact` + `fact_at` on 3-5 chapters, under 60 characters, each with its source in meta.json.
 - Runtime target **5-7 minutes**. Voice `af_bella`, speed 1.0 (0.96 until Dec 13, 2026), every video (the channel's voice).
@@ -152,7 +155,7 @@ over every rule here.
   real, safe strategies from the sources. The close's comment question can refer back to it.
 - **Vary the rhythm.** Mix 2-4 word punches with longer lines. At most one one-word line per chapter.
 - **Cut anything that only explains.** Never pad to reach the runtime; add a better real detail instead.
-- **Every chapter must work as a Short** (2 become Shorts, watched by people who never saw the video). Line 1 of each
+- **Every chapter must work as a Short** (up to 6 become Shorts, watched by people who never saw the video). Line 1 of each
   chapter is a vivid change or surprising number under 12 words that makes sense with no context; the chapter's last
   line lands on its own.
 
@@ -247,15 +250,16 @@ Poll with `sleep 300; tail -3 build/render.log` (shell calls time out after 10 m
 python3 engine/mix.py episodes/epNN-slug        # add 12-20 cues in episodes/epNN-slug/sfx.py: most cuts, every reveal; never louder than the voice
 python3 engine/assemble.py episodes/epNN-slug   # -> build/final.mp4
 python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg (Read it)
-python3 engine/shorts.py episodes/epNN-slug     # -> build/short1.mp4, short2.mp4
+python3 engine/shorts.py episodes/epNN-slug     # -> build/short1.mp4 ... short6.mp4
 ```
 
 Music (changed Dec 13, 2026, Daniel found the old ambient pad sleepy): `engine/score.py` generates a beat-driven score in the style set by channel.json `"music"`. It builds in the cold open, drops on the title line and on every chapter, breaks down under each chapter's last line, and stops under punch lines of 3 words or fewer. In sfx.py, `STOPS(L, D)` adds extra silent beats before a big reveal and `DRIVE(L, D)` adds double-time hats for climaxes. Never go back to slow ambient music.
 
 Thumbnail: the left half is a "before" moment (early, smoky), the right half an "after" moment (late, healthy); set
 `left_label`/`right_label` (e.g. "DAY 1" / "YEAR 1") and a 1-3 word `word` that adds to the title, never repeats it.
-Set `"shorts"` in script.json to the 2 most gripping chapters (strongest first: it posts at 7 PM the day the video
-goes public, the second at 11 AM the next day). Each must be 16-60 s. Read both previews in `build/check/`.
+Set `"shorts"` in script.json to the most gripping chapters, strongest first (the first posts about an hour after
+the video goes public; up to 6 are made, and shorts.py fills the rest with other chapters of 16-60 s). Each must be
+16-60 s. Read every preview in `build/check/`.
 
 ## 10. `meta.json`
 
@@ -297,7 +301,7 @@ scenario for this channel yet, so localizations.json just waits on the media bra
 ```bash
 python3 engine/validate.py episodes/epNN-slug
 ```
-Must print VALIDATION PASSED. Read the 8 frames in `build/check/` and the 2 Shorts previews. Fix anything broken.
+Must print VALIDATION PASSED. Read the 8 frames in `build/check/` and the Shorts previews. Fix anything broken.
 Re-read the script against your notes: every number and every timeline step must match a source you read.
 
 ## 12. Publish
@@ -310,5 +314,5 @@ stop and say so.
 
 ## 13. Final message (goes to Daniel's phone)
 
-Video number, title (and why you chose it), when it goes public, runtime, tomorrow's topic, and anything you were
+Video number, title (and why you chose it), when it goes public, runtime, the next video's topic, and anything you were
 not happy with. If you stopped without publishing, say exactly why.
