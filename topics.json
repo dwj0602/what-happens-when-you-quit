@@ -38,7 +38,8 @@
   "slug": "vaping",
   "topic": "Vaping",
   "angle": "last puff -> hours (heart rate, blood pressure) -> days 1-3 nicotine withdrawal peak -> weeks 2-4 -> month 3 -> year 1; how vaping nicotine compares with cigarettes; quit support that works (CDC, Truth Initiative, FDA). No device brands",
-  "status": "todo"
+  "status": "done",
+  "episode": 5
  },
  {
   "slug": "phone-in-bed",

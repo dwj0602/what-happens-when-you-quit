@@ -1,0 +1,433 @@
+{
+ "episode": 5,
+ "slug": "vaping",
+ "topic": "Vaping",
+ "title": "What Happens When You Quit Vaping (Day by Day)",
+ "next_topic": "Using Your Phone in Bed",
+ "short_kicker": "WHAT HAPPENS WHEN YOU QUIT VAPING",
+ "highlight": [
+  "half",
+  "peak",
+  "quarter",
+  "minutes",
+  "easier",
+  "reset",
+  "trigger",
+  "normal",
+  "Guess"
+ ],
+ "voice": "af_bella",
+ "speed": 1.0,
+ "thumb": {
+  "left": [
+   "c3",
+   5.9
+  ],
+  "right": [
+   "c8",
+   22.3
+  ],
+  "word": "IT GETS EASIER",
+  "left_label": "DAY 3",
+  "right_label": "MONTH 3"
+ },
+ "shorts": [
+  "c4",
+  "c6",
+  "c3",
+  "c8",
+  "c1",
+  "c7"
+ ],
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Two hours after your last puff, half the nicotine is gone.",
+     "2 hours after your last puff, half the nicotine is gone."
+    ],
+    [
+     "Day three. Middle of the night. You reach for the nightstand.",
+     "Day 3. Middle of the night. You reach for the nightstand."
+    ],
+    [
+     "So which day is the hardest? And what do you get back?"
+    ],
+    [
+     "You're quitting for one simple reason."
+    ],
+    [
+     "One morning when it's not the first thing you grab."
+    ],
+    [
+     "And one change, deep in your brain, takes over a month."
+    ],
+    [
+     "This is what happens when you quit, day by day."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "2 HOURS",
+   "name": "The First Craving",
+   "fact": "Nicotine's half-life in the blood: about 2 hours",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Within an hour or two of quitting, the first craving hits.",
+     "Within 1-2 hours of quitting, the first craving hits."
+    ],
+    [
+     "You're at your desk. Your hand pats your pocket."
+    ],
+    [
+     "Empty. You threw it out this morning."
+    ],
+    [
+     "Nicotine is leaving your blood fast."
+    ],
+    [
+     "Your brain notices the drop before you do."
+    ],
+    [
+     "Nicotine also gives your heart rate and blood pressure a short-term push."
+    ],
+    [
+     "Today, nothing is pushing."
+    ],
+    [
+     "Your friend Jordan, who quit last year, texts: how's it going?"
+    ],
+    [
+     "You type: fine. You are not fine."
+    ],
+    [
+     "And by tonight, your whole body has an opinion."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 1",
+   "name": "A Very Short Fuse",
+   "fact": "NCI: within 24 hours you may feel tense, agitated",
+   "fact_at": 2,
+   "lines": [
+    [
+     "The first day without nicotine, your fuse gets very short."
+    ],
+    [
+     "Someone chews a little too loudly. It feels personal."
+    ],
+    [
+     "Within a day of quitting, many people feel tense and on edge."
+    ],
+    [
+     "Restless. Irritable. Hard to focus."
+    ],
+    [
+     "You read the same email three times.",
+     "You read the same email 3 times."
+    ],
+    [
+     "Your brain got used to steady nicotine. Now it has to adjust."
+    ],
+    [
+     "Then night comes, and you lie awake, wired."
+    ],
+    [
+     "Trouble sleeping is a common part of nicotine withdrawal."
+    ],
+    [
+     "Jordan texts: the first few days are the worst. Hang in there."
+    ],
+    [
+     "And for many people, one day is harder than the rest."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 3",
+   "name": "The Hardest Day",
+   "fact": "NCI: withdrawal usually peaks in the first 3 days",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day three. For many people, this is the peak.",
+     "Day 3. For many people, this is the peak."
+    ],
+    [
+     "Middle of the night. You reach for the nightstand."
+    ],
+    [
+     "Nothing there. Just the charger cable."
+    ],
+    [
+     "Anxiety often builds over these first three days.",
+     "Anxiety often builds over these first 3 days."
+    ],
+    [
+     "Why so intense? Nicotine made your brain grow extra receptors for it."
+    ],
+    [
+     "In a brain-scan study, people who'd just quit smoking had about a quarter more."
+    ],
+    [
+     "All of them, waiting."
+    ],
+    [
+     "You text Jordan. She's awake. She gets it."
+    ],
+    [
+     "After tonight, it usually starts getting easier."
+    ],
+    [
+     "But your next test isn't in your body. It's at a party."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 5",
+   "name": "The Party Test",
+   "fact": "NHS: cravings usually last only a few minutes",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Day five. A friend holds out a vape at a party.",
+     "Day 5. A friend holds out a vape at a party."
+    ],
+    [
+     "The craving hits like a wave. What do you do?"
+    ],
+    [
+     "First: how long does a craving actually last?"
+    ],
+    [
+     "Guess."
+    ],
+    [
+     "Usually just a few minutes."
+    ],
+    [
+     "It feels like forever. It isn't."
+    ],
+    [
+     "So you have a line ready. No thanks, I quit."
+    ],
+    [
+     "You step outside and breathe slowly. In through your nose, out through your mouth."
+    ],
+    [
+     "The wave passes. You're still standing."
+    ],
+    [
+     "And the most surprising change is still coming, deep in your brain."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "WEEK 2",
+   "name": "Things Start to Ease",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Week two. You sit through a whole movie without stepping out.",
+     "Week 2. You sit through a whole movie without stepping out."
+    ],
+    [
+     "No vape break. No patting your pockets."
+    ],
+    [
+     "After the first week, withdrawal usually starts to ease."
+    ],
+    [
+     "The short fuse can take two to four weeks to settle.",
+     "The short fuse can take 2 to 4 weeks to settle."
+    ],
+    [
+     "So if you still snap at someone, that's normal."
+    ],
+    [
+     "And if you're under twenty-five, your brain is still developing.",
+     "And if you're under 25, your brain is still developing."
+    ],
+    [
+     "Nicotine can harm the parts that handle attention, learning and mood."
+    ],
+    [
+     "Now they keep developing without it."
+    ],
+    [
+     "Then week three brings a really bad day."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "WEEK 3",
+   "name": "The Slip",
+   "fact": "Slips are common in the first 3 months (NCI)",
+   "fact_at": 5,
+   "lines": [
+    [
+     "Week three. A terrible day. And someone offers you a vape.",
+     "Week 3. A terrible day. And someone offers you a vape."
+    ],
+    [
+     "You don't even think. One puff."
+    ],
+    [
+     "Then the guilt hits harder than the nicotine."
+    ],
+    [
+     "Is it over? Back to zero?"
+    ],
+    [
+     "No."
+    ],
+    [
+     "Slips are common, especially in the first three months.",
+     "Slips are common, especially in the first 3 months."
+    ],
+    [
+     "A slip is one bump in the road. Not the end of it."
+    ],
+    [
+     "Jordan asks one question: what set it off?"
+    ],
+    [
+     "A bad day, with a vape in reach. Now you know your trigger."
+    ],
+    [
+     "You're not back at day one. And soon, the cravings start to fade.",
+     "You're not back at day 1. And soon, the cravings start to fade."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "MONTH 1",
+   "name": "Cravings Back Off",
+   "fact": "NHS: cravings are hardest in the first 28 days",
+   "fact_at": 2,
+   "lines": [
+    [
+     "One month without nicotine, and the cravings start to back off.",
+     "1 month without nicotine, and the cravings start to back off."
+    ],
+    [
+     "Your coffee break is just a coffee break now."
+    ],
+    [
+     "Britain's health service says cravings are hardest in the first twenty-eight days.",
+     "Britain's health service says cravings are hardest in the first 28 days."
+    ],
+    [
+     "After that, they often get easier."
+    ],
+    [
+     "And your mood? This part surprises people."
+    ],
+    [
+     "A review of twenty-six studies found quitting smoking was linked to less anxiety, depression and stress.",
+     "A review of 26 studies found quitting smoking was linked to less anxiety, depression and stress."
+    ],
+    [
+     "For vaping, the research is newer."
+    ],
+    [
+     "But in one survey, nine in ten people who quit vaping said they felt less stressed, anxious or depressed.",
+     "But in one survey, 9 in 10 people who quit vaping said they felt less stressed, anxious or depressed."
+    ],
+    [
+     "Not everyone. But most."
+    ],
+    [
+     "And the biggest change is one you can't feel."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "MONTH 3",
+   "name": "Your Brain Resets",
+   "fact": "Study: receptor levels matched non-smokers at 6-12 weeks",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Three months in, something in your brain has quietly reset.",
+     "3 months in, something in your brain has quietly reset."
+    ],
+    [
+     "Remember those extra nicotine receptors from day three?",
+     "Remember those extra nicotine receptors from day 3?"
+    ],
+    [
+     "In that brain-scan study, how long until they matched people who'd never smoked?"
+    ],
+    [
+     "Guess."
+    ],
+    [
+     "Six to twelve weeks.",
+     "6 to 12 weeks."
+    ],
+    [
+     "Your brain adapted to nicotine. Now it's adapted back."
+    ],
+    [
+     "Then one ordinary morning, you wake up and reach for a glass of water."
+    ],
+    [
+     "Not the vape. You don't even notice until lunch."
+    ],
+    [
+     "That charger cable on the nightstand? It finally goes in the trash."
+    ],
+    [
+     "You text Jordan: three months. She sends back: told you.",
+     "You text Jordan: 3 months. She sends back: told you."
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 99,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "A hard first week, a slip you survive, and a brain that resets."
+    ],
+    [
+     "Talk to a doctor or pharmacist about the best way for you to quit. Free help is in the description."
+    ],
+    [
+     "Which day would be the hardest for you? Tell me in the comments."
+    ],
+    [
+     "Next time: what happens when you quit using your phone in bed. Subscribe, and I'll see you there."
+    ]
+   ]
+  }
+ ]
+}
