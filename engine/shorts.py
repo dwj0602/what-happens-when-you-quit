@@ -4,7 +4,7 @@ Usage: python engine/shorts.py EP
 Each Short is one full chapter: the 16:9 video in the middle, a blurred copy behind it, the chapter tag on top and
 "FULL VIDEO ON THE CHANNEL" below. Pick the chapters with script.json "shorts": ["scene_id", ...] (strongest first;
 Shorts are spread over the two days until the next video). How many: channel.json "shorts_count"
-(6, fewer when there are fewer chapters of 16 s or more), or script.json "shorts_count". script.json "shorts" lists the
+(5, fewer when there are fewer chapters of 16 s or more), or script.json "shorts_count". script.json "shorts" lists the
 chapters to use first; the rest are picked automatically.
 Also writes build/shorts.json with each clip's title and description, and a preview frame per clip in build/check/.
 """

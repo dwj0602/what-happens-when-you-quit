@@ -10,8 +10,8 @@ and `episode.json` to the `media` branch. The Make.com scenario "What Happens Wh
 (id 7349891, team 2335878) reads `media/episode.json` every day at **10:47 AM New York time**. For a new video number
 it uploads the video scheduled for its `publish_at` (**3:00 PM New York** on this channel's posting days: every other
 day from Dec 14, 2026, `cycle_anchor` in channel.json; the sister channels What If It Was You and Inside Out post on
-the days in between) and up to 6 Shorts, spread evenly from 8 AM to 9 PM over the two days until the next video
-(about 3 a day, see `engine/schedule.py`), and remembers them in data store 221730 ("What Happens When You
+the days in between) and up to 5 Shorts, spread evenly from 8 AM to 9 PM over the two days until the next video
+(about 2-3 a day, see `engine/schedule.py`), and remembers them in data store 221730 ("What Happens When You
 Quit uploads", keys `ep<N>` and `<N>-shorts`). Schedule and labels live in `channel.json`.
 This task runs every night at 10:13 PM New York. Step 0 makes it a no-op while the last video is still queued, so it
 builds on the evening a video goes public, and the new video goes public at 3 PM two days later.
@@ -86,6 +86,14 @@ bash setup.sh          # packages, Kokoro model (~350 MB), fonts. Must end with 
 3. Otherwise take the first `todo`. Never two videos about the same habit within 7 days. Never pick a topic only
    because it is trending if it breaks the content rules.
 
+**Pick subjects people already search for (added Dec 18, 2026; Shorts views showed it).** The topic is a real,
+named thing, event or habit with search demand this month: check with 2-3 WebSearches that people are talking about it
+now. An invented scenario is fine only when it is tied to a real, named subject in the title and in line 1 of each
+chapter. The content rules above still win.
+For this channel: habits with steady search that the content rules allow (alcohol with its safety note, energy
+drinks, phone scrolling). Tie the opening to a dated reason when there is one (Dry January from late December, a new
+study this week).
+
 The next `todo` after it is teased in the outro ("TOMORROW: WHAT HAPPENS WHEN YOU QUIT ___"). If fewer than 10 `todo`
 remain, append 15 new ones in the same format that obey the content rules (good kinds: substances and nicotine
 products, screen and phone habits, sleep habits, everyday habits with real research; follow-up angles on big topics
@@ -157,9 +165,14 @@ over every rule here.
   real, safe strategies from the sources. The close's comment question can refer back to it.
 - **Vary the rhythm.** Mix 2-4 word punches with longer lines. At most one one-word line per chapter.
 - **Cut anything that only explains.** Never pad to reach the runtime; add a better real detail instead.
-- **Every chapter must work as a Short** (up to 6 become Shorts, watched by people who never saw the video). Line 1 of each
+- **Every chapter must work as a Short** (the best 5 become Shorts, watched by people who never saw the video). Line 1 of each
   chapter is a vivid change or surprising number under 12 words that makes sense with no context; the chapter's last
   line lands on its own.
+- **Line 1 of every chapter names the subject in plain words** (added Dec 18, 2026), so a viewer who lands on its Short
+  knows what the video is about within 2 seconds. Use the word a person would search for ("vaping", "drinking", "smoking"), not a pronoun
+  or a scene detail alone. Example: "Day three without vaping. For many people, this is the peak." not "Day three. For many people, this
+  is the peak." Before drawing scenes, count the chapters whose line 1 contains the topic
+  word; every one must pass.
 
 **Story rules (added Dec 13, 2026: Daniel asked for videos that tell a story and are entertaining, not just facts).**
 These sit on top of the hook and engagement rules; the content rules above still win over every rule here.
@@ -259,7 +272,7 @@ Poll with `sleep 570; tail -3 build/render.log` (every 9.5 minutes, to save usag
 python3 engine/mix.py episodes/epNN-slug        # add 12-20 cues in episodes/epNN-slug/sfx.py: most cuts, every reveal; never louder than the voice
 python3 engine/assemble.py episodes/epNN-slug   # -> build/final.mp4
 python3 engine/thumb.py episodes/epNN-slug      # -> build/thumbnail.jpg (Read it)
-python3 engine/shorts.py episodes/epNN-slug     # -> build/short1.mp4 ... short6.mp4
+python3 engine/shorts.py episodes/epNN-slug     # -> build/short1.mp4 ... short5.mp4
 ```
 
 Music (changed Dec 13, 2026, Daniel found the old ambient pad sleepy): `engine/score.py` generates a beat-driven score in the style set by channel.json `"music"`. It builds in the cold open, drops on the title line and on every chapter, breaks down under each chapter's last line, and stops under punch lines of 3 words or fewer. In sfx.py, `STOPS(L, D)` adds extra silent beats before a big reveal and `DRIVE(L, D)` adds double-time hats for climaxes. Never go back to slow ambient music.
@@ -273,7 +286,8 @@ tracks into this public repo, and never add or remove tracks yourself.
 Thumbnail: the left half is a "before" moment (early, smoky), the right half an "after" moment (late, healthy); set
 `left_label`/`right_label` (e.g. "DAY 1" / "YEAR 1") and a 1-3 word `word` that adds to the title, never repeats it.
 Set `"shorts"` in script.json to the most gripping chapters, strongest first (the first posts about an hour after
-the video goes public; up to 6 are made, and shorts.py fills the rest with other chapters of 16-60 s). Each must be
+the video goes public; up to 5 are made (Dec 18, 2026, Daniel's choice: fewer, stronger Shorts), and shorts.py fills
+the rest with other chapters of 16-60 s). Pick chapters whose line 1 names the subject and that land alone. Each must be
 16-60 s. Read every preview in `build/check/`.
 
 ## 10. `meta.json`
