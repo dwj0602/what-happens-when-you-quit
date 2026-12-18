@@ -1,5 +1,13 @@
 # What Happens When You Quit
 
+**Run this first, before opening RUNBOOK.md** (added Dec 18, 2026 to save usage on nights with nothing to build):
+
+```bash
+python3 -c 'import json,datetime as d;e=json.load(open("episodes.json"));l=max(e,key=lambda x:x["publish_at"]) if e else None;print("QUEUED: %s %d goes public %s" % ("Video",l["episode"],l["publish_at_local"]) if l and d.datetime.fromisoformat(l["publish_at"].replace("Z","+00:00"))>d.datetime.now(d.timezone.utc) else "BUILD")'
+```
+If it prints `QUEUED`, stop right away without reading RUNBOOK.md, and reply with that line plus "nothing to do."
+If it prints `BUILD`, follow RUNBOOK.md from step 0 (step 0 there also checks that Make picked up the last video).
+
 This repo makes videos for the What Happens When You Quit YouTube channel (@WhatHappensWhenYouQuit: "What Happens When
 You Quit ___", a day-by-day timeline of what changes in your body and life after quitting a habit). One video every other day (since Dec 13, 2026) and Shorts every day.
 

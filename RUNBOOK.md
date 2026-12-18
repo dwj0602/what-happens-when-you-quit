@@ -56,10 +56,12 @@ Budget: about 2-3 hours. Rendering takes 15-30 minutes on 2 CPUs.
 ## 0. Should this run do anything?
 
 ```bash
-python3 -c "import json;e=json.load(open('episodes.json'));print(e[-1] if e else 'no episodes yet')"
+python3 -c "import json;e=json.load(open('episodes.json'));print(max(e,key=lambda x:x['publish_at']) if e else 'no episodes yet')"
 ```
-- If the last video's `publish_at` is in the future, **stop now** and reply "Video N is already queued for <date>;
-  nothing to do."
+- If the latest `publish_at` in `episodes.json` is in the future (the next video is already queued), **stop now** and
+  reply "Video N is already queued for <date>; nothing to do." Use the latest date, not the last entry: entries can be
+  out of order, and the build task runs on consecutive nights, so the last entry alone can trigger a second build while
+  one is still queued (fixed Dec 18, 2026, as on the sister channels).
 - If there is a last video and its `publish_at` has passed, check Make picked it up: with the Make tools
   (`data-store-records_list` on data store 221730), look for the key `ep<N>`. If it is missing, Make never uploaded
   video N (the scenario is off, or its YouTube connection is broken). **Stop**, do not overwrite the media branch,
@@ -249,7 +251,7 @@ every frame against the content rules (nothing graphic, no brands, no body-shape
 ```bash
 cd episodes/epNN-slug && nohup python3 ../../engine/render.py . --jobs 2 > build/render.log 2>&1 &
 ```
-Poll with `sleep 300; tail -3 build/render.log` (shell calls time out after 10 minutes). Every scene must end `rc=0`.
+Poll with `sleep 570; tail -3 build/render.log` (every 9.5 minutes, to save usage) (shell calls time out after 10 minutes). Every scene must end `rc=0`.
 
 ## 9. Sound, assembly, thumbnail, Shorts
 
