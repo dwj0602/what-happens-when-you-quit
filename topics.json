@@ -45,7 +45,8 @@
   "slug": "phone-in-bed",
   "topic": "Using Your Phone in Bed",
   "angle": "night 1 -> week 1 -> week 2-4: falling asleep faster, melatonin, sleep quality, morning mood; research from sleep medicine (AASM, NIH, sleep studies)",
-  "status": "todo"
+  "status": "done",
+  "episode": 6
  },
  {
   "slug": "energy-drinks",

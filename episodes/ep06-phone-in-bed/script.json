@@ -1,0 +1,424 @@
+{
+ "episode": 6,
+ "slug": "phone-in-bed",
+ "topic": "Using Your Phone in Bed",
+ "title": "What Happens When You Quit Using Your Phone in Bed",
+ "next_topic": "Energy Drinks",
+ "short_kicker": "WHAT HAPPENS WHEN YOU QUIT YOUR PHONE IN BED",
+ "highlight": [
+  "melatonin",
+  "Guess",
+  "minutes",
+  "sharper",
+  "zero",
+  "automatic",
+  "average",
+  "yours"
+ ],
+ "voice": "af_bella",
+ "speed": 1.0,
+ "thumb": {
+  "left": [
+   "open",
+   5.5
+  ],
+  "right": [
+   "c7",
+   28.0
+  ],
+  "word": "66 DAYS LATER",
+  "left_label": "NIGHT 1",
+  "right_label": "DAY 66"
+ },
+ "shorts": [
+  "c4",
+  "c6",
+  "c3",
+  "c7",
+  "c2"
+ ],
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Screens at night pushed people's body clocks back over an hour.",
+     "Screens at night pushed people's body clocks back over 1 hour."
+    ],
+    [
+     "One forty-seven a.m. You're still scrolling.",
+     "1:47 AM. You're still scrolling."
+    ],
+    [
+     "So which night without it is hardest? And what do you get back?"
+    ],
+    [
+     "Your alarm goes off in five hours.",
+     "Your alarm goes off in 5 hours."
+    ],
+    [
+     "You've started every day exhausted for months."
+    ],
+    [
+     "So tonight, your phone sleeps in the kitchen."
+    ],
+    [
+     "One number decides whether this sticks. We'll get there."
+    ],
+    [
+     "This is what happens when you quit, day by day."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "NIGHT 1",
+   "name": "Your Hand Still Reaches",
+   "fact": "87% of Americans sleep with their phone in the bedroom",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Night one without your phone in bed. Your hand still reaches.",
+     "Night 1 without your phone in bed. Your hand still reaches."
+    ],
+    [
+     "The nightstand. Nothing there."
+    ],
+    [
+     "Just a cheap alarm clock you bought today."
+    ],
+    [
+     "You're not weird for reaching."
+    ],
+    [
+     "A sleep-medicine survey found eighty-seven percent of Americans sleep with their phone in the bedroom.",
+     "A sleep-medicine survey found 87% of Americans sleep with their phone in the bedroom."
+    ],
+    [
+     "So tonight, you're the odd one out."
+    ],
+    [
+     "A study out this month found teens spend about fifty minutes on their phones late on school nights.",
+     "A study out this month found teens spend about 50 minutes on their phones late on school nights."
+    ],
+    [
+     "And the morning alarm never moves."
+    ],
+    [
+     "The room is darker than you remember."
+    ],
+    [
+     "No glow on the ceiling. Just quiet."
+    ],
+    [
+     "And your brain has no idea what to do with quiet."
+    ],
+    [
+     "But that light you just took away? It mattered more than you think."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "NIGHT 2",
+   "name": "Your Sleep Signal Returns",
+   "fact": "Screens before bed shifted the body clock 1+ hour",
+   "fact_at": 8,
+   "lines": [
+    [
+     "Night two without your phone in bed, and something in your brain changes.",
+     "Night 2 without your phone in bed, and something in your brain changes."
+    ],
+    [
+     "As it gets dark, your brain releases melatonin."
+    ],
+    [
+     "It's the signal that says: time to sleep."
+    ],
+    [
+     "Bright screens, especially blue light, hold that signal back."
+    ],
+    [
+     "Your phone screen is full of that blue light."
+    ],
+    [
+     "In a Harvard study, people read on a glowing tablet before bed for five nights.",
+     "In a Harvard study, people read on a glowing tablet before bed for 5 nights."
+    ],
+    [
+     "Then they read paper books instead."
+    ],
+    [
+     "With the tablet, they took longer to fall asleep."
+    ],
+    [
+     "Their body clock shifted back more than an hour.",
+     "Their body clock shifted back more than 1 hour."
+    ],
+    [
+     "And the next morning, they felt sleepier."
+    ],
+    [
+     "Tonight, your signal gets through. But night three has other plans."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "NIGHT 3",
+   "name": "The Hardest Night",
+   "fact": "Sleep experts: power down 30-60 min before bed",
+   "fact_at": 6,
+   "lines": [
+    [
+     "Night three without your phone in bed. You can't sleep.",
+     "Night 3 without your phone in bed. You can't sleep."
+    ],
+    [
+     "Eleven fifty-two. Wide awake. Bored out of your mind.",
+     "11:52 PM. Wide awake. Bored out of your mind."
+    ],
+    [
+     "Your phone is in the kitchen. Twenty steps away."
+    ],
+    [
+     "And your sister Maya always texts at midnight."
+    ],
+    [
+     "So. Do you go get it?"
+    ],
+    [
+     "Sleep doctors suggest a better move."
+    ],
+    [
+     "Power down well before bed, and build a calm routine."
+    ],
+    [
+     "Even the CDC's advice is simple: get devices out of the bedroom."
+    ],
+    [
+     "A paper book. A journal. A warm shower."
+    ],
+    [
+     "You read a few pages. Your eyes get heavy."
+    ],
+    [
+     "And a week from now, you'll see what this is buying you."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "WEEK 1",
+   "name": "Time Comes Back",
+   "fact": "Each hour of screens in bed: about 24 min less sleep",
+   "fact_at": 6,
+   "lines": [
+    [
+     "One week without your phone in bed, and the nights feel longer.",
+     "1 week without your phone in bed, and the nights feel longer."
+    ],
+    [
+     "Not slower. Longer. Like someone added time."
+    ],
+    [
+     "So what was the phone really costing you?"
+    ],
+    [
+     "Researchers in Norway studied about forty thousand students.",
+     "Researchers in Norway studied about 40,000 students."
+    ],
+    [
+     "Each extra hour on a screen after getting into bed cost how much sleep?"
+    ],
+    [
+     "Guess."
+    ],
+    [
+     "About twenty-four minutes. Every night.",
+     "About 24 minutes. Every night."
+    ],
+    [
+     "That's a whole sitcom episode. Every single night."
+    ],
+    [
+     "Those students were also more likely to have insomnia symptoms."
+    ],
+    [
+     "In another study, gaming and multitasking in bed hit hardest."
+    ],
+    [
+     "Every extra ten minutes of it cost almost as much sleep.",
+     "Every extra 10 minutes of it cost almost as much sleep."
+    ],
+    [
+     "But more sleep isn't the most surprising change. That one's in your head."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "WEEK 2",
+   "name": "Your Brain Sharpens",
+   "fact": "NIH: good sleep improves learning, problem-solving",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Two weeks without your phone in bed. Your brain feels sharper.",
+     "2 weeks without your phone in bed. Your brain feels sharper."
+    ],
+    [
+     "At work, you catch a mistake before anyone else does."
+    ],
+    [
+     "That's not luck. Sleep does real work on your brain."
+    ],
+    [
+     "The NIH says a good night's sleep improves learning and problem-solving."
+    ],
+    [
+     "When sleep runs short, people react slower and make more mistakes."
+    ],
+    [
+     "You remember a new coworker's name on the first try."
+    ],
+    [
+     "Adults need at least seven hours a night. For once, you're getting them.",
+     "Adults need at least 7 hours a night. For once, you're getting them."
+    ],
+    [
+     "To be honest, not every night is perfect."
+    ],
+    [
+     "One big Canadian study found the clearest gains: sleep that's more regular, and more satisfying."
+    ],
+    [
+     "Satisfying. You'd forgotten sleep could feel like that."
+    ],
+    [
+     "Which is exactly why week three hurts so much."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "WEEK 3",
+   "name": "The Slip",
+   "fact": "UCL study: one missed day barely slowed a new habit",
+   "fact_at": 7,
+   "lines": [
+    [
+     "Week three. A terrible day. The phone comes back to bed.",
+     "Week 3. A terrible day. The phone comes back to bed."
+    ],
+    [
+     "Just five minutes, you tell yourself."
+    ],
+    [
+     "One thirty a.m. Still scrolling.",
+     "1:30 AM. Still scrolling."
+    ],
+    [
+     "The alarm goes off. The old tired feeling is back."
+    ],
+    [
+     "And you think: I blew it. Back to zero."
+    ],
+    [
+     "You didn't."
+    ],
+    [
+     "Researchers at University College London followed people building a new daily habit."
+    ],
+    [
+     "Missing one day had little impact on how the habit grew."
+    ],
+    [
+     "One night isn't the habit. The habit is what you do next."
+    ],
+    [
+     "So tonight, the phone goes back to the kitchen. And that study had one more number."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "DAY 66",
+   "name": "It's Just Normal Now",
+   "fact": "New habits took 66 days on average to feel automatic",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Day sixty-six without your phone in bed. You don't even think about it.",
+     "Day 66 without your phone in bed. You don't even think about it."
+    ],
+    [
+     "Remember the number that decides whether this sticks?"
+    ],
+    [
+     "In that study, how long did a new habit take to feel automatic?"
+    ],
+    [
+     "Guess."
+    ],
+    [
+     "Sixty-six days, on average.",
+     "66 days, on average."
+    ],
+    [
+     "Longer than most people expect."
+    ],
+    [
+     "For some, it took weeks. For others, many months."
+    ],
+    [
+     "So if week three felt hard, that's normal."
+    ],
+    [
+     "Tonight, the only light in the room is your alarm clock."
+    ],
+    [
+     "Morning. It rings, and you actually get up."
+    ],
+    [
+     "Maya texts: who are you, and why are you awake?"
+    ],
+    [
+     "The first hour of your day is yours again."
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 99,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "A strange first night, a slip you survive, and a brain that finally gets to rest."
+    ],
+    [
+     "If sleep stays hard for weeks, talk to a doctor about it."
+    ],
+    [
+     "Which night would be the hardest for you? Tell me in the comments."
+    ],
+    [
+     "Next time: what happens when you quit energy drinks."
+    ]
+   ]
+  }
+ ]
+}

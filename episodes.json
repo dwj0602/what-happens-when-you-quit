@@ -43,5 +43,14 @@
   "publish_at_local": "Wed Dec 16 2026 03:00 PM ET",
   "duration_s": 306.4,
   "created_at": "2026-12-15T03:56:54Z"
+ },
+ {
+  "episode": 6,
+  "slug": "phone-in-bed",
+  "title": "What Happens When You Quit Using Your Phone in Bed",
+  "publish_at": "2026-12-18T20:00:00Z",
+  "publish_at_local": "Fri Dec 18 2026 03:00 PM ET",
+  "duration_s": 311.1,
+  "created_at": "2026-12-18T11:28:00Z"
  }
 ]
