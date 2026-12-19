@@ -1,0 +1,450 @@
+{
+ "episode": 7,
+ "slug": "energy-drinks",
+ "topic": "Energy Drinks",
+ "title": "What Happens When You Quit Energy Drinks (Day by Day)",
+ "next_topic": "Biting Your Nails",
+ "short_kicker": "WHAT HAPPENS WHEN YOU QUIT ENERGY DRINKS",
+ "highlight": [
+  "3x",
+  "Guess",
+  "11",
+  "half",
+  "yours",
+  "calm"
+ ],
+ "voice": "af_bella",
+ "speed": 1.0,
+ "thumb": {
+  "left": [
+   "open",
+   13.0
+  ],
+  "right": [
+   "c8",
+   12.0
+  ],
+  "word": "1 MONTH LATER",
+  "left_label": "DAY 1",
+  "right_label": "MONTH 1"
+ },
+ "shorts": [
+  "c7",
+  "c3",
+  "c5",
+  "c6",
+  "c4"
+ ],
+ "scenes": [
+  {
+   "id": "open",
+   "level": 0,
+   "name": "Cold open",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "Ounce for ounce, some energy drinks triple coffee's caffeine.",
+     "Ounce for ounce, some energy drinks have 3x coffee's caffeine."
+    ],
+    [
+     "Two a.m. Your heart is pounding. You can't sleep.",
+     "2 AM. Your heart is pounding. You can't sleep."
+    ],
+    [
+     "So which day of quitting is hardest? And what do you get back?"
+    ],
+    [
+     "Three cans today. Same as every day.",
+     "3 cans today. Same as every day."
+    ],
+    [
+     "One for the drive. One at lunch. One at four.",
+     "1 for the drive. 1 at lunch. 1 at 4."
+    ],
+    [
+     "You just want to wake up without needing one."
+    ],
+    [
+     "So tomorrow, the cans stop."
+    ],
+    [
+     "One study shows what they cost your sleep. We'll get there."
+    ],
+    [
+     "This is what happens when you quit, day by day."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "HOUR 12",
+   "name": "Your Head Starts to Throb",
+   "fact": "Withdrawal usually starts 12-24 hours after the last dose",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Twelve hours without energy drinks, and your head starts to throb.",
+     "12 hours without energy drinks, and your head starts to throb."
+    ],
+    [
+     "Eight a.m. Normally, the first can is open by now.",
+     "8 AM. Normally, the first can is open by now."
+    ],
+    [
+     "Energy drinks run on caffeine. And your brain got used to it."
+    ],
+    [
+     "Take it away, and withdrawal usually starts within twelve to twenty-four hours.",
+     "Take it away, and withdrawal usually starts within 12 to 24 hours."
+    ],
+    [
+     "That's normal. Annoying, but normal."
+    ],
+    [
+     "In studies, up to half of people get a withdrawal headache."
+    ],
+    [
+     "The FDA says caffeine withdrawal isn't considered dangerous."
+    ],
+    [
+     "But if you have a heart condition, are pregnant, or take medicine, talk to your doctor first."
+    ],
+    [
+     "At work, the break room fridge hums. Your coworker Dee grabs a can."
+    ],
+    [
+     "You grab water instead. But the worst usually lands on day two.",
+     "You grab water instead. But the worst usually lands on day 2."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "DAY 2",
+   "name": "The Hardest Day",
+   "fact": "Withdrawal usually peaks about 1-2 days in",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Day two without energy drinks. This is usually the peak.",
+     "Day 2 without energy drinks. This is usually the peak."
+    ],
+    [
+     "You're tired in a way that sleep doesn't fix."
+    ],
+    [
+     "Foggy. Cranky. You read the same message three times.",
+     "Foggy. Cranky. You read the same message 3 times."
+    ],
+    [
+     "Researchers found withdrawal usually peaks between one and two days in.",
+     "Researchers found withdrawal usually peaks between 1 and 2 days in."
+    ],
+    [
+     "So if today feels awful, it's not you. It's the timeline."
+    ],
+    [
+     "For about one in eight people, it's rough enough to get in the way of the day.",
+     "For about 1 in 8 people, it's rough enough to get in the way of the day."
+    ],
+    [
+     "For most people, it's hard, but manageable."
+    ],
+    [
+     "At three p.m., Dee cracks open a can right next to you.",
+     "At 3 PM, Dee cracks open a can right next to you."
+    ],
+    [
+     "You hear the hiss. Your hand twitches."
+    ],
+    [
+     "And tomorrow, you'll have to make a choice."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "DAY 3",
+   "name": "The 3 PM Choice",
+   "fact": "FDA: if you cut back, do it gradually",
+   "fact_at": 5,
+   "lines": [
+    [
+     "Day three without energy drinks. Three p.m. The slump hits.",
+     "Day 3 without energy drinks. 3 PM. The slump hits."
+    ],
+    [
+     "Dee holds out a cold can. \"Just one. You look wrecked.\""
+    ],
+    [
+     "You have five seconds. What do you do?",
+     "You have 5 seconds. What do you do?"
+    ],
+    [
+     "First, drink a glass of water."
+    ],
+    [
+     "Then swap in something warm without caffeine, like herbal tea."
+    ],
+    [
+     "And if quitting all at once is too much, the FDA says cut back gradually."
+    ],
+    [
+     "A little less each day still counts."
+    ],
+    [
+     "You say, \"I'm good.\" Dee shrugs."
+    ],
+    [
+     "And that night, something in your chest feels different."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "DAY 5",
+   "name": "Your Heartbeat Settles",
+   "fact": "FDA: too much caffeine can make your heart race",
+   "fact_at": 2,
+   "lines": [
+    [
+     "Day five without energy drinks. In bed, your heartbeat is just a heartbeat.",
+     "Day 5 without energy drinks. In bed, your heartbeat is just a heartbeat."
+    ],
+    [
+     "No pounding. No flutter at two a.m.",
+     "No pounding. No flutter at 2 AM."
+    ],
+    [
+     "The FDA lists a racing heart and jitters as signs of too much caffeine."
+    ],
+    [
+     "In one study, young adults drank thirty-two ounces of energy drink in an hour.",
+     "In one study, young adults drank 32 ounces of energy drink in an hour."
+    ],
+    [
+     "That's a lot, fast."
+    ],
+    [
+     "Four hours later, their blood pressure was higher than with a dummy drink.",
+     "4 hours later, their blood pressure was higher than with a dummy drink."
+    ],
+    [
+     "And their hearts took a little longer to reset between beats."
+    ],
+    [
+     "The researchers think it may be more than the caffeine alone."
+    ],
+    [
+     "It was a small study. But your heart is off that ride now."
+    ],
+    [
+     "And then, on day seven, the news finds you.",
+     "And then, on day 7, the news finds you."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "WEEK 1",
+   "name": "The Headline",
+   "fact": "Early research: can't prove the drinks caused it",
+   "fact_at": 7,
+   "lines": [
+    [
+     "One week without energy drinks, and a headline stops your scroll.",
+     "1 week without energy drinks, and a headline stops your scroll."
+    ],
+    [
+     "Researchers studied over twenty-eight thousand reports to the FDA about energy drinks and stimulant products.",
+     "Researchers studied over 28,000 reports to the FDA about energy drinks and stimulant products."
+    ],
+    [
+     "They compared them with products that have no caffeine or stimulants."
+    ],
+    [
+     "Reports of cardiac arrest were how many times more common?"
+    ],
+    [
+     "Guess."
+    ],
+    [
+     "About eleven times.",
+     "About 11 times."
+    ],
+    [
+     "That sounds terrifying. So here's the honest part."
+    ],
+    [
+     "It's early research. It can't prove the drinks caused those problems."
+    ],
+    [
+     "One researcher said the risk is probably small if you drink one now and then."
+    ],
+    [
+     "But the biggest change isn't in the news. It's in your bed."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "WEEK 2",
+   "name": "The Slip",
+   "fact": "Withdrawal usually ends within 2-9 days",
+   "fact_at": 5,
+   "lines": [
+    [
+     "Week two without energy drinks. A double shift. You're running on empty.",
+     "Week 2 without energy drinks. A double shift. You're running on empty."
+    ],
+    [
+     "On the way in, you grab a can. Just this once."
+    ],
+    [
+     "By midnight, you're wide awake, staring at the ceiling."
+    ],
+    [
+     "And you think: I wrecked it. Back to day one.",
+     "And you think: I wrecked it. Back to day 1."
+    ],
+    [
+     "You didn't."
+    ],
+    [
+     "For most people, caffeine withdrawal is over within two to nine days.",
+     "For most people, caffeine withdrawal is over within 2 to 9 days."
+    ],
+    [
+     "You already got through the hardest part."
+    ],
+    [
+     "One can is one can. Tomorrow is what counts."
+    ],
+    [
+     "So the next morning, you fill a water bottle and walk past the store."
+    ],
+    [
+     "And a week later, you find out what the cans were costing your nights."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "WEEK 3",
+   "name": "The Sleep You Get Back",
+   "fact": "Daily drinkers slept about 30 min less (53,266 students)",
+   "fact_at": 6,
+   "lines": [
+    [
+     "Three weeks without energy drinks. You wake up before your alarm.",
+     "3 weeks without energy drinks. You wake up before your alarm."
+    ],
+    [
+     "Remember that study about your sleep? Here it is."
+    ],
+    [
+     "In Norway, researchers asked over fifty-three thousand students about energy drinks and sleep.",
+     "In Norway, researchers asked over 53,000 students about energy drinks and sleep."
+    ],
+    [
+     "Daily drinkers slept less. How much less?"
+    ],
+    [
+     "Guess."
+    ],
+    [
+     "About half an hour a night."
+    ],
+    [
+     "Every night. It adds up fast."
+    ],
+    [
+     "Insomnia was more common too, for both men and women."
+    ],
+    [
+     "Even drinking them a few times a month was linked to more sleep problems."
+    ],
+    [
+     "It's an observational study, so it can't prove cause. But your mornings feel the difference."
+    ],
+    [
+     "And tomorrow at three, Dee will test you one last time.",
+     "And tomorrow at 3, Dee will test you one last time."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "MONTH 1",
+   "name": "Your Own Energy",
+   "fact": "FDA: up to 400 mg of caffeine a day for most healthy adults",
+   "fact_at": 5,
+   "lines": [
+    [
+     "One month without energy drinks, and afternoons feel different.",
+     "1 month without energy drinks, and afternoons feel different."
+    ],
+    [
+     "Dee holds out a can. \"Want one?\""
+    ],
+    [
+     "\"No thanks.\" And you actually mean it."
+    ],
+    [
+     "Your energy isn't borrowed anymore. It's yours."
+    ],
+    [
+     "To be fair, caffeine isn't the enemy for most healthy adults."
+    ],
+    [
+     "The FDA says up to four hundred milligrams a day isn't generally linked to harm.",
+     "The FDA says up to 400 mg a day isn't generally linked to harm."
+    ],
+    [
+     "But energy drinks make it easy to blow past that, fast."
+    ],
+    [
+     "And never mix them with alcohol. Caffeine can make you feel less drunk than you are."
+    ],
+    [
+     "Two a.m. tonight? You're asleep. Heart calm.",
+     "2 AM tonight? You're asleep. Heart calm."
+    ],
+    [
+     "That's what you quit for."
+    ]
+   ]
+  },
+  {
+   "id": "close",
+   "level": 99,
+   "name": "Close",
+   "fact": null,
+   "fact_at": null,
+   "lines": [
+    [
+     "A pounding headache, a hard day two, a slip you survive, and nights you get back.",
+     "A pounding headache, a hard day 2, a slip you survive, and nights you get back."
+    ],
+    [
+     "Your doctor or pharmacist can help you find the best way to cut back."
+    ],
+    [
+     "Which day would be the hardest for you? Tell me in the comments."
+    ],
+    [
+     "Next, what happens when you quit biting your nails. Subscribe, and I'll see you there."
+    ]
+   ]
+  }
+ ]
+}

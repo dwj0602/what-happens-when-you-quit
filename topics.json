@@ -52,7 +52,9 @@
   "slug": "energy-drinks",
   "topic": "Energy Drinks",
   "angle": "last can -> day 1-2 withdrawal -> week 1 heart rate and sleep -> week 2-4 steady energy -> money; caffeine amounts vs FDA guidance; no brands, no sugar or diet talk",
-  "status": "todo"
+  "status": "done",
+  "why": "Video 6 promised it next; Nov 2026 American Heart Association meeting report on energy drinks and heart events in young adults is still in the news, and energy drink sales are booming.",
+  "episode": 7
  },
  {
   "slug": "nail-biting",
