@@ -256,7 +256,8 @@ voice, glyphs rendering as boxes, flat white blowouts, empty static shots, anyth
 ```bash
 python3 engine/render.py episodes/epNN-slug --sheet      # 3 stills per scene -> build/sheets/sheet_*.jpg
 ```
-Open **every** sheet with the Read tool. Fix and re-run. At least two rounds; the second must be clean. Also check
+Make small inspection copies first (`python3 engine/qa_copies.py episodes/epNN-slug/build/sheets/sheet_*.jpg`, ~1024px JPEG q75
+in `build/qa/`; Dec 20, 2026, to save usage) and open **every** copy with the Read tool. Fix and re-run. At least two rounds; the second must be clean. Also check
 every frame against the content rules (nothing graphic, no brands, no body-shape images, numbers match the script).
 
 ## 8. Render (background, ~15-30 min)
@@ -264,7 +265,9 @@ every frame against the content rules (nothing graphic, no brands, no body-shape
 ```bash
 cd episodes/epNN-slug && nohup python3 ../../engine/render.py . --jobs 2 > build/render.log 2>&1 &
 ```
-Poll with `sleep 570; tail -3 build/render.log` (every 9.5 minutes, to save usage) (shell calls time out after 10 minutes). Every scene must end `rc=0`.
+Don't poll on a timer (removed Dec 20, 2026). Wait for the render process itself, which returns the moment it ends:
+`timeout 590 tail --pid=$(pgrep -f 'engine/render.py . --jobs' | head -1) -f /dev/null; tail -3 build/render.log`
+(repeat only if it timed out, since shell calls stop after 10 minutes). Routine builds now render in GitHub Actions, not here. Every scene must end `rc=0`.
 
 ## 9. Sound, assembly, thumbnail, Shorts
 
@@ -288,7 +291,7 @@ Thumbnail: the left half is a "before" moment (early, smoky), the right half an 
 Set `"shorts"` in script.json to the most gripping chapters, strongest first (the first posts about an hour after
 the video goes public; up to 5 are made (Dec 18, 2026, Daniel's choice: fewer, stronger Shorts), and shorts.py fills
 the rest with other chapters of 16-60 s). Pick chapters whose line 1 names the subject and that land alone. Each must be
-16-60 s. Read every preview in `build/check/`.
+16-60 s. Read every preview in `build/check/` (as an inspection copy: `python3 engine/qa_copies.py` on them, then read `build/qa/`).
 
 ## 10. `meta.json`
 
@@ -330,7 +333,7 @@ scenario for this channel yet, so localizations.json just waits on the media bra
 ```bash
 python3 engine/validate.py episodes/epNN-slug
 ```
-Must print VALIDATION PASSED. Read the 8 frames in `build/check/` and the Shorts previews. Fix anything broken.
+Must print VALIDATION PASSED. Make inspection copies (`python3 engine/qa_copies.py episodes/epNN-slug/build/check/*.jpg`) and read the 8 frames and the Shorts previews from `build/qa/`. Fix anything broken.
 Re-read the script against your notes: every number and every timeline step must match a source you read.
 
 ## 12. Publish
@@ -351,5 +354,27 @@ not happy with. If you stopped without publishing, say exactly why.
 - **Pacing:** add a visual or audio change every 15-20 seconds (new shot, camera move, counter/graphic pop, or SFX cue) to hold retention.
 - **Bridge Shorts to the full video:** end every Short on a punchy payoff or cliffhanger pointing viewers to the full episode (Related video).
 
+## Engagement formats (Dec 20, 2026, Daniel's choice)
+These stack on the hook and pacing rules above. `engine/build_episode.py` gives Gemini the same rules.
+
+### What Happens When You Quit: level unlocked ladder
+Frame every day or milestone as a visible level the viewer unlocks ("DAY 3 UNLOCKED" badge pop with a progress bar),
+escalate so the biggest change comes last, and tease that final level in the intro. Every health rule above still applies.
+
+### Brain tricks and psychology experiments, only when relevant
+When it fits the topic naturally, add ONE short "try it right now" moment the viewer does in real time: a quick illusion,
+memory or attention test, or a "your brain is lying to you right now" reveal, with a short pause line ("Try it. Three
+seconds.") and then why it works. It must be a real, well-documented effect listed in meta.json sources, safe to try
+anywhere, and make no medical claims. Skip it when it would feel forced; never more than one per video.
+
+### Shorts end on an open loop
+The last line of every chapter picked for `"shorts"` is a cliffhanger only the full video closes (it is linked as the
+Related video), never a closed summary.
+
 ## Automated builds (GitHub Actions + Gemini)
 Routine builds can run automatically via `.github/workflows/build-video.yml` and `engine/build_episode.py` using Google Gemini (`GEMINI_API_KEY` secret) for scriptwriting, scene code, and all visual QA checks. See `GEMINI_ACTIONS.md` for maintenance details.
+
+Every visual check stays: the drawing example, every contact sheet, the final 8 frames, every Short preview and the
+thumbnail. Gemini Vision looks at the same 1024px q75 inspection copies (`build/qa/`, kept as a workflow artifact). If any
+check fails, the workflow stops without publishing and opens a GitHub Issue (title starts `[auto-build]`) for Claude or
+Daniel to review. Real publishes need the `CHANNEL_MUSIC_TOKEN` secret (read access to `dwj0602/channel-music`).
