@@ -6,6 +6,7 @@
  "raw": "https://raw.githubusercontent.com/dwj0602/what-happens-when-you-quit/media",
  "cadence": "every_other_day",
  "publish_hour": 15,
+ "bank_min_gap_hours": 44,
  "make_check": [
   10,
   47
