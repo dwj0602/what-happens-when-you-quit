@@ -21,3 +21,4 @@ You Quit ___", a day-by-day timeline of what changes in your body and life after
 - The `media` branch holds only the latest video and is force-pushed by `engine/publish.py`. Make.com reads it every
   morning at 10:47 New York time (scenario 7349891, data store 221730).
 - Never put passwords, API keys or tokens in this public repo.
+- Automated GitHub Actions + Gemini builds live in `.github/workflows/build-video.yml` and `engine/build_episode.py` (see `GEMINI_ACTIONS.md`).
