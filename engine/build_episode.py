@@ -221,8 +221,9 @@ def validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
 
     # Cold open <= 10s word-count guard & >8 min mid-roll spoken word floor
     intro_words = sum(len(ln[0].split()) for ln in scenes[0].get('lines', []))
-    if intro_words > 28:
-        errors.append('intro cold open is too long (%d words; keep <= 28 words / 2 crisp lines so cold open stays ~8-10s)' % intro_words)
+    # 36 words ~= 14 s of TTS, inside validate.py's 15 s cold-open limit (28 rejected good 31-37 word intros)
+    if intro_words > 36:
+        errors.append('intro cold open is too long (%d words; keep <= 36 words / 2-3 crisp lines so cold open stays <= 15s)' % intro_words)
     total_words = sum(len(ln[0].split()) for sc in scenes for ln in sc.get('lines', []))
     if total_words < 1200:
         errors.append('script too short (%d spoken words; need >= 1,450 words so runtime hits 9:00-13:30 / >8 min mid-rolls)' % total_words)
@@ -300,7 +301,7 @@ Next episode for the 5-8s visual binge bridge in outro: "{next_name}"
 {channel_rules_text()}
 {engagement_rules_text()}
 HOOK, RUNTIME & PACING RULES (strict):
-- Cold open (intro, 2-3 punchy lines, <=35 words, <=8-10 seconds): drop straight into vivid action on Frame 0 so the chronological story starts by 0:10.
+- Cold open (intro, 2-3 punchy lines, <=36 words, <=15 seconds): drop straight into vivid action on Frame 0 so the chronological story starts by 0:10.
 - Unified runtime: structure each of the {target_ch} chapters with 10-14 crisp spoken lines (~60-90 seconds per chapter) so total video runtime is 9:00-13:30 (~1,450-2,050 spoken words total; strictly >8:00 for mid-rolls and <14:50 unverified cap).
 - Cut textbook exposition: every line must put "you" inside a sensory historical moment, danger, or turning point.
 - Include a mid-video re-hook around chapter {target_ch // 2} raising the stakes for the climax.
@@ -360,9 +361,9 @@ Return JSON with top-level keys "script", "meta", "translations":
         meta = out.get('meta')
         translations = out.get('translations')
         errs = validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
-        if errs and all(e.startswith('translations') for e in errs):
-            # The script itself is fine; only the translated chapter list is off by one or two.
-            # Re-translate from the exact chapter names instead of throwing the script away.
+        if errs and any(e.startswith('translations') for e in errs):
+            # The translated chapter list is off by one or two: re-translate from the exact chapter
+            # names instead of throwing the script away (even when other script errors remain).
             translations = translate_chapters(script, meta)
             errs = validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
         if not errs:
