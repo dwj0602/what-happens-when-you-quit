@@ -679,41 +679,69 @@ def era_hud(c, level, name, tag=None, total=8, era='industrial', a=1.0, t=0.0):
 
 
 # ---------- Engineered 25% / 50% / 75% Visual Payoff Hero Frame ----------
+def fit_headline_words(text_in, max_words=4, max_chars=28):
+    """Trim headline to 2-4 uppercase words at whole-word boundaries (never clip mid-word)."""
+    words = [w for w in str(text_in or '').strip().split() if w]
+    if not words:
+        return ''
+    out = []
+    cur_len = 0
+    for w in words[:max_words]:
+        add = len(w) + (1 if out else 0)
+        if out and cur_len + add > max_chars:
+            break
+        out.append(w)
+        cur_len += add
+    return ' '.join(out).upper()
+
+
 def payoff_hero_frame(c, era='industrial', archetype='inventor', landmark='tesla_lab',
                       badge='1884 • AGE 28', headline_text='4 CENTS IN NEW YORK',
                       t=0.0, w=W, h=H):
     """High-contrast, clickable full-frame historical payoff scene engineered for YouTube's
     auto-thumbnail picker at 25%, 50%, and 75% marks on unverified channels.
-    NEVER dark, NEVER blank, NEVER a static title card."""
+    Max 3 visual elements: bright era backdrop + >=40%-height hero & landmark + bold 2-4 word headline
+    in upper-left/top safe zone (strictly clear of bottom-right timestamp corner).
+    NEVER dark, NEVER blank, NEVER clips words mid-text."""
     pal = palette(era)
-    # 1. Vibrant warm/dramatic era backdrop
-    era_backdrop(c, era=era, t=t, mood='electric' if era == 'industrial' else 'drama', w=w, h=h, horizon=0.72)
+    # Element 1: Vibrant warm/dramatic era backdrop (bright sky, rich contrast)
+    era_backdrop(c, era=era, t=t, mood='electric' if era == 'industrial' else 'drama', w=w, h=h, horizon=0.74)
 
-    # 2. Iconic era landmark on the right third
-    era_landmark(c, kind=landmark, x=w * 0.73, y=h * 0.78, scale=w / 1920.0 * 1.18, era=era, t=t, a=0.96)
+    # Element 2: Iconic era landmark on the right third + oversized rim-lit hero figure (>=40% frame height)
+    era_landmark(c, kind=landmark, x=w * 0.74, y=h * 0.79, scale=w / 1920.0 * 1.15, era=era, t=t, a=0.94)
+    hero_figure(c, x=w * 0.28, y=h * 0.90, scale=w / 1920.0 * 1.92, archetype=archetype, era=era, t=t, facing=1, a=1.0)
 
-    # 3. Dramatic rim-lit hero figure on the left-center third with golden backlight
-    hero_figure(c, x=w * 0.30, y=h * 0.86, scale=w / 1920.0 * 1.68, archetype=archetype, era=era, t=t, facing=1, a=1.0)
-
-    # 4. Crisp high-contrast cinematic stamp in upper-left/center safe zone (scaled proportionally to w/h)
+    # Element 3: Bold 2-4 word uppercase headline in upper-left/top safe zone (never near bottom-right timestamp)
     sc_f = h / 1080.0
-    badge = (badge or '').upper()[:26]
-    if badge:
+    badge_clean = fit_headline_words(badge, max_words=4, max_chars=22)
+    if badge_clean:
         bsz = int(round(36 * sc_f))
-        bw = tw(badge, bsz, 'black')
+        bw = tw(badge_clean, bsz, 'black')
+        while bw > w * 0.42 and bsz > int(round(22 * sc_f)):
+            bsz -= 2
+            bw = tw(badge_clean, bsz, 'black')
         bh = int(round(56 * sc_f))
-        rrect(c, w * 0.06, h * 0.11, w * 0.06 + bw + 44 * sc_f, h * 0.11 + bh, 12 * sc_f, P(pal['accent'], 0.96))
-        text(c, badge, w * 0.06 + 22 * sc_f, h * 0.11 + bh * 0.72, bsz, 'black', '#14100D', 1.0, align='left')
+        rrect(c, w * 0.055, h * 0.10, w * 0.055 + bw + 44 * sc_f, h * 0.10 + bh, 12 * sc_f, P(pal['accent'], 0.96))
+        text(c, badge_clean, w * 0.055 + 22 * sc_f, h * 0.10 + bh * 0.72, bsz, 'black', '#14100D', 1.0, align='left')
 
-    if headline_text:
-        ht = headline_text.upper()
-        hsz = int(round(92 * sc_f))
-        lines = wrap(ht, hsz, w * 0.58, 'anton')[:2]
+    ht = fit_headline_words(headline_text, max_words=4, max_chars=26)
+    if ht:
+        max_w = w * 0.56
+        hsz = int(round(98 * sc_f))
+        # Ensure no single word ever exceeds max_w (zero mid-word clipping)
+        longest = max(ht.split(), key=len)
+        while tw(longest, hsz, 'anton') > max_w and hsz > int(round(52 * sc_f)):
+            hsz -= 4
+        lines = wrap(ht, hsz, max_w, 'anton')[:2]
+        # Shrink slightly if wrapping dropped words so the full 2-4 word headline renders intact
+        while ' '.join(lines).strip() != ht and hsz > int(round(52 * sc_f)):
+            hsz -= 4
+            lines = wrap(ht, hsz, max_w, 'anton')[:2]
         yy = h * 0.285
         for ln in lines:
-            text(c, ln, w * 0.06, yy, hsz, 'anton', '#FFFFFF', 1.0, align='left',
-                 stroke=max(6, int(round(12 * sc_f))), stroke_col='#0D0A09', shadow=0.65)
-            yy += int(round(104 * sc_f))
+            text(c, ln, w * 0.055, yy, hsz, 'anton', '#FFFFFF', 1.0, align='left',
+                 stroke=max(6, int(round(13 * sc_f))), stroke_col='#0D0A09', shadow=0.68)
+            yy += int(round(hsz * 1.12))
 
 
 # ---------- Deterministic Fallback Scene Synthesizer ----------

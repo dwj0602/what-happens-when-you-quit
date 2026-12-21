@@ -49,7 +49,7 @@ EP_ERA = S.get('era') or HK.infer_era(' '.join([S.get('topic', ''), S.get('title
 EP_TOPIC = S.get('topic', '')
 TOTAL_DUR = float(T.get('total', 600.0))
 PAYOFF_MARKS = [TOTAL_DUR * 0.25, TOTAL_DUR * 0.50, TOTAL_DUR * 0.75]
-PAYOFF_HALF_WIN = 3.2  # +/- 3.2s around 25%, 50%, 75% marks
+PAYOFF_HALF_WIN = 1.0  # +/- 1.0s around 25%, 50%, 75% marks (crisp payoff flash, never a 6.4s interruption)
 
 
 def _payoff_blend(t_global):
@@ -57,9 +57,9 @@ def _payoff_blend(t_global):
     for idx, mark in enumerate(PAYOFF_MARKS):
         dist = abs(t_global - mark)
         if dist <= PAYOFF_HALF_WIN:
-            # Smooth 0.45s crossfade in/out around the payoff showcase
+            # Crisp 0.25s crossfade in/out around the +/- 1.0s payoff showcase
             edge = PAYOFF_HALF_WIN - dist
-            return clamp(edge / 0.45), idx
+            return clamp(edge / 0.25), idx
     return 0.0, -1
 
 

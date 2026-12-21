@@ -28,8 +28,13 @@ import gemini_client  # noqa: E402
 from common import CHANNEL  # noqa: E402
 
 IS_HISTORY = True
+IS_QUIT = False
+IS_INSIDE_OUT = False
+SCENE_ATTEMPTS = 4
 MAX_DURATION_SEC = int(CHANNEL.get('max_duration_sec', 890))
-TARGET_DUR_LO, TARGET_DUR_HI = CHANNEL.get('target_duration_sec', [690, 870])
+MIN_DURATION_SEC = 480
+MAX_INTRO_SEC = 10.0
+TARGET_DUR_LO, TARGET_DUR_HI = CHANNEL.get('target_duration_sec', [540, 810])
 LANGS = ('es', 'pt', 'hi', 'fr', 'de')
 
 
@@ -60,47 +65,31 @@ def channel_rules_text():
         'CHANNEL: Your Life As... (immersive second-person historical biographies modeled on @LiveInTheirShoes).\n'
         'STRICT CONTENT & RETENTION RULES (mandatory - validate.py will block violations):\n'
         '- IMMERSIVE SECOND-PERSON VOICE: Write the entire documentary in present-tense second person ("You are born in 1856...", "You step off the steamship with four cents...").\n'
-        '- 0-3 SECOND HOOK: The very first sentence drops the viewer straight into birth, danger, or an unforgettable historical turning point — ZERO preamble, ZERO "Welcome back", ZERO "In this video".\n'
+        '- <=10s ACTION COLD OPEN: Frame 0 opens on immediate historical action — intro is ONLY 2-3 punchy spoken lines (<=8-10 seconds total) so the chronological story starts by 0:10. ZERO preamble, ZERO "Welcome back", ZERO "In this video", ZERO slow title card.\n'
+        '- TITLE PACKAGING: NO trailing "?" on titles! Pair "Your Life As..." with a concrete historical era, stake, or number (~40-70 chars, e.g. "Your Life As a Roman Gladiator in 80 AD: 100 Days to Survive").\n'
         '- CHRONOLOGICAL LIFE-STAGE ARC: Progress by real historical Year & Age (tags like "1856 • AGE 0", "1884 • AGE 28", "1893 • AGE 37") — NEVER "DAY 1 / DAY 2".\n'
-        '- TARGET DURATION: Aim for %.1f-%.1f minutes (strictly under %.1f minutes / MAX_DURATION_SEC=%d while unverified): write ~1,650-2,050 spoken words across intro + 7-9 rich chapters + outro.\n'
+        '- TARGET DURATION: Aim for %.1f-%.1f minutes (strictly >8:00 for mid-rolls and <%.1f minutes / MAX_DURATION_SEC=%d while unverified): write ~1,450-2,050 spoken words across the <=10s intro + 7-9 rich chapters + abrupt 5-8s outro.\n'
+        '- ZERO TEXTBOOK EXPOSITION: Cut dry Wikipedia summaries. Every single line must be a vivid sensory detail, danger, decision, or turning point. EVERY chapter must end on an open loop pulling into the next chapter.\n'
         '- HISTORICALLY GROUNDED: Real dates, places, turning points, and daily sensory details from historians, archives, museums, or encyclopedias. List >= 3 real historical URLs in meta.sources.\n'
         '- ZERO HEALTH/MEDICAL/QUIT CONTENT: Never mention quitting habits, medical advice, doctors/pharmacists, or "What Happens When You Quit".\n'
-        '- EACH CHAPTER MUST INCLUDE: "tag" (e.g. "1884 • AGE 28"), "payoff_headline" (3-5 punchy words for 25%%/50%%/75%% auto-thumbnail payoff frames), and "short_hook" (4-7 punchy words for native 9:16 Shorts muted hook header).\n'
-        '- OUTRO RULE: End on a haunting or inspiring reflection on the legacy of this life + comment question. NEVER tease an unrelated "Next time: ..." topic.\n'
+        '- EACH CHAPTER MUST INCLUDE: "tag" (e.g. "1884 • AGE 28"), "payoff_headline" (2-4 punchy uppercase words for 25%%/50%%/75%% auto-thumbnail payoff frames), and "short_hook" (4-7 punchy words for native 9:16 Shorts muted hook header).\n'
+        '- ABRUPT BINGE ENDING: End abruptly on the emotional payoff + a crisp 5-8 second visual next-episode bridge (2 short lines total). NEVER say "Subscribe" or "Subscribe for more" and NEVER draw a slow outro card.\n'
     ) % (lo_m, hi_m, max_m, MAX_DURATION_SEC)
 
 
 def engagement_rules_text():
-    """High-retention formats Daniel approved on Dec 20, 2026 (on top of the channel's content rules)."""
-    common = (
-        'ENGAGEMENT RULES (Dec 20, 2026):\n'
-        '- Every chapter listed in "shorts" ends on an open loop: its last line teases the next reveal in the story\'s own words '
-        '(for example "But the river was about to fight back."), so a Short viewer has to watch the full video to close it. '
-        'NEVER write a line about the video itself ("in the full video", "watch the full video", "link below"): the same lines '
-        'play in the long video. Every open-loop line must be different.\n'
-        '- BRAIN TRICK, ONLY WHEN RELEVANT: if it fits this topic naturally, add ONE short "try it right now" brain trick or '
-        'psychology experiment (a quick illusion, memory or attention test, or a "your brain is lying to you right now" moment) '
-        'that the viewer does in real time, with a short pause line ("Try it. Three seconds.") and then the reveal of why it works. '
-        'It must be a real, well-documented effect named in meta.sources, safe to try anywhere, and make no medical claims. '
-        'Mark that chapter with "beat": "brain_trick". Skip it entirely when it would feel forced; never more than one per video.\n'
-    )
-    if IS_QUIT:
-        return common + (
-            '- LEVEL UNLOCKED LADDER: frame every day or milestone as a visible level the viewer unlocks ("DAY 3 UNLOCKED"). '
-            'Put the milestone in each chapter\'s "tag", escalate so the biggest change comes last, and tease that final level '
-            'in the intro. Mark each chapter "beat": "level_unlocked". All health rules above still apply.\n'
-        )
-    if IS_INSIDE_OUT:
-        return common + (
-            '- CURIOSITY GAP / X-RAY REVEAL: open each chapter with a question most viewers cannot answer about the machine, '
-            'hold it for a line or two, then reveal the hidden mechanism with an X-ray cutaway ("wait, THAT\'s how it works?"). '
-            'Mark these chapters "beat": "xray_reveal". Favour the most extreme, surprising mechanisms in the machine.\n'
-        )
-    return common + (
-        '- DECISION GAMES: in 2 or 3 chapters, put the viewer in the driver\'s seat with a real choice and a visible countdown '
-        '("You have 10 seconds. Door A or Door B?"), then reveal what actually happens and why, with the real fact behind it. '
-        'Ask viewers to comment their choice once in the video. Mark those chapters "beat": "decision" and put the two options '
-        'in "choices": ["A: ...", "B: ..."]. No gore, and never a choice that rewards something dangerous.\n'
+    """High-retention engagement rules for Your Life As... historical biographies."""
+    return (
+        'ENGAGEMENT RULES:\n'
+        '- OPEN-LOOP CHAPTER ENDINGS: EVERY chapter must end on an open loop — its last line teases the next turning point '
+        'in the story\'s own words (e.g. "But before sunrise, the emperor signs your death warrant."), so viewers stay locked '
+        'in for the next chapter and Short viewers seek out the full story. NEVER write meta lines about the video itself '
+        '("in the full video", "watch the full video", "link below"). Every open-loop line must be unique.\n'
+        '- HISTORICAL DILEMMA: in 1-2 turning-point chapters, place the viewer inside a real historical split-second choice '
+        '("Stay on the sinking deck or jump into freezing black water — what do you do?"), then immediately reveal what actually '
+        'happened and why. No gore, and never reward anything dangerous.\n'
+        '- BRAIN TRICK, ONLY WHEN RELEVANT: if a real historical perception/memory effect fits naturally, include at most ONE '
+        'brief interactive beat marked "beat": "brain_trick" and cited in meta.sources. Skip if it feels forced.\n'
     )
 
 def topic_lean_text():
@@ -185,8 +174,9 @@ def validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
         sc['id'] = sid
         seen_ids.add(sid)
         lines = sc.get('lines')
-        if not isinstance(lines, list) or len(lines) < 3:
-            errors.append('scene %s must have at least 3 lines' % sid)
+        min_lines = 2 if sc['id'] in ('intro', 'outro') else 4
+        if not isinstance(lines, list) or len(lines) < min_lines:
+            errors.append('scene %s must have at least %d lines' % (sid, min_lines))
             continue
         norm_lines = []
         for ln in lines:
@@ -209,12 +199,36 @@ def validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
     shorts_n = int(CHANNEL.get('shorts_count', 5))
     if not isinstance(shorts_ids, list) or not all(x in ch_ids for x in shorts_ids) or len(shorts_ids) < min(3, len(ch_ids)):
         script['shorts'] = ch_ids[:min(shorts_n, len(ch_ids))]
-    if not isinstance(script.get('thumb'), dict) or script['thumb'].get('left', [''])[0] not in seen_ids or script['thumb'].get('right', [''])[0] not in seen_ids:
-        script['thumb'] = {'left': [ch_ids[0], 6.0], 'right': [ch_ids[-1], 6.0], 'word': topic_obj['topic'].upper()[:18]}
+    th = script.get('thumb') if isinstance(script.get('thumb'), dict) else {}
+    raw_word = str(th.get('word') or topic_obj['topic']).strip()
+    # Trim at whole-word boundaries (2-4 uppercase words, never clip mid-word)
+    word_parts = raw_word.split()[:4]
+    clean_word = ' '.join(word_parts).upper()
+    script['thumb'] = {
+        'word': clean_word,
+        'badge': str(th.get('badge') or topic_obj.get('years') or 'YOUR LIFE AS').strip().upper(),
+        'archetype': th.get('archetype') or '',
+        'landmark': th.get('landmark') or '',
+    }
 
     title = str(meta.get('title', '')).strip()
-    if not (10 <= len(title) <= 100) or '<' in title or '>' in title:
-        errors.append('meta.title must be 10..100 chars with no < or >')
+    if not (20 <= len(title) <= 85) or '<' in title or '>' in title:
+        errors.append('meta.title must be 20..85 chars (target 40-70 chars) with no < or >')
+    if title.endswith('?'):
+        errors.append('meta.title must NOT end with a trailing "?" (use a concrete transformation/era/stake statement instead)')
+    if 'your life as' not in title.lower():
+        errors.append('meta.title must include "Your Life As" paired with a concrete historical era, stake, or number')
+
+    # Cold open <= 10s word-count guard & >8 min mid-roll spoken word floor
+    intro_words = sum(len(ln[0].split()) for ln in scenes[0].get('lines', []))
+    if intro_words > 42:
+        errors.append('intro cold open is too long (%d words; keep <= 35 words / 2-3 crisp lines so cold open is <= 10s)' % intro_words)
+    total_words = sum(len(ln[0].split()) for sc in scenes for ln in sc.get('lines', []))
+    if total_words < 1200:
+        errors.append('script too short (%d spoken words; need >= 1,450 words so runtime hits 9:00-13:30 / >8 min mid-rolls)' % total_words)
+    outro_text = ' '.join(ln[0] for ln in scenes[-1].get('lines', [])).lower()
+    if 'subscribe' in outro_text:
+        errors.append('outro must NOT mention "subscribe" — end abruptly on the payoff + 5-8s visual next-episode bridge')
     desc = str(meta.get('description', '')).strip()
     if not (40 <= len(desc) <= 1500) or '<' in desc or '>' in desc:
         errors.append('meta.description must be 40..1500 chars with no < or >')
@@ -227,32 +241,10 @@ def validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
     if not isinstance(sources, list) or len(sources) < 3:
         errors.append('meta.sources must list at least 3 authoritative sources with URLs')
 
-    if IS_QUIT:
-        spoken = [ln[0] for sc in scenes for ln in sc['lines']]
-        shown = [(ln[1] if len(ln) > 1 and ln[1] else ln[0]) for sc in scenes for ln in sc['lines']]
-        shown += [sc.get('name') or '' for sc in scenes] + [sc.get('fact') or '' for sc in scenes]
-        shown += [script.get('title', ''), script.get('short_kicker', ''), script.get('next_topic', ''), (script.get('thumb') or {}).get('word', '')]
-        meta_text = ' '.join([title, desc, str(meta.get('safety', ''))] + [str(t) for t in meta.get('tags', [])] + [str(t) for t in meta.get('title_tests', [])])
-        everything = '\n'.join(spoken + shown) + '\n' + meta_text
-        brand_hits = sorted({b for b in QUIT_BRANDS if re.search(r'(?<![A-Za-z])%s(?![A-Za-z])' % re.escape(b), everything)})
-        if brand_hits:
-            errors.append('QUIT RULE: brand names forbidden: %s' % brand_hits)
-        body_hits = sorted({m.group(0).lower() for m in QUIT_BODY_RE.finditer(everything)})
-        if body_hits:
-            errors.append('QUIT RULE: diet/body-shape words forbidden: %s' % body_hits)
-        spoken_all = ' '.join(spoken).lower()
-        if 'doctor' not in spoken_all and 'pharmacist' not in spoken_all:
-            errors.append('QUIT RULE: script must say once to talk to a doctor or pharmacist')
-        topic_text = ' '.join([topic_obj.get('topic', ''), title]).lower()
-        if re.search(r'alcohol|drink|beer|wine|liquor|booze|sober', topic_text):
-            early_spoken = ' '.join(ln[0] for sc in scenes[:2] for ln in sc['lines']).lower()
-            if 'doctor' not in early_spoken:
-                errors.append('QUIT RULE: alcohol topic must include the doctor safety note in the first 90 seconds (intro or chapter 1)')
-            if 'doctor' not in str(meta.get('safety', '')).lower():
-                errors.append('QUIT RULE: alcohol topic must include safety note in meta.safety')
-        if re.search(r'smok|vap|nicotine|tobacco|cigar|alcohol|drink|sober|gambl|betting|cannabis|weed|marijuana', topic_text):
-            if not meta.get('help'):
-                errors.append('QUIT RULE: substance/habit topic requires meta.help with free helpline info')
+    # Zero health/quit legacy remnants
+    spoken_all_txt = ' '.join(ln[0] for sc in scenes for ln in sc.get('lines', []))
+    if re.search(r'what happens when you quit|talk to a doctor|1-800-quit|nicotine withdrawal', spoken_all_txt + ' ' + title, re.I):
+        errors.append('legacy quit/medical phrasing is forbidden on Your Life As')
 
     expected_ch_count = n_ch + 2
     for lang in LANGS:
@@ -297,22 +289,25 @@ def generate_script_bundle(ep_dir, episode_num, topic_obj, next_topic_obj):
     next_name = next_topic_obj['topic'] if next_topic_obj else 'our next topic'
     system = (
         f'You are the lead scriptwriter for the YouTube channel "{CHANNEL["channel"]}". '
-        'Write crisp, vivid, deeply researched narration in short punchy lines (8-18 words per line) '
-        'that works great both as a 6-8 minute YouTube video and as standalone vertical Shorts. '
+        'Write crisp, vivid, deeply researched second-person narration in short punchy lines (10-18 words per line) '
+        'with zero textbook filler that works both as a 9:00-13:30 YouTube documentary and as standalone 25-40s vertical Shorts. '
         'Return strictly valid JSON.'
     )
     base_prompt = f"""Write Episode {episode_num} for topic "{topic_obj['topic']}" (slug: "{topic_obj['slug']}").
 Angle: {topic_obj.get('angle', topic_obj['topic'])}
-Next episode to tease in outro: "{next_name}"
+Next episode for the 5-8s visual binge bridge in outro: "{next_name}"
 
 {channel_rules_text()}
 {engagement_rules_text()}
-HOOK & PACING RULES (strict):
-- First 5-10 seconds (intro lines 1-2): open IMMEDIATELY on the stakes/hook with a concrete number or vivid moment - NO slow intro, preview the biggest payoff.
-- Pacing: structure each chapter with 7-10 crisp spoken lines (~35-55 seconds per chapter) so total video runtime is 5-8 minutes (~750-1150 words total).
-- Include a mid-video re-hook around chapter {target_ch // 2} teasing why the best part is still coming.
-- Line 1 of EVERY chapter MUST name the subject in a few natural words (for example "the Hoover Dam", not the full title "{topic_obj['topic']}") so viewers arriving on a Short immediately know what it is about. Vary how each line 1 starts.
-- End each chapter on a punchy payoff or a tease of what comes next, in the story's own words.
+HOOK, RUNTIME & PACING RULES (strict):
+- Cold open (intro, 2-3 punchy lines, <=35 words, <=8-10 seconds): drop straight into vivid action on Frame 0 so the chronological story starts by 0:10.
+- Unified runtime: structure each of the {target_ch} chapters with 10-14 crisp spoken lines (~60-90 seconds per chapter) so total video runtime is 9:00-13:30 (~1,450-2,050 spoken words total; strictly >8:00 for mid-rolls and <14:50 unverified cap).
+- Cut textbook exposition: every line must put "you" inside a sensory historical moment, danger, or turning point.
+- Include a mid-video re-hook around chapter {target_ch // 2} raising the stakes for the climax.
+- Line 1 of EVERY chapter MUST name the subject in a few natural words so viewers arriving on a Short immediately know who/what it is about. Vary how each line 1 starts.
+- EVERY chapter ends on an open loop teasing the next turning point in the story's own words.
+- Abrupt binge ending (outro, 2 short lines, 5-8 seconds total): 1 haunting/inspiring payoff line + 1 tight visual bridge into "{next_name}". ZERO "subscribe" CTA or slow outro filler.
+- Title packaging: NO trailing "?" — pair "Your Life As..." with a concrete historical era, stake, or number (~40-70 chars).
 - Include {target_ch} chapters (between {min_ch} and {max_ch}), plus 1 intro scene (id "intro", level 0) and 1 outro scene (id "outro", level {target_ch + 1}).
 - Select the 5 strongest, most visual chapter IDs for "shorts".
 - Provide "translations" for all 5 languages ("es", "pt", "hi", "fr", "de"), each with "title", "intro", and "chapters" (EXACTLY {target_ch + 2} translated chapter names matching intro + {target_ch} chapters + outro in order).
@@ -327,11 +322,11 @@ Return JSON with top-level keys "script", "meta", "translations":
     "short_kicker": "UPPERCASE SHORT KICKER",
     "next_topic": "{next_name}",
     "shorts": ["c1", "c2", "c3", "c4", "c5"],
-    "thumb": {{"left": ["c1", 6.0], "right": ["c{target_ch}", 6.0], "word": "SHORT WORD"}},
+    "thumb": {{"word": "2-4 UPPERCASE WORDS", "badge": "ERA OR YEARS"}},
     "scenes": [
-      {{"id": "intro", "level": 0, "tag": "INTRO", "name": "Hook", "lines": [["Spoken line 1."], ["Spoken line 2."], ["Spoken line 3."], ["Spoken line 4."]]}},
-      {{"id": "c1", "level": 1, "tag": "SHORT TAG", "name": "Chapter Name", "fact": "Short fact under 60 chars", "fact_at": 3, "lines": [["Line 1 naming the subject naturally."], ["..."]]}},
-      {{"id": "outro", "level": {target_ch + 1}, "tag": "NEXT", "name": "{CHANNEL.get('close_chapter', 'Next time')}", "lines": [["Payoff line."], ["{CHANNEL.get('comment_prompt', 'Tell me in the comments.')}"], ["Next time: {next_name}."]]}}
+      {{"id": "intro", "level": 0, "tag": "INTRO", "name": "Cold Open", "lines": [["Frame-0 action hook line 1."], ["Stakes hook line 2 (<=10s total)."]]}},
+      {{"id": "c1", "level": 1, "tag": "YEAR • AGE", "name": "Chapter Name", "payoff_headline": "2-4 WORD PAYOFF", "short_hook": "4-7 WORD SHORT HOOK", "fact": "Short fact under 60 chars", "fact_at": 3, "lines": [["Line 1 naming the subject naturally."], ["..."], ["Open-loop final line teasing the next chapter."]]}},
+      {{"id": "outro", "level": {target_ch + 1}, "tag": "NEXT LIFE", "name": "{CHANNEL.get('close_chapter', 'Would you have survived?')}", "lines": [["Haunting payoff line + comment hook."], ["Next, step into {next_name}."]]}}
     ]
   }},
   "meta": {{
@@ -382,23 +377,45 @@ Return JSON with top-level keys "script", "meta", "translations":
     raise SystemExit('Failed to generate valid script/meta/translations after 3 attempts: %s' % feedback)
 
 
-def sample_reference_scenes():
-    """A small, complete scenes.py and sfx.py from this repo for Gemini to copy the style and helpers from.
+HISTORY_REFERENCE_SCENES = "\"\"\"Bright, animated historykit reference scenes.py (every narration line has motion, <=10s action intro, abrupt 5-8s binge outro).\"\"\"\nimport math\nimport skia\nfrom engine import *\nfrom scenekit import *\nfrom historykit import *\n\nERA = 'industrial'\n\ndef scene_intro(C):\n    \"\"\"Frame 0 opens immediately on vivid action (<=8-10s cold open, NO slow title card).\"\"\"\n    def draw(c, t):\n        p = clamp(t / max(0.1, C.dur))\n        # Instant camera push-in from Frame 0\n        z = lerp(1.04, 1.16, eout(p))\n        ox = math.sin(t * 2.2) * 18\n        c.save()\n        c.translate(W / 2 + ox, H / 2)\n        c.scale(z, z)\n        c.translate(-W / 2, -H / 2)\n        era_backdrop(c, era=ERA, t=t, mood='electric', w=W, h=H, horizon=0.72)\n        era_landmark(c, kind='tesla_lab', x=W * 0.72, y=H * 0.78, scale=1.18, era=ERA, t=t)\n        hero_figure(c, x=W * 0.28 + t * 14, y=H * 0.88, scale=1.62, archetype='inventor', era=ERA, t=t)\n        c.restore()\n        # Visual beat every line (2-4s): dynamic arc + stake callout\n        if len(C.ls) > 1 and t >= C.ls[1]:\n            lightning_arc(c, W * 0.34, H * 0.42, W * 0.72, H * 0.34, '#5CE1FF', t, seed=3, width=5.0)\n            a = eout((t - C.ls[1]) / 0.25)\n            rrect(c, 1180, 170, 1820, 265, 16, P('#120E0D', 0.78 * a))\n            text(c, '4 CENTS IN NEW YORK', 1500, 232, 42, 'anton', '#E8A838', a)\n    return draw\n\ndef scene_c1(C):\n    \"\"\"Dynamic chapter: distinct visual beat on EVERY narration line (every 2-4 seconds).\"\"\"\n    waypoints = [(0.16, 0.68, 'SMILJAN', ''), (0.48, 0.44, 'PARIS', ''), (0.84, 0.36, 'NEW YORK', '')]\n    def draw(c, t):\n        dur = max(1.0, C.dur)\n        # Find active narration line index so visuals shift every 2-4s\n        li = 0\n        for idx, lt in enumerate(C.ls):\n            if t >= lt:\n                li = idx\n        p = clamp(t / dur)\n        # Continuous lively camera pan + per-line beat framing\n        pan_x = math.sin(t * 0.85) * 42 + (li % 3 - 1) * 24\n        z = lerp(1.02, 1.14, eio(p))\n        c.save()\n        c.translate(W / 2 + pan_x, H / 2)\n        c.scale(z, z)\n        c.translate(-W / 2, -H / 2)\n        era_backdrop(c, era=ERA, t=t, mood='drama' if li % 2 == 0 else 'electric', w=W, h=H, horizon=0.72)\n        era_landmark(c, kind='ship' if li < 3 else 'tesla_lab', x=W * 0.72, y=H * 0.78, scale=1.12 + 0.04 * (li % 3), era=ERA, t=t)\n        hero_figure(c, x=W * (0.26 + 0.03 * (li % 4)), y=H * 0.88, scale=1.52, archetype='inventor', era=ERA, t=t)\n        c.restore()\n        # Animated historical map overlay during middle lines\n        if 2 <= li <= 5:\n            mp = clamp((t - C.ls[2]) / max(1.0, (C.ls[min(len(C.ls) - 1, 5)] - C.ls[2]) + 2.0))\n            history_map(c, W * 0.46, H * 0.18, W * 0.48, H * 0.54, waypoints, progress=mp, era=ERA, title='CROSSING THE ATLANTIC', t=t, a=0.95)\n        elif li >= 6:\n            lightning_arc(c, W * 0.30, H * 0.44, W * 0.70, H * 0.30, '#E8A838', t, seed=li + 1, width=4.5)\n    return draw\n\ndef scene_outro(C):\n    \"\"\"Abrupt 5-8s visual next-episode bridge.\"\"\"\n    def draw(c, t):\n        p = clamp(t / max(0.1, C.dur))\n        era_backdrop(c, era='ancient', t=t, mood='drama', w=W, h=H, horizon=0.74)\n        era_landmark(c, kind='colosseum', x=W * 0.74, y=H * 0.78, scale=1.15 + 0.08 * p, era='ancient', t=t)\n        hero_figure(c, x=W * 0.28, y=H * 0.88, scale=1.65, archetype='gladiator', era='ancient', t=t)\n        a = eout(t / 0.35)\n        rrect(c, 580, 190, 1340, 315, 18, P('#120E0D', 0.82 * a))\n        text(c, 'NEXT LIFE IN HISTORY', 960, 240, 30, 'black', '#E8A838', a)\n        text(c, 'STEP INTO THE ARENA', 960, 296, 48, 'anton', '#FFFFFF', a)\n    return draw\n\nBUILDERS = {'intro': scene_intro, 'c1': scene_c1, 'outro': scene_outro}\n"
 
-    Picks the smallest real scenes.py (standalone Shorts and references are complete files that fit in the prompt),
-    rather than a cut-off slice of a long episode, which left Gemini guessing the helper signatures."""
-    cands = []
-    for sp in glob.glob(os.path.join(REPO, 'reference', '*', 'scenes.py')) + glob.glob(os.path.join(REPO, 'episodes', '*', 'scenes.py')):
-        n = os.path.getsize(sp)
-        if n >= 4000:   # smallest complete file wins; Gemini has room for a 40 KB reference
-            cands.append((n, sp))
-    scenes_ref, sfx_ref = '', ''
-    if cands:
-        scenes_ref = open(sorted(cands)[0][1]).read()
-    sfx = sorted((os.path.getsize(x), x) for x in glob.glob(os.path.join(REPO, 'episodes', 'ep*', 'sfx.py')))
-    if sfx:
-        sfx_ref = open(sfx[-1][1]).read()[:5000]
-    return scenes_ref, sfx_ref
+HISTORY_REFERENCE_SFX = "MUSIC = \"history\"\n\ndef cues(m):\n    m.put(m.whoosh(), 0.05)\n    m.put(m.boom(), m.L('c1', 0))\n    m.put(m.ding(), m.L('c1', 3))\n    m.put(m.whoosh(), m.L('outro', 0))\n"
+
+
+def sample_reference_scenes():
+    """Return a clean, bright, animated historykit reference scenes.py and sfx.py.
+
+    NEVER feeds old dark/static astronaut or quit-habit episodes to Gemini."""
+    return HISTORY_REFERENCE_SCENES, HISTORY_REFERENCE_SFX
+
+
+def check_scene_stills_motion_and_brightness(build_dir, scene_summary):
+    """Programmatic code gate on smoke-rendered stills: reject >75% dark or frozen/static scenes."""
+    import numpy as np
+    from PIL import Image
+
+    issues = []
+    for x in scene_summary:
+        sid = x['id']
+        stills = sorted(glob.glob(os.path.join(build_dir, 'stills', '%s_*_clean.jpg' % sid)))
+        if len(stills) < 2:
+            issues.append('scene %s missing rendered stills for motion/brightness check' % sid)
+            continue
+        arrs = [np.asarray(Image.open(p).convert('L'), dtype=np.float32) for p in stills]
+        means = [float(a.mean()) for a in arrs]
+        dark_fracs = [float((a < 28.0).mean()) for a in arrs]
+        if max(dark_fracs) > 0.75 or min(means) < 32.0:
+            issues.append(
+                'scene %s is too dark (min_luma=%.1f, max_dark=%.0f%% > 75%%): use bright historykit era_backdrop/landmarks'
+                % (sid, min(means), max(dark_fracs) * 100.0)
+            )
+        diffs = [float(np.abs(arrs[i + 1] - arrs[i]).mean()) for i in range(len(arrs) - 1)]
+        if max(diffs) < 1.5 or (sum(diffs) / len(diffs)) < 0.8:
+            issues.append(
+                'scene %s is FROZEN/STATIC (mean_diff=%.2f, max_diff=%.2f): animate camera, props, and visual beats every 2-4s'
+                % (sid, sum(diffs) / len(diffs), max(diffs))
+            )
+    return issues
 
 
 ENGINE_ONLY = {'hud', 'fact_card', 'caption_chunks', 'draw_caption'}
@@ -471,7 +488,7 @@ def generate_scenes_and_sfx(ep_dir, script, timeline, qa_feedback=''):
 
     Retries with the exact error. Uses GEMINI_CODE_MODEL if set, else GEMINI_MODEL, falling back to flash-lite-latest."""
     scenes_ref, sfx_ref = sample_reference_scenes()
-    kit_import = 'from historykit import *\n' if IS_QUIT else ''
+    kit_import = 'from historykit import *\n'
     scene_summary = [
         {'id': s['id'], 'level': s.get('level'), 'tag': s.get('tag'), 'name': s.get('name'),
          'fact': s.get('fact', ''), 'dur': round(ts['end'] - ts['start'], 1),
@@ -512,8 +529,13 @@ from scenekit import *
 - Never draw captions, the HUD or fact cards, and never call hud, fact_card, caption_chunks or draw_caption:
   render.py adds them on top of your drawing. Spoken words are not available inside scenes.py; put the scene's
   text straight into your code as string literals.
-- Every scene: 2-4 animated shots with a visual change every 15-20 seconds. Keep the captions zone (bottom center, y > 900)
-  and the HUD zone (top-left, x < 640 and y < 130) clear. Never crash for any t >= 0. Plain ASCII only in the code.
+- DYNAMIC MOTION EVERY 2-4 SECONDS (EVERY NARRATION LINE): NEVER draw a static or frozen frame! Shift camera pan/zoom,
+  props, overlays, maps, or character motion on EVERY narration line (using C.ls timestamps, every 2-4 seconds).
+- FRAME 0 ACTION COLD OPEN: intro opens immediately on vivid historical action at t=0.0 (NO slow title card >2s; cold open <=8-10s).
+- BRIGHT HISTORYKIT VISUALS ONLY: always start every scene with a bright historykit era_backdrop(...) + era_landmark(...) + hero_figure(...)
+  or history_map(...). NEVER use dark/black >75% backgrounds, NEVER import quitkit, and NEVER draw a "SUBSCRIBE FOR MORE" outro card
+  (outro must be an abrupt 5-8s visual next-episode bridge).
+- Keep the captions zone (bottom center, y > 900) and the HUD zone (top-left, x < 640 and y < 130) clear. Never crash for any t >= 0. Plain ASCII only in the code.
 - Draw each scene's "beat" when it has one: "decision" = the two choices as big cards with a 10-to-0 countdown ring;
   "level_unlocked" = a bold LEVEL UNLOCKED / DAY badge pop with a progress bar; "xray_reveal" = an X-ray sweep that
   uncovers the hidden mechanism; "brain_trick" = the illusion or test itself, full frame, with a short on-screen timer.
@@ -584,7 +606,18 @@ the second with "# FILE: sfx.py"."""
         if r.returncode != 0:
             bad = 'render.py --still (6 times in every scene) failed (rc=%d):\n%s\n%s' % (r.returncode, r.stdout[-600:], r.stderr[-1500:])
         if not bad:
-            print('scenes.py & sfx.py compiled and rendered 6 stills of every scene cleanly!', flush=True)
+            code_issues = []
+            if 'quitkit' in scenes_code:
+                code_issues.append('scenes.py must NOT import or use legacy quitkit')
+            if re.search(r'''['\"][^'\"]*subscribe[^'\"]*['\"]''', scenes_code, re.I):
+                code_issues.append('scenes.py must NOT draw a SUBSCRIBE / SUBSCRIBE FOR MORE outro card (use an abrupt 5-8s next-episode visual bridge)')
+            if 'era_backdrop' not in scenes_code and 'historykit' not in scenes_code and 'HK.' not in scenes_code:
+                code_issues.append('scenes.py must use bright historykit helpers (era_backdrop, era_landmark, hero_figure, history_map)')
+            code_issues.extend(check_scene_stills_motion_and_brightness(os.path.join(ep_dir, 'build'), scene_summary))
+            if code_issues:
+                bad = 'Programmatic motion/brightness/code gates failed:\n- ' + '\n- '.join(code_issues)
+        if not bad:
+            print('scenes.py & sfx.py compiled, passed motion/brightness gates, and rendered 6 stills of every scene cleanly!', flush=True)
             return
         err_feedback = bad
         print(err_feedback, flush=True)
@@ -628,7 +661,8 @@ QA_RULES = (
     '\nHow to judge: these are small preview copies, so tiny text can look soft; that alone is not a defect. '
     'Captions at the bottom and the HUD at the top left are drawn by the engine and are known good, so do not judge '
     'caption wording or spacing. Next-episode teasers in the outro are intended. '
-    'A BLOCKER is only: a black, blank or corrupt frame; drawn text that is garbled, misspelled, cut off by the frame '
+    'A BLOCKER is: a black, blank, corrupt, dark (>75% dark), static, or frozen frame (e.g. 3 nearly identical frames across a chapter); '
+    'a slow "SUBSCRIBE FOR MORE" outro card; drawn text that is garbled, misspelled, clipped mid-word, cut off by the frame '
     'edge, or covering the caption zone or the HUD; a broken or missing drawing where a scene should show one; anything '
     'graphic, a brand name, or a break of the channel content rules; imagery that clearly belongs to a different topic '
     '(for example an astronaut in a video about avalanches). Everything else is MINOR (style, taste, clutter).\n'
@@ -811,13 +845,10 @@ def main():
     run([sys.executable, 'engine/render.py', ep_dir, '--jobs', str(args.jobs)])
     run([sys.executable, 'engine/mix.py', ep_dir])
     run([sys.executable, 'engine/assemble.py', ep_dir])
-    # thumb.py writes each half's chapter tag at 84 px; a long tag ran into the other half and read as garbled
-    # text in the Inside Out dry run, so keep the labels to 2 words / 12 characters.
     tags = {sc['id']: str(sc.get('tag') or '') for sc in script['scenes']}
-    for side in ('left', 'right'):
-        sid = (script.get('thumb') or {}).get(side, [''])[0]
-        if sid in tags and not script['thumb'].get(side + '_label'):
-            script['thumb'][side + '_label'] = short_label(tags[sid])
+    # Ensure bright payoff-art thumbnail metadata has clean whole-word 2-4 word headline
+    if isinstance(script.get('thumb'), dict) and script['thumb'].get('word'):
+        script['thumb']['word'] = ' '.join(str(script['thumb']['word']).split()[:4]).upper()
     json.dump(script, open(os.path.join(ep_dir, 'script.json'), 'w'), indent=1, ensure_ascii=False)
     run([sys.executable, 'engine/thumb.py', ep_dir])
     run([sys.executable, 'engine/shorts.py', ep_dir])
@@ -843,9 +874,9 @@ def main():
     short_sheet = make_contact_sheet(short_previews, os.path.join(build_dir, 'check', 'qa_shorts_sheet.jpg'), cols=3, thumb_w=360)
     qa_results.append(run_vision_qa(
         'every_short_preview',
-        f'Inspect every vertical YouTube Short preview for "{meta["title"]}". '
-        'Check: centered 16:9 frame over blurred background, legible top title, bottom callout visible, '
-        'no clipped/overlapping text, and no blank/corrupt frames.',
+        f'Inspect every native 9:16 vertical YouTube Short preview for "{meta["title"]}". '
+        'Check: story-matched live chapter artwork framed cleanly vertically, bold hook header & phrase-grouped captions '
+        'strictly inside mobile safe zones, no progress bar clutter, no clipped/overlapping text, and no dark/blank/corrupt frames.',
         [short_sheet] if short_sheet else short_previews,
     ))
 
@@ -858,9 +889,9 @@ def main():
         thumb_qa = run_vision_qa(
             'thumbnail_try_%d' % t_try,
             f'Inspect this 1280x720 YouTube thumbnail for "{meta["title"]}". '
-            'Check: high visual contrast, bold legible text clear of YouTube bottom-right duration badge, '
-            'no overlapping/garbled text, and compelling split composition. For a thumbnail, text in the bottom-right '
-            'corner (under YouTube\'s duration badge) or text too small to read on a phone is also a BLOCKER.',
+            'Check: bright vibrant historical payoff art (NEVER dark), large >=40%-height hero subject, max 3 visual elements, '
+            'bold 2-4 word uppercase headline with zero mid-word clipping, strictly clear of YouTube bottom-right duration badge. '
+            'Dark background, clipped words, text in the bottom-right corner, or text too small for a phone is a BLOCKER.',
             [thumb_path],
         )
         if thumb_qa['pass'] or t_try == 3:

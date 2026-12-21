@@ -2,9 +2,9 @@
 
 Usage: python engine/thumb.py EP
 
-Generates a vibrant, high-contrast "Your Life As..." historical hero thumbnail using historykit
-(or compositing a clean scene still if script.json specifies thumb.scene) so custom thumbnails
-work automatically once the YouTube channel is phone-verified.
+Generates a bright, high-contrast "Your Life As..." historical hero thumbnail directly from
+historykit payoff art (large >=40%-height hero, max 3 visual elements, bold 2-4 word uppercase
+headline clear of YouTube's bottom-right timestamp corner, never clipping words mid-text).
 """
 import os
 import sys
@@ -31,8 +31,9 @@ title = S.get('title', 'Your Life As ' + topic)
 era = S.get('era') or HK.infer_era(title + ' ' + topic)
 arch = th.get('archetype') or HK.infer_archetype(title + ' ' + topic)
 lmark = th.get('landmark') or HK.infer_landmark(title + ' ' + topic, era)
-badge = (th.get('badge') or S.get('years') or 'YOUR LIFE AS').upper()
-word = (th.get('word') or topic.upper())[:24]
+badge = HK.fit_headline_words(th.get('badge') or S.get('years') or 'YOUR LIFE AS', max_words=4, max_chars=22)
+raw_word = th.get('word') or topic
+word = HK.fit_headline_words(raw_word, max_words=4, max_chars=24)
 
 HK.payoff_hero_frame(
     c,
@@ -46,9 +47,9 @@ HK.payoff_hero_frame(
     h=TH,
 )
 
-# Subtle "YOUR LIFE AS" eyebrow if badge is years
-if badge != 'YOUR LIFE AS':
-    E.text(c, 'YOUR LIFE AS', TW * 0.06, TH * 0.085, 28, 'black', '#F3E5C8', 0.92, align='left',
+# Subtle "YOUR LIFE AS" eyebrow in top-left safe zone if badge is years/era
+if badge and badge != 'YOUR LIFE AS':
+    E.text(c, 'YOUR LIFE AS', TW * 0.055, TH * 0.078, 28, 'black', '#F3E5C8', 0.94, align='left',
            stroke=5, stroke_col='#0D0A09')
 
 out = os.path.join(BUILD, 'thumbnail.jpg')

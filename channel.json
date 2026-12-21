@@ -1,6 +1,6 @@
 {
  "channel": "Your Life As",
- "handle": "@YourLifeAsHistory",
+ "handle": "@YourLifeAsHist",
  "accent": "#E8A838",
  "remote": "https://github.com/dwj0602/what-happens-when-you-quit",
  "raw": "https://raw.githubusercontent.com/dwj0602/what-happens-when-you-quit/media",
@@ -27,8 +27,8 @@
  "max_chapters": 10,
  "max_duration_sec": 890,
  "target_duration_sec": [
-  690,
-  870
+  540,
+  810
  ],
  "tts": {
   "engine": "gemini",
