@@ -39,8 +39,10 @@ STYLES = {
                      hats='tick', bass='16pulse', top='ostinato', pad=0.8, bright=1800),
     'uplift': dict(bpm=110, prog=[('F', 0), ('C', 0), ('A', 1), ('G', 0)], kick='pop', snare='clap',
                    hats='8', bass='8oct', top='arp8', pad=0.7, bright=3000),
+    'history': dict(bpm=98, prog=[('D', 1), ('Bb', 0), ('F', 0), ('C', 0)], kick='heart', snare='half',
+                    hats='tick', bass='8oct', top='ostinato', pad=0.9, bright=2100),
 }
-ALIASES = {'hopeful': 'uplift', 'default': 'tech', None: 'tech'}
+ALIASES = {'hopeful': 'uplift', 'documentary': 'history', 'historical': 'history', 'default': 'history', None: 'history'}
 
 
 class Synth:

@@ -15,7 +15,7 @@ import urllib.error
 import urllib.request
 
 DEFAULT_MODEL = 'gemini-3.5-flash-lite'
-FALLBACK_MODELS = ('gemini-flash-lite-latest',)
+FALLBACK_MODELS = ('gemini-flash-lite-latest', 'gemini-2.5-flash')
 API_BASE = 'https://generativelanguage.googleapis.com/v1beta/models'
 
 
@@ -36,8 +36,16 @@ def _extract_json(text):
     if raw.startswith('```'):
         raw = re.sub(r'^```(?:json)?\s*', '', raw)
         raw = re.sub(r'\s*```$', '', raw).strip()
+    def _try_parse(s):
+        try:
+            return json.loads(s)
+        except json.JSONDecodeError:
+            # Repair common LLM trailing commas before ] or }
+            cleaned = re.sub(r',\s*([}\]])', r'\1', s)
+            return json.loads(cleaned)
+
     try:
-        return json.loads(raw)
+        return _try_parse(raw)
     except json.JSONDecodeError:
         # Fallback: locate the first top-level JSON object or array
         for open_ch, close_ch in (('{', '}'), ('[', ']')):
@@ -45,7 +53,7 @@ def _extract_json(text):
             j = raw.rfind(close_ch)
             if i != -1 and j > i:
                 try:
-                    return json.loads(raw[i:j + 1])
+                    return _try_parse(raw[i:j + 1])
                 except json.JSONDecodeError:
                     pass
         raise GeminiError('Gemini did not return valid JSON (first 300 chars): %r' % raw[:300])

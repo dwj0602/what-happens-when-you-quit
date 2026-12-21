@@ -1,18 +1,18 @@
 """Voice engines for make_vo.py.
 
-Kokoro (free, runs locally) is the default and needs nothing.
+Supports:
+  1. Gemini Flash TTS (free tier / low-cost expressive narration via Google AI v1beta/interactions):
+     Models verified against ai.google.dev/gemini-api/docs/speech-generation:
+       - gemini-3.8-flash-lite-tts (fast workhorse single-speaker TTS)
+       - gemini-3.8-flash-tts      (studio-grade expressive narration fallback)
+     Enabled when channel.json (or script.json) has "tts": {"engine": "gemini", ...} AND
+     GEMINI_API_KEY is set in the environment.
+     If Gemini TTS is unavailable, rate-limited, or errors after retries, the WHOLE episode
+     automatically falls back to Kokoro TTS so one video never mixes two different voices.
 
-Qwen TTS (paid API, ranked near the top of blind listening tests) is used only when BOTH are true:
-  1. the channel's voice settings say so: channel.json (or the episode's script.json) has
-       "tts": {"engine": "qwen", "model": "qwen-audio-3.1-tts-plus", "voice": "<voice id>",
-               "instruction": "<how to speak, optional>"}
-  2. the DASHSCOPE_API_KEY environment variable is set in the build environment.
-     Never put the key in the repo, a file or a message.
+  2. Kokoro TTS (free, local ONNX, zero network/API keys) — always available as fallback/default.
 
-If any Qwen call still fails after retries, the WHOLE episode falls back to Kokoro, so one video never
-mixes two different voices. The fallback is printed loudly in the make_vo.py output.
-
-Optional: QWEN_TTS_URL overrides the endpoint (default: QwenCloud Singapore).
+  3. Qwen TTS (optional, if DASHSCOPE_API_KEY is set and engine == "qwen").
 """
 import base64
 import io
@@ -26,6 +26,7 @@ import numpy as np
 import soundfile as sf
 
 SR = 24000
+GEMINI_INTERACTIONS_URL = 'https://generativelanguage.googleapis.com/v1beta/interactions'
 QWEN_URL = os.environ.get(
     'QWEN_TTS_URL', 'https://ap-southeast-1.maas.qwencloudapi.com/api/v1/services/audio/tts/SpeechSynthesizer')
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -41,6 +42,15 @@ def _resample(x, sr):
     return np.interp(np.linspace(0, len(x) - 1, n), np.arange(len(x)), x).astype(np.float32)
 
 
+def _decode_audio_bytes(raw_bytes):
+    if raw_bytes[:4] == b'RIFF':
+        x, sr = sf.read(io.BytesIO(raw_bytes), dtype='float32')
+        return _resample(x, sr)
+    # Headerless 16-bit signed little-endian PCM at 24 kHz
+    pcm = raw_bytes[:len(raw_bytes) // 2 * 2]
+    return np.frombuffer(pcm, dtype='<i2').astype(np.float32) / 32768.0
+
+
 def settings(S):
     """Voice settings: script.json "tts" wins over channel.json "tts"."""
     cfg = {}
@@ -54,16 +64,103 @@ def settings(S):
     return cfg
 
 
-def kokoro_all(texts, S, models):
+def kokoro_all(texts, S, models, cfg=None):
     from kokoro_onnx import Kokoro
+    cfg = cfg or settings(S)
     k = Kokoro(os.path.join(models, 'kokoro-v1.0.onnx'), os.path.join(models, 'voices-v1.0.bin'))
-    voice = S.get('voice', 'af_heart')
-    speed = float(S.get('speed', 0.94))
+    voice = S.get('voice') or cfg.get('kokoro_voice') or 'bm_george'
+    speed = float(S.get('speed') or cfg.get('kokoro_speed') or 0.96)
     out = []
     for t in texts:
         s, sr = k.create(t, voice=voice, speed=speed, lang='en-us')
         out.append(_resample(s, sr))
     return out
+
+
+def _gemini_tts_one(text, model, voice, style, key):
+    content_item = {'type': 'text', 'text': text}
+    if style:
+        content_item['annotations'] = [{'type': 'speech_metadata', 'style': style}]
+    payload = {
+        'model': model,
+        'input': [{'type': 'user_input', 'content': [content_item]}],
+        'response_format': {'type': 'audio'},
+        'generation_config': {'speech_config': [{'voice': voice}]},
+    }
+    url = '%s?key=%s' % (GEMINI_INTERACTIONS_URL, key)
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode('utf-8'),
+        headers={'Content-Type': 'application/json'},
+        method='POST',
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=90) as resp:
+            data = json.loads(resp.read().decode('utf-8'))
+    except urllib.error.HTTPError as e:
+        err_txt = ''
+        try:
+            err_txt = e.read()[:300].decode('utf-8', 'replace')
+        except Exception:  # noqa: BLE001
+            pass
+        raise RuntimeError('HTTP %s (%s): %s' % (e.code, model, err_txt)) from None
+
+    # Standard v1beta/interactions audio response extraction
+    b64 = None
+    out_audio = data.get('output_audio') or {}
+    if isinstance(out_audio, dict) and out_audio.get('data'):
+        b64 = out_audio['data']
+    if not b64:
+        for item in (data.get('outputs') or []):
+            if isinstance(item, dict):
+                if item.get('data'):
+                    b64 = item['data']
+                    break
+                for part in (item.get('content') or []):
+                    if isinstance(part, dict) and part.get('data'):
+                        b64 = part['data']
+                        break
+    if not b64:
+        raise RuntimeError('no audio data in Gemini TTS response (%s)' % model)
+    return _decode_audio_bytes(base64.b64decode(b64))
+
+
+def gemini_all(texts, cfg, key):
+    models_to_try = [cfg.get('model') or 'gemini-3.8-flash-lite-tts']
+    fb = cfg.get('fallback_model') or 'gemini-3.8-flash-tts'
+    if fb and fb not in models_to_try:
+        models_to_try.append(fb)
+    voice = cfg.get('voice') or 'Charon'
+    style = cfg.get('style') or 'warm, immersive historical documentary narrator in second person'
+
+    last_err = None
+    for model in models_to_try:
+        out = []
+        ok = True
+        for i, t in enumerate(texts):
+            for attempt in range(3):
+                try:
+                    x = _gemini_tts_one(t, model, voice, style, key)
+                    if len(x) < SR * 0.08:
+                        raise RuntimeError('audio too short')
+                    out.append(x)
+                    break
+                except Exception as e:  # noqa: BLE001
+                    last_err = e
+                    msg = str(e)
+                    # Daily quota exhausted or 404 model not found -> fail fast to next model / Kokoro
+                    if 'PerDay' in msg or 'HTTP 404' in msg or 'HTTP 403' in msg or 'HTTP 401' in msg:
+                        ok = False
+                        break
+                    if attempt == 2:
+                        ok = False
+                        break
+                    time.sleep(3 * (attempt + 1))
+            if not ok:
+                break
+        if ok and len(out) == len(texts):
+            return model, out
+    raise RuntimeError('Gemini TTS failed (%s)' % last_err)
 
 
 def _qwen_one(text, cfg, key):
@@ -97,12 +194,7 @@ def _qwen_one(text, cfg, key):
             if audio.get('url'):
                 url = audio['url']
     if chunks:
-        pcm = b''.join(chunks)
-        if pcm[:4] == b'RIFF':  # service sent a wav file instead of raw pcm
-            x, sr = sf.read(io.BytesIO(pcm), dtype='float32')
-            return _resample(x, sr)
-        x = np.frombuffer(pcm[:len(pcm) // 2 * 2], dtype='<i2').astype(np.float32) / 32768.0
-        return x
+        return _decode_audio_bytes(b''.join(chunks))
     if url:
         with urllib.request.urlopen(url, timeout=120) as r:
             x, sr = sf.read(io.BytesIO(r.read()), dtype='float32')
@@ -130,15 +222,29 @@ def qwen_all(texts, cfg, key):
 def synth_all(texts, S, models):
     """Return (engine name, list of float32 mono arrays at 24 kHz), one per text."""
     cfg = settings(S)
-    key = os.environ.get('DASHSCOPE_API_KEY', '').strip()
-    if cfg.get('engine') == 'qwen':
+    eng = (cfg.get('engine') or 'kokoro').lower()
+
+    if eng == 'gemini':
+        gkey = os.environ.get('GEMINI_API_KEY', '').strip()
+        if not gkey:
+            print('!! VOICE: Gemini TTS configured but GEMINI_API_KEY not set; falling back to Kokoro', flush=True)
+        else:
+            try:
+                model_used, clips = gemini_all(texts, cfg, gkey)
+                return 'gemini:' + model_used, clips
+            except Exception as e:  # noqa: BLE001
+                print('!! VOICE: Gemini TTS failed (%s); falling back to Kokoro for whole episode' % e, flush=True)
+
+    elif eng == 'qwen':
+        key = os.environ.get('DASHSCOPE_API_KEY', '').strip()
         if not key:
-            print('!! VOICE: channel is set to Qwen TTS but DASHSCOPE_API_KEY is not set; using Kokoro', flush=True)
+            print('!! VOICE: Qwen TTS configured but DASHSCOPE_API_KEY not set; falling back to Kokoro', flush=True)
         elif not cfg.get('voice'):
-            print('!! VOICE: Qwen TTS has no "voice" in its settings; using Kokoro', flush=True)
+            print('!! VOICE: Qwen TTS missing voice; falling back to Kokoro', flush=True)
         else:
             try:
                 return 'qwen', qwen_all(texts, cfg, key)
             except Exception as e:  # noqa: BLE001
-                print('!! VOICE: Qwen TTS failed (%s); the whole episode uses Kokoro instead' % e, flush=True)
-    return 'kokoro', kokoro_all(texts, S, models)
+                print('!! VOICE: Qwen TTS failed (%s); falling back to Kokoro for whole episode' % e, flush=True)
+
+    return 'kokoro', kokoro_all(texts, S, models, cfg)

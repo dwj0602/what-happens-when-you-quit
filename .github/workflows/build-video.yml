@@ -1,4 +1,4 @@
-name: Build & Publish What Happens When You Quit Video (Gemini)
+name: Build & Publish Your Life As History Video (Gemini)
 
 on:
   schedule:

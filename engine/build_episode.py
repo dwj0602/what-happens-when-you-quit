@@ -27,22 +27,9 @@ import bank  # noqa: E402
 import gemini_client  # noqa: E402
 from common import CHANNEL  # noqa: E402
 
-IS_QUIT = 'quit' in CHANNEL.get('channel', '').lower()
-IS_INSIDE_OUT = 'inside out' in CHANNEL.get('channel', '').lower()
-IS_WHAT_IF = 'what if' in CHANNEL.get('channel', '').lower()
-
-# Exact brand & diet/body-shape rules mirrored from what-happens-when-you-quit/engine/validate.py
-QUIT_BRANDS = [
-    'Marlboro', 'Camel', 'Newport', 'Juul', 'JUUL', 'Vuse', 'NJOY', 'Elf Bar', 'Elfbar', 'Geek Bar', 'Zyn', 'ZYN',
-    'IQOS', 'Nicorette', 'Chantix', 'Champix', 'Zyban', 'Red Bull', 'Monster Energy', 'Starbucks', 'Dunkin',
-    'Coca-Cola', 'Pepsi', 'Instagram', 'TikTok', 'Facebook', 'Snapchat', 'Twitter', 'Reddit', 'Netflix',
-    'Fortnite', 'Roblox', 'Call of Duty', 'DraftKings', 'FanDuel', 'Budweiser', 'Heineken', 'Smirnoff',
-    'Bacardi', 'Jack Daniel', 'iPhone', 'Samsung', 'Fitbit', 'Apple Watch',
-]
-QUIT_BODY_RE = re.compile(
-    r'\b(weight|calorie|calories|belly|slim|slimmer|skinny|diet|dieting|pounds|lbs|kilos|body fat|burn fat|waist|six-pack|glow[- ]up)\b',
-    re.I,
-)
+IS_HISTORY = True
+MAX_DURATION_SEC = int(CHANNEL.get('max_duration_sec', 890))
+TARGET_DUR_LO, TARGET_DUR_HI = CHANNEL.get('target_duration_sec', [690, 870])
 LANGS = ('es', 'pt', 'hi', 'fr', 'de')
 
 
@@ -67,35 +54,20 @@ def check_queue_status():
 
 
 def channel_rules_text():
-    if IS_QUIT:
-        return (
-            'CHANNEL: What Happens When You Quit (day-by-day timeline of what changes in your body and life when you quit a habit).\n'
-            'STRICT HEALTH CONTENT RULES (mandatory - validate.py will block violations):\n'
-            '- Accurate science ONLY from health agencies (CDC, NIH, NCI, NIDA, NIAAA, FDA, WHO, NHS) or peer-reviewed studies. List >= 3 real URLs in meta.sources.\n'
-            '- NOT medical advice: the script MUST say once in plain words to talk to a doctor or pharmacist about the best way to quit.\n'
-            '- ALCOHOL / DANGEROUS WITHDRAWAL: if topic involves alcohol/drinking/beer/wine/liquor/sober, the first 90 seconds MUST say: '
-            '"If you drink heavily every day, stopping suddenly can be dangerous. Talk to a doctor before you stop." AND put that exact sentence in meta.safety.\n'
-            '- HELP LINES: for smoking/vaping/nicotine/alcohol/cannabis/gambling, include meta.help with free confidential help (e.g. 1-800-QUIT-NOW / smokefree.gov or SAMHSA 1-800-662-4357).\n'
-            '- NO diet or body-shape content: NEVER use words like weight, calories, belly, slim, skinny, diet, pounds, body fat, burn fat, waist, six-pack, glow-up.\n'
-            '- NO brand names: NEVER name any cigarette, vape, drink, app, drug, or phone brand.\n'
-            '- NOTHING graphic: no diseased organs, tumors, surgery, blood, needles, vomiting, hospital beds, or death. Stylised quitkit visuals only.\n'
-        )
-    if IS_INSIDE_OUT:
-        return (
-            'CHANNEL: Inside Out ("How a ___ Actually Works", blueprint-style cutaways of remarkable machines).\n'
-            'CONTENT RULES:\n'
-            '- Real, sourced engineering facts only (list >= 3 authoritative sources/URLs in meta.sources). Never invent specs or claim classified secrets.\n'
-            '- Blueprint cutaway style: crisp light-blue line art (#cfe8ff) on deep blueprint navy, glowing accent (#FF8A1F) on the active subsystem.\n'
-            '- Line 1 of EVERY chapter names the machine/subject in plain words so each Short stands alone.\n'
-        )
+    lo_m, hi_m = TARGET_DUR_LO / 60.0, TARGET_DUR_HI / 60.0
+    max_m = MAX_DURATION_SEC / 60.0
     return (
-        'CHANNEL: What If It Was You ("What If You Were ___?", second-person immersive survival/scenario).\n'
-        'CONTENT RULES:\n'
-        '- Real, sourced physics, biology, safety, or historical facts (list >= 3 authoritative sources/URLs in meta.sources).\n'
-        '- Vivid second-person storytelling ("You wake up...", "Your heart rate jumps..."). No gore or self-harm.\n'
-        '- Line 1 of EVERY chapter names the scenario/subject in plain words so each Short stands alone.\n'
-    )
-
+        'CHANNEL: Your Life As... (immersive second-person historical biographies modeled on @LiveInTheirShoes).\n'
+        'STRICT CONTENT & RETENTION RULES (mandatory - validate.py will block violations):\n'
+        '- IMMERSIVE SECOND-PERSON VOICE: Write the entire documentary in present-tense second person ("You are born in 1856...", "You step off the steamship with four cents...").\n'
+        '- 0-3 SECOND HOOK: The very first sentence drops the viewer straight into birth, danger, or an unforgettable historical turning point — ZERO preamble, ZERO "Welcome back", ZERO "In this video".\n'
+        '- CHRONOLOGICAL LIFE-STAGE ARC: Progress by real historical Year & Age (tags like "1856 • AGE 0", "1884 • AGE 28", "1893 • AGE 37") — NEVER "DAY 1 / DAY 2".\n'
+        '- TARGET DURATION: Aim for %.1f-%.1f minutes (strictly under %.1f minutes / MAX_DURATION_SEC=%d while unverified): write ~1,650-2,050 spoken words across intro + 7-9 rich chapters + outro.\n'
+        '- HISTORICALLY GROUNDED: Real dates, places, turning points, and daily sensory details from historians, archives, museums, or encyclopedias. List >= 3 real historical URLs in meta.sources.\n'
+        '- ZERO HEALTH/MEDICAL/QUIT CONTENT: Never mention quitting habits, medical advice, doctors/pharmacists, or "What Happens When You Quit".\n'
+        '- EACH CHAPTER MUST INCLUDE: "tag" (e.g. "1884 • AGE 28"), "payoff_headline" (3-5 punchy words for 25%%/50%%/75%% auto-thumbnail payoff frames), and "short_hook" (4-7 punchy words for native 9:16 Shorts muted hook header).\n'
+        '- OUTRO RULE: End on a haunting or inspiring reflection on the legacy of this life + comment question. NEVER tease an unrelated "Next time: ..." topic.\n'
+    ) % (lo_m, hi_m, max_m, MAX_DURATION_SEC)
 
 
 def engagement_rules_text():
@@ -132,12 +104,11 @@ def engagement_rules_text():
     )
 
 def topic_lean_text():
-    if IS_QUIT:
-        return 'Favour habits with a clear day-by-day ladder of changes the viewer can feel. '
-    if IS_INSIDE_OUT:
-        return ('Favour extreme or secretive machines and everyday mechanisms with a "wait, THAT\'s how it works?" reveal '
-                '(nuclear subs, stealth jets, bank vaults, casino tricks, lock mechanisms). ')
-    return 'Favour scenarios with real survival decisions the viewer can make ("would you survive", "door A or door B"). '
+    return (
+        'TOPIC SELECTION: Pick unforgettable historical figures or real historical roles with dramatic life-stage '
+        'turning points, vivid sensory eras, and high curiosity-gap titles ("Your Life as ..."). '
+        'Every topic must include era (ancient/medieval/renaissance/victorian/industrial/imperial/nautical/steppe) and years.\n'
+    )
 
 
 def replenish_topics_if_needed(topics_path):
@@ -434,52 +405,65 @@ ENGINE_ONLY = {'hud', 'fact_card', 'caption_chunks', 'draw_caption'}
 
 
 def engine_api_reference():
-    """Exact signatures of every public helper in engine.py, scenekit.py (and quitkit.py), read with ast.
-
-    Gemini kept calling helpers with arguments they do not take (pill(color=...)); this list stops the guessing."""
-    import ast
+    """Return exact function signatures from engine.py, scenekit.py, and historykit.py."""
+    import inspect
     out = []
-    for name in ('engine.py', 'scenekit.py') + (('quitkit.py',) if IS_QUIT else ()):
-        path = os.path.join(ENGINE, name)
-        if not os.path.exists(path):
-            continue
-        tree = ast.parse(open(path).read())
-        out.append('# %s' % name)
-        for node in tree.body:
-            if isinstance(node, ast.FunctionDef) and node.name in ENGINE_ONLY:
-                continue   # render.py draws captions, the HUD and fact cards itself
-            if isinstance(node, ast.FunctionDef) and not node.name.startswith('_'):
-                doc = (ast.get_docstring(node) or '').strip().splitlines()
-                out.append('%s(%s)%s' % (node.name, ast.unparse(node.args), ('  # ' + doc[0][:90]) if doc else ''))
-            elif isinstance(node, ast.ClassDef) and not node.name.startswith('_'):
-                # e.g. Ctx, the C passed to every builder: list exactly what it has, so Gemini stops guessing
-                attrs = sorted({t.attr for f in node.body if isinstance(f, ast.FunctionDef) and f.name == '__init__'
-                                for st in ast.walk(f) if isinstance(st, ast.Assign) for t in st.targets
-                                if isinstance(t, ast.Attribute) and isinstance(t.value, ast.Name) and t.value.id == 'self'})
-                meths = ['%s(%s)' % (f.name, ast.unparse(f.args)) for f in node.body
-                         if isinstance(f, ast.FunctionDef) and not f.name.startswith('_')]
-                out.append('class %s: attributes %s; methods %s  (nothing else exists on it)' % (node.name, ', '.join(attrs), ', '.join(meths)))
-            elif isinstance(node, ast.Assign) and len(node.targets) == 1 and isinstance(node.targets[0], ast.Name):
-                n = node.targets[0].id
-                if n.isupper() and len(ast.unparse(node.value)) < 40:
-                    out.append('%s = %s' % (n, ast.unparse(node.value)))
+    for mod_name in ('engine', 'scenekit', 'historykit'):
+        mod = __import__(mod_name)
+        lines = []
+        for name, obj in vars(mod).items():
+            if name.startswith('_'):
+                continue
+            if inspect.isfunction(obj) and obj.__module__ == mod_name:
+                lines.append('  %s%s' % (name, inspect.signature(obj)))
+        out.append('from %s import *:\n%s' % (mod_name, '\n'.join(lines)))
     return '\n'.join(out)
 
+
 def _code_block(text, name):
-    """Pull the fenced code block whose first line is the marker '# FILE: <name>' (or the n-th python block)."""
-    blocks = re.findall(r"```(?:python|py)?\s*\n(.*?)(?:```|\Z)", text, re.S)   # \Z: tolerate a missing closing fence
-    for b in blocks:
-        if b.lstrip().startswith('# FILE: %s' % name):
-            return b
-    marker = '# FILE: %s' % name
-    if marker in text:   # no fences at all: take everything from the marker to the next marker
-        rest = text.split(marker, 1)[1]
-        return marker + rest.split('# FILE: ', 1)[0].split('```', 1)[0]
-    idx = {'scenes.py': 0, 'sfx.py': 1}[name]
-    return blocks[idx] if len(blocks) > idx else ''
+    """Extract a named Python code block robustly even if Gemini varies markdown fence labels."""
+    m = re.search(r'(?i)%s[^\n]*\n+```(?:python|py)?\s*\n(.*?)```' % re.escape(name), text, re.S)
+    if m:
+        return m.group(1).strip() + '\n'
+    blocks = re.findall(r'```(?:python|py)?\s*\n(.*?)```', text, re.S)
+    if name == 'scenes.py':
+        for b in blocks:
+            if 'BUILDERS' in b:
+                return b.strip() + '\n'
+    elif name == 'sfx.py':
+        for b in blocks:
+            if 'def cues' in b and 'BUILDERS' not in b:
+                return b.strip() + '\n'
+    return ''
 
 
-SCENE_ATTEMPTS = 5
+def _write_fallback_scenes_and_sfx(ep_dir, script, timeline):
+    """Deterministic historykit fallback so the pipeline NEVER crashes if Gemini scenes.py fails."""
+    era = script.get('era') or 'industrial'
+    topic = script.get('topic') or ''
+    ids = [sc['id'] for sc in timeline['scenes']]
+    lines = [
+        '"""Auto-synthesized historykit scenes fallback."""',
+        'from engine import *',
+        'from scenekit import *',
+        'import historykit as HK',
+        '',
+        'EP_ERA = %r' % era,
+        'EP_TOPIC = %r' % topic,
+        '',
+        'def _make(C):',
+        '    return HK.build_fallback_scene(C.sc, era=EP_ERA, topic=EP_TOPIC)',
+        '',
+        'BUILDERS = {',
+    ]
+    for sid in ids:
+        lines.append('    %r: _make,' % sid)
+    lines.append('}')
+    open(os.path.join(ep_dir, 'scenes.py'), 'w').write('\n'.join(lines) + '\n')
+    sfx_path = os.path.join(ep_dir, 'sfx.py')
+    if not os.path.exists(sfx_path):
+        open(sfx_path, 'w').write('MUSIC = "history"\n\ndef cues(m):\n    pass\n')
+    print('WARN: Used deterministic historykit fallback for scenes.py (%d scenes)' % len(ids), flush=True)
 
 
 def generate_scenes_and_sfx(ep_dir, script, timeline, qa_feedback=''):
@@ -487,7 +471,7 @@ def generate_scenes_and_sfx(ep_dir, script, timeline, qa_feedback=''):
 
     Retries with the exact error. Uses GEMINI_CODE_MODEL if set, else GEMINI_MODEL, falling back to flash-lite-latest."""
     scenes_ref, sfx_ref = sample_reference_scenes()
-    kit_import = 'from quitkit import *\n' if IS_QUIT else ''
+    kit_import = 'from historykit import *\n' if IS_QUIT else ''
     scene_summary = [
         {'id': s['id'], 'level': s.get('level'), 'tag': s.get('tag'), 'name': s.get('name'),
          'fact': s.get('fact', ''), 'dur': round(ts['end'] - ts['start'], 1),
@@ -604,7 +588,8 @@ the second with "# FILE: sfx.py"."""
             return
         err_feedback = bad
         print(err_feedback, flush=True)
-    raise SystemExit('Failed to generate working scenes.py/sfx.py after %d attempts:\n%s' % (SCENE_ATTEMPTS, err_feedback))
+    print('Gemini scenes.py failed after %d attempts (%s); activating deterministic historykit fallback!' % (SCENE_ATTEMPTS, err_feedback[:240]), flush=True)
+    _write_fallback_scenes_and_sfx(ep_dir, script, timeline)
 
 
 def make_contact_sheet(image_paths, out_path, cols=4, thumb_w=420):

@@ -1,4 +1,4 @@
-name: Bank What Happens When You Quit Videos (build ahead, Gemini)
+name: Bank Your Life As Videos (build ahead, Gemini)
 
 # Builds finished, fully QA-checked episodes ahead of time and stores them in the video bank (engine/bank.py):
 # a draft release that only people with push access can see. Nothing is posted here. The daily

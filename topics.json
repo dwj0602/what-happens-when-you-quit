@@ -1,147 +1,242 @@
 [
  {
-  "slug": "smoking",
-  "topic": "Smoking",
-  "angle": "last cigarette -> 20 minutes -> 12 hours -> days 1-3 (withdrawal peaks) -> weeks 2-4 -> months 1-12 -> year 1 -> years 10-15, on the CDC / 2020 Surgeon General timeline; cravings and what helps; how many succeed",
-  "why": "New Year 'quit season': health groups (American Lung Association 'Kick the Nic', Truth Initiative) push quitting in late December and most people who smoke want to quit. Also the format's biggest search.",
-  "status": "done",
-  "episode": 1
- },
- {
-  "slug": "caffeine",
-  "topic": "Caffeine",
-  "angle": "last cup -> 12-24 hours (withdrawal headache) -> days 1-2 (peak) -> day 9 (most symptoms gone) -> week 2-4: sleep, energy without the crash, money; research on caffeine withdrawal (Johns Hopkins), FDA daily limit context. No brands, no diet talk",
-  "status": "done",
-  "episode": 3
- },
- {
-  "slug": "social-media",
-  "topic": "Social Media",
-  "angle": "day 1 phantom checks -> week 1 -> weeks 2-3 (studies that limited or paused social media: mood, loneliness, sleep) -> month 1-3: attention, time back; no app names",
-  "why": "Dec 10 is one year since Australia's under-16 social media ban took effect; people are discussing what happens when you log off.",
-  "best_window": [
-   "12-10",
-   "12-12"
-  ],
-  "status": "done",
-  "episode": 2
- },
- {
-  "slug": "weed",
-  "topic": "Weed",
-  "angle": "day 1 -> days 2-6 (cannabis withdrawal peak: sleep, vivid dreams, irritability) -> weeks 2-3 -> month 1: memory and focus, money; NIDA and published studies. Neutral, no how-to",
-  "status": "done",
-  "why": "Dec 4, 2026: the WHO's cancer agency (IARC) classified cannabis smoking as 'probably carcinogenic' (Group 2A); still in the news this week (Dec 11), so people are asking what quitting does.",
-  "episode": 4
- },
- {
-  "slug": "vaping",
-  "topic": "Vaping",
-  "angle": "last puff -> hours (heart rate, blood pressure) -> days 1-3 nicotine withdrawal peak -> weeks 2-4 -> month 3 -> year 1; how vaping nicotine compares with cigarettes; quit support that works (CDC, Truth Initiative, FDA). No device brands",
-  "status": "done",
-  "episode": 5
- },
- {
-  "slug": "phone-in-bed",
-  "topic": "Using Your Phone in Bed",
-  "angle": "night 1 -> week 1 -> week 2-4: falling asleep faster, melatonin, sleep quality, morning mood; research from sleep medicine (AASM, NIH, sleep studies)",
-  "status": "done",
-  "episode": 6
- },
- {
-  "slug": "energy-drinks",
-  "topic": "Energy Drinks",
-  "angle": "last can -> day 1-2 withdrawal -> week 1 heart rate and sleep -> week 2-4 steady energy -> money; caffeine amounts vs FDA guidance; no brands, no sugar or diet talk",
-  "status": "done",
-  "why": "Video 6 promised it next; Nov 2026 American Heart Association meeting report on energy drinks and heart events in young adults is still in the news, and energy drink sales are booming.",
-  "episode": 7
- },
- {
-  "slug": "nail-biting",
-  "topic": "Biting Your Nails",
-  "angle": "day 1 -> week 1 -> month 1 -> month 6: how fast nails really grow (dermatology sources), skin heals, fewer germs from hands to mouth, habit-reversal tricks that research supports. Light and fun",
-  "status": "done",
-  "episode": 8
- },
- {
-  "slug": "nicotine-pouches",
-  "topic": "Nicotine Pouches",
-  "angle": "last pouch -> hours -> days 1-3 nicotine withdrawal -> weeks 2-4 -> month 3: gums and mouth, heart rate, money; FDA and dental research. No brands",
+  "slug": "nikola-tesla",
+  "topic": "Nikola Tesla",
+  "title": "Your Life as Nikola Tesla",
+  "era": "industrial",
+  "years": "1856–1943",
+  "angle": "Birth during a midnight lightning storm in Smiljan (1856, Age 0) -> cholera & photographic memory visions in Graz (Age 17–24) -> stepping off the steamship in New York with 4 cents and a letter to Edison (1884, Age 28) -> Edison's $50,000 practical joke & digging ditches for $2/day (Age 29–30) -> AC motor & War of the Currents with Westinghouse (Age 31–37) -> lighting the 1893 World's Fair & Niagara Falls (Age 37–40) -> Colorado Springs artificial lightning & Wardenclyffe Tower bankruptcy (Age 43–49) -> Room 3327 of the New Yorker Hotel feeding pigeons & FBI trunk seizure (1943, Age 86)",
+  "why": "Iconic second-person biography hook (born in a lightning storm -> 4 cents in NYC -> betrayal by Edison -> tragic lonely genius ending).",
   "status": "todo"
  },
  {
-  "slug": "gambling",
-  "topic": "Gambling",
-  "angle": "day 1 urges -> week 1 -> month 1 -> month 6 -> year 1: the brain's reward system, sleep, money and debt recovery, relationships; WHO / NCPG research; 1-800-GAMBLER in the description. No sites or apps named",
+  "slug": "medieval-executioner",
+  "topic": "a Medieval Executioner",
+  "title": "Your Life as a Medieval Executioner",
+  "era": "medieval",
+  "years": "1550–1618",
+  "angle": "Born into an 'infamous' bloodline in 16th-century Nuremberg — modeled on Franz Schmidt's real diary (Age 0–14) -> forced apprenticeship learning anatomy, knots, and the two-handed sword (Age 18) -> first public execution and the terror of a botched swing (Age 20) -> living outside the city walls, drinking alone at your reserved tavern table (Age 25–35) -> unexpected side business as the town's best healer and bonesetter (Age 35–48) -> petitioning the Emperor to restore your family's honor after 394 executions (Age 60+)",
+  "why": "Massive curiosity gap and visceral daily-life immersion grounded in Franz Schmidt's authentic historical journal.",
   "status": "todo"
  },
  {
-  "slug": "snooze",
-  "topic": "Hitting Snooze",
-  "angle": "morning 1 -> week 1 -> week 2-4: sleep inertia, fragmented sleep, consistent wake times and the body clock; sleep research",
+  "slug": "cleopatra",
+  "topic": "Cleopatra",
+  "title": "Your Life as Cleopatra",
+  "era": "ancient",
+  "years": "69–30 BC",
+  "angle": "Growing up in Alexandria's marble palace speaking nine languages while your siblings plot your murder (Age 10–18) -> exiled to the desert by your 10-year-old brother-husband (Age 21) -> smuggled into Julius Caesar's quarters inside a linen sack (48 BC, Age 21) -> sailing down the Nile and parading into Rome as an uneasy guest (Age 22–25) -> Caesar's assassination and your golden barge arrival to meet Mark Antony (41 BC, Age 28) -> Battle of Actium catastrophe and Octavian closing in on Alexandria (31–30 BC, Age 38–39)",
+  "why": "High-drama power politics, betrayal, and unforgettable sensory scenes across Alexandria and Rome.",
   "status": "todo"
  },
  {
-  "slug": "video-games",
-  "topic": "Video Games",
-  "angle": "for heavy gamers: day 1 -> week 1 -> month 1: time back, sleep, focus; WHO gaming disorder facts and abstinence studies; balanced (games aren't bad), no titles named",
+  "slug": "roman-gladiator",
+  "topic": "a Roman Gladiator Who Actually Survived",
+  "title": "Your Life as a Roman Gladiator Who Actually Survived",
+  "era": "imperial",
+  "years": "80–115 AD",
+  "angle": "Sold in chains to a lanista and sworn under the brutal gladiator oath (Age 19) -> barracks life in the Ludus Magnus: barley-and-ash diet, wooden training swords, strict medical care (Age 20) -> first walk through the Colosseum's subterranean trapdoor into 50,000 screaming spectators (Age 21) -> the real odds of survival (referees, mercy rules, and crowd politics) (Age 22–26) -> becoming a celebrity fighter whose sweat is sold as perfume (Age 27–30) -> earning the rudis wooden sword of freedom and retiring rich as a trainer (Age 32)",
+  "why": "Subverts Hollywood myths with real Roman archaeology while keeping high stakes and survival tension.",
   "status": "todo"
  },
  {
-  "slug": "chewing-tobacco",
-  "topic": "Chewing Tobacco",
-  "angle": "last dip -> hours -> days 1-3 withdrawal -> weeks 2-4 -> months: mouth and gums, heart, cancer risk over years (NCI, CDC, ADA). Nothing graphic, no brands",
+  "slug": "victorian-chimney-sweep",
+  "topic": "a Victorian Chimney Sweep",
+  "title": "Your Life as a Victorian Chimney Sweep",
+  "era": "victorian",
+  "years": "1842–1888",
+  "angle": "Apprenticed at age 6 to a master sweep in coal-choked London (1848, Age 6) -> first terrifying climb up a 9-inch pitch-black brick flue (Age 7) -> sleeping on soot sacks, raw elbows, and the 'chimney sweep's cancer' danger (Age 9–12) -> surviving a stuck flue and the 1864/1875 reform acts (Age 14–22) -> outgrowing the flues and struggling to find new work in industrial London (Age 25–40)",
+  "why": "Intense claustrophobic empathy hook that viewers cannot click away from.",
   "status": "todo"
  },
  {
-  "slug": "knuckle-cracking",
-  "topic": "Cracking Your Knuckles",
-  "angle": "myth-busting timeline: what the pop really is (gas in joint fluid), the doctor who cracked only one hand for 60 years, what studies found about arthritis; light and fun",
+  "slug": "genghis-khan",
+  "topic": "Genghis Khan",
+  "title": "Your Life as Genghis Khan",
+  "era": "steppe",
+  "years": "1162–1227",
+  "angle": "Born clutching a blood clot on the frozen Onon River as Temujin (1162, Age 0) -> father poisoned, tribe abandons your mother and brothers to starve on roots and marmots (Age 9) -> captured in a wooden cangue collar and escaping at night down the river (Age 16) -> rescuing your wife Borte and uniting warring steppe clans by merit instead of birth (Age 20–44) -> conquering the Khwarazmian Empire after your envoys are beheaded (Age 57–60) -> secret burial on the steppe where 2,000 mourners vanish so your grave is never found (1227, Age 65)",
+  "why": "Ultimate rags-to-empire survival arc with unforgettable turning points.",
   "status": "todo"
  },
  {
-  "slug": "all-nighters",
-  "topic": "Pulling All-Nighters",
-  "angle": "after the last all-nighter: night 1 recovery sleep -> week 1 -> month 1: memory, mood, reaction time, immune system; CDC / NIH sleep research",
+  "slug": "plague-doctor",
+  "topic": "a Black Death Plague Doctor",
+  "title": "Your Life as a Black Death Plague Doctor",
+  "era": "medieval",
+  "years": "1630–1666",
+  "angle": "Hired by a panicked city council when real physicians flee the gates (Age 24) -> suiting up in waxed leather, glass eye-lenses, and a beak stuffed with dried herbs (Age 25) -> walking silent cobblestone streets marking red crosses on locked doors (Age 26) -> recording last wills, quarantining households, and dodging riots (Age 27–30) -> surviving the wave and collecting your perilous city stipend (Age 35)",
+  "why": "Iconic silhouette (beaked mask) makes an instant clickable auto-thumbnail at 25/50/75%.",
   "status": "todo"
  },
  {
-  "slug": "alcohol",
-  "topic": "Drinking",
-  "angle": "last drink -> day 1-3 (safety note: heavy daily drinkers need a doctor) -> week 1 sleep -> weeks 2-4 -> month 1 (blood pressure, liver, mood) -> year 1; NIAAA, CDC, peer-reviewed studies; SAMHSA helpline. Safety note mandatory",
-  "why": "Dry January starts Jan 1: publish in the last week of December when people search for it.",
-  "best_window": [
-   "12-26",
-   "01-03"
-  ],
+  "slug": "masterless-samurai",
+  "topic": "a Masterless Samurai in 1600 Japan",
+  "title": "Your Life as a Masterless Samurai in 1600 Japan",
+  "era": "imperial",
+  "years": "1580–1635",
+  "angle": "Raised in a proud clan castle trained from age 7 with wooden bokken (Age 7–18) -> losing your lord at the Battle of Sekigahara and becoming a ronin overnight (1600, Age 20) -> wandering the Tokaido road with two swords and no rice stipend (Age 22–28) -> hired as a bodyguard, duelist, or town teacher in Edo's booming merchant quarters (Age 30–40) -> adapting to peace under the Tokugawa Shogunate (Age 45–55)",
+  "why": "Rich visual contrast between battlefield drama and Edo street life.",
   "status": "todo"
  },
  {
-  "slug": "hookah",
-  "topic": "Hookah",
-  "angle": "one session vs cigarettes (CDC/FDA facts on smoke and carbon monoxide) -> what changes in the days, weeks and months after quitting; no brands, nothing glamorous",
+  "slug": "titanic-stoker",
+  "topic": "a Coal Stoker on the Titanic",
+  "title": "Your Life as a Coal Stoker on the Titanic",
+  "era": "nautical",
+  "years": "1884–1912",
+  "angle": "Signing on at Southampton docks for £6 a month in the 'Black Gang' (April 1912, Age 28) -> shoveling 15 tons of coal a day in 120°F boiler room #6 below the waterline (Day 1–3) -> the hidden bunker fire burning since Belfast (Day 4) -> 11:40 PM: the steel hull rips open and freezing Atlantic water floods your ankles (April 14) -> staying below to keep the dynamos and lights running while lifeboats launch (12:15–1:45 AM) -> swimming in 28°F water for a collapsible boat at dawn (April 15)",
+  "why": "Ticking-clock disaster pacing with intense sensory immersion.",
   "status": "todo"
  },
  {
-  "slug": "smoking-after-20-years",
-  "topic": "Smoking After 20 Years",
-  "angle": "follow-up to video 1: is it ever too late? Life-years gained by the age you quit (large cohort studies), what still recovers after decades, real odds",
+  "slug": "pyramid-builder",
+  "topic": "an Ancient Egyptian Pyramid Builder",
+  "title": "Your Life as an Ancient Egyptian Pyramid Builder",
+  "era": "ancient",
+  "years": "2580–2545 BC",
+  "angle": "Recruited as a paid seasonal farmer during the Nile flood — not a slave (Age 18) -> living in the bustling workers' town of Heit el-Ghurab eating bread, onions, and beef (Age 19–22) -> hauling 2.5-ton limestone blocks on wet-sand sledges up the ramp (Age 23–28) -> surviving crushed limbs treated by royal camp doctors (Age 30) -> watching the polished white casing stones cap Khufu's Great Pyramid (Age 38)",
+  "why": "Myth-busting ancient daily life with massive golden visual backdrops.",
   "status": "todo"
  },
  {
-  "slug": "phone-for-a-week",
-  "topic": "Your Phone for a Week",
-  "angle": "day 1 to day 7 without a smartphone: phantom vibrations, boredom, attention, sleep, conversations; published digital-detox studies; honest about what doesn't change",
+  "slug": "pirate-1715-nassau",
+  "topic": "a Pirate in 1715 Nassau",
+  "title": "Your Life as a Pirate in 1715 Nassau",
+  "era": "nautical",
+  "years": "1692–1722",
+  "angle": "Deserting a brutal Royal Navy ship after the War of Spanish Succession ends (Age 23) -> arriving in the lawless 'Republic of Pirates' in Nassau (1715, Age 24) -> signing the ship's Articles: democratic captain votes, equal loot shares, injury compensation (Age 25) -> boarding a merchant brig without firing a shot through sheer psychological terror (Age 26) -> Governor Woodes Rogers arrives with the King's Pardon and the noose (1718, Age 27) -> choosing between pardon or dying under the black flag (Age 30)",
+  "why": "High-retention golden-age piracy with surprising real rules and maritime maps.",
   "status": "todo"
  },
  {
-  "slug": "drinking-30-days",
-  "topic": "Drinking for 30 Days",
-  "angle": "follow-up for Dry January: day 1 -> week 1 -> week 2 -> week 4, studies of month-long breaks (sleep, blood pressure, mood, drinking less afterwards). Safety note mandatory",
-  "best_window": [
-   "01-08",
-   "01-25"
-  ],
+  "slug": "leonardo-da-vinci",
+  "topic": "Leonardo da Vinci",
+  "title": "Your Life as Leonardo da Vinci",
+  "era": "renaissance",
+  "years": "1452–1519",
+  "angle": "Born illegitimate in Vinci, barred from university, apprenticed to Verrocchio in Florence (Age 14) -> painting an angel so well your master puts down his brush (Age 20) -> pitching war machines to the Duke of Milan while secretly writing backwards in notebooks (Age 30–40) -> racing the clock on The Last Supper and dissecting corpses by candlelight (Age 43–50) -> carrying the unfinished Mona Lisa across the Alps to France (Age 64–67)",
+  "why": "Universal recognition + rich Renaissance workshop & notebook visuals.",
+  "status": "todo"
+ },
+ {
+  "slug": "spartan-soldier",
+  "topic": "a Spartan Soldier",
+  "title": "Your Life as a Spartan Soldier",
+  "era": "ancient",
+  "years": "505–465 BC",
+  "angle": "Inspected by elders at birth and taken from your mother at age 7 into the Agoge (Age 0–7) -> barefoot winter marches, reed beds, and stealing food without getting caught (Age 12) -> surviving the Krypteia and earning your crimson cloak as a full Spartiate (Age 20–30) -> holding the bronze shield wall in phalanx formation (Age 32) -> aging out of the front lines into the council of elders (Age 45–60)",
+  "why": "Extreme discipline progression naturally hooks viewers from age 7 to battle.",
+  "status": "todo"
+ },
+ {
+  "slug": "viking-raider-793",
+  "topic": "a Viking Raider in 793 AD",
+  "title": "Your Life as a Viking Raider in 793 AD",
+  "era": "nautical",
+  "years": "770–825 AD",
+  "angle": "Farming rocky Norwegian fjords where winter decides who lives (Age 10–19) -> building a shallow-draft oak longship and reading the sunstone across open North Sea (Age 22) -> landing at Lindisfarne Abbey in June 793 as terrified monks ring the bells (Age 23) -> dividing silver hack-silver back home and trading along rivers to Constantinople (Age 25–38) -> settling new farmland across the sea (Age 45)",
+  "why": "Epic sea-route maps + dramatic longship & storm visuals.",
+  "status": "todo"
+ },
+ {
+  "slug": "marcus-aurelius",
+  "topic": "Marcus Aurelius",
+  "title": "Your Life as Marcus Aurelius",
+  "era": "imperial",
+  "years": "121–180 AD",
+  "angle": "A quiet philosophy student unexpectedly adopted into Rome's imperial line (Age 17) -> inheriting the throne just as floods, famine, and the Antonine Plague strike (161 AD, Age 40) -> selling palace jewels to fund legions on the freezing Danube frontier (Age 48–54) -> writing private midnight reminders to yourself — never meant to be published (Meditations) (Age 55) -> surviving a trusted general's betrayal and dying in an army camp (180 AD, Age 58)",
+  "why": "Massive evergreen Stoicism & Roman history audience with deep emotional resonance.",
+  "status": "todo"
+ },
+ {
+  "slug": "marie-curie",
+  "topic": "Marie Curie",
+  "title": "Your Life as Marie Curie",
+  "era": "industrial",
+  "years": "1867–1934",
+  "angle": "Attending Poland's secret 'Flying University' because women are barred from college (Age 18) -> freezing in a Paris garret studying physics on bread and tea (Age 24) -> boiling tons of glowing pitchblende ore in a leaky shed with Pierre (Age 31–35) -> winning the Nobel Prize, losing Pierre to a carriage accident, and driving X-ray trucks to WWI trenches (Age 36–47) -> leaving behind notebooks still too radioactive to touch without lead gloves (1934, Age 66)",
+  "why": "Glowing radium visuals + inspiring underdog scientific perseverance.",
+  "status": "todo"
+ },
+ {
+  "slug": "victorian-mudlark",
+  "topic": "a Victorian Thames Mudlark",
+  "title": "Your Life as a Victorian Thames Mudlark",
+  "era": "victorian",
+  "years": "1845–1895",
+  "angle": "Wading barefoot into the freezing black mud of the River Thames at low tide (Age 9) -> scavenging copper nails, coal lumps, and lost coins before the tide rushes back (Age 10–14) -> dodging river police, broken glass, and cholera outbreaks in the Great Stink of 1858 (Age 13) -> trading finds at rag-and-bone shops to survive one more winter (Age 16–25)",
+  "why": "Gritty, little-known Victorian survival niche that sparks huge curiosity.",
+  "status": "todo"
+ },
+ {
+  "slug": "aztec-eagle-warrior",
+  "topic": "an Aztec Eagle Warrior",
+  "title": "Your Life as an Aztec Eagle Warrior",
+  "era": "ancient",
+  "years": "1490–1521",
+  "angle": "Born in the floating island metropolis of Tenochtitlan among 200,000 citizens (Age 0–15) -> training at the Telpochcalli with obsidian-bladed macuahuitl (Age 15–19) -> capturing four enemies alive in Flower Wars to earn the feathered Eagle armor (Age 22–26) -> marching out when strange steel-armored ships land on the Gulf Coast in 1519 (Age 29) -> defending the causeways during the Siege of Tenochtitlan (1521, Age 31)",
+  "why": "Vibrant Mesoamerican gold/jade/obsidian palette and dramatic historical climax.",
+  "status": "todo"
+ },
+ {
+  "slug": "ww1-trench-runner",
+  "topic": "a World War I Trench Runner",
+  "title": "Your Life as a World War I Trench Runner",
+  "era": "industrial",
+  "years": "1896–1920",
+  "angle": "Enlisting at 19 thinking the war will end by Christmas (1915, Age 19) -> chosen as a runner because artillery cuts every telephone wire within minutes (Age 20) -> sprinting across cratered mud under shellfire carrying a folded dispatch (Age 21) -> navigating pitch-black trenches by memory during the Somme and Passchendaele (Age 21–22) -> surviving to hear the eerie silence at 11 AM on November 11, 1918 (Age 22)",
+  "why": "Intense adrenaline and human bravery arc with dramatic flares & trench maps.",
+  "status": "todo"
+ },
+ {
+  "slug": "julius-caesar",
+  "topic": "Julius Caesar",
+  "title": "Your Life as Julius Caesar",
+  "era": "imperial",
+  "years": "100–44 BC",
+  "angle": "Kidnapped by Cilician pirates at 25 and demanding they double your ransom — then hunting them down (Age 25) -> drowning in debt while climbing Rome's political ladder (Age 35–40) -> building a double wall around Alesia in Gaul to beat two armies at once (Age 48) -> crossing the Rubicon with one legion: 'The die is cast' (49 BC, Age 50) -> walking into the Theatre of Pompey on the Ides of March ignoring every warning (44 BC, Age 55)",
+  "why": "Iconic historical twists and unmistakable Roman visual iconography.",
+  "status": "todo"
+ },
+ {
+  "slug": "silk-road-merchant",
+  "topic": "a Silk Road Merchant",
+  "title": "Your Life as a Silk Road Merchant",
+  "era": "steppe",
+  "years": "720–775 AD",
+  "angle": "Loading camels in Tang Dynasty Chang'an with bolts of silk and porcelain (Age 21) -> crossing the Taklamakan Desert — 'go in and you won't come out' (Age 23) -> haggling in five languages at Samarkand caravanserais while guarding against bandits (Age 26–35) -> bringing paper, spices, and glass back across 4,000 miles of mountains (Age 40–50)",
+  "why": "Built for animated historical route maps and rich desert/bazaar palettes.",
+  "status": "todo"
+ },
+ {
+  "slug": "napoleon-bonaparte",
+  "topic": "Napoleon Bonaparte",
+  "title": "Your Life as Napoleon Bonaparte",
+  "era": "imperial",
+  "years": "1769–1821",
+  "angle": "Bullied at French military school for your Corsican accent (Age 10–15) -> rising from broke artillery officer to master of Europe in ten years (Age 24–35) -> crowning yourself Emperor in Notre-Dame and winning Austerlitz (Age 35–36) -> marching 600,000 men into the freezing Russian winter of 1812 (Age 43) -> escaping Elba for the Hundred Days, Waterloo, and dying on remote Saint Helena (1821, Age 51)",
+  "why": "Classic rise-and-fall arc with sweeping European campaign maps.",
+  "status": "todo"
+ },
+ {
+  "slug": "apollo-flight-controller",
+  "topic": "a 1969 Apollo Flight Controller",
+  "title": "Your Life as a 1969 Apollo Flight Controller",
+  "era": "industrial",
+  "years": "1943–1972",
+  "angle": "Hired straight out of college at age 24 into NASA's Mission Control trench (Age 24) -> running brutal simulation crashes where controllers fail until they don't blink (Age 25) -> July 20, 1969: the 1202 computer alarm screams 3 minutes before touchdown on the Moon (Age 26) -> making the split-second 'GO' call with 25 seconds of fuel left (Age 26) -> bringing Apollo 13 home alive on duct tape and slide rules (Age 27)",
+  "why": "High-stakes countdown drama with crisp retro console & trajectory visuals.",
+  "status": "todo"
+ },
+ {
+  "slug": "medieval-alchemist",
+  "topic": "a Medieval Alchemist",
+  "title": "Your Life as a Medieval Alchemist",
+  "era": "medieval",
+  "years": "1470–1525",
+  "angle": "Locked in a candlelit stone cellar surrounded by alembics, mercury, and coded manuscripts (Age 22) -> promising a desperate prince you can turn lead into gold — knowing failure means prison (Age 28) -> accidentally inventing real acids, pigments, and distillation while chasing the Philosopher's Stone (Age 34) -> fleeing town at midnight when the treasury runs empty (Age 42)",
+  "why": "Mysterious glowing-flask visuals + gripping patronage survival stakes.",
   "status": "todo"
  }
 ]

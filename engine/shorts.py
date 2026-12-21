@@ -1,138 +1,289 @@
-"""Shorts: vertical clips (1080x1920, under 60 s) cut from build/final.mp4 -> build/short1.mp4, short2.mp4 ...
+"""Native 9:16 Vertical Shorts Renderer (1080x1920, 30 fps) -> build/short1.mp4 .. shortN.mp4
 
-Usage: python engine/shorts.py EP
-Each Short is one full chapter: the 16:9 video in the middle, a blurred copy behind it, the chapter tag on top and
-"FULL VIDEO ON THE CHANNEL" below. Pick the chapters with script.json "shorts": ["scene_id", ...] (strongest first;
-Shorts are spread over the two days until the next video). How many: channel.json "shorts_count"
-(5, fewer when there are fewer chapters of 16 s or more), or script.json "shorts_count". script.json "shorts" lists the
-chapters to use first; the rest are picked automatically.
-Also writes build/shorts.json with each clip's title and description, and a preview frame per clip in build/check/.
+Usage: python engine/shorts.py EP [--limit N]
+
+Completely replaces the old letterboxed 16:9 chapter crop with a true native 9:16 vertical renderer:
+  - 20-38s standalone second-person historical turning-point clips (clean sentence-boundary trim)
+  - 0.00s instant visual hook (no static title card blocking frame 0)
+  - Full-bleed vertical animated era backdrop + iconic landmark + rim-lit hero figure
+  - Bold 4-7 word muted hook header in the upper safe zone
+  - Big word-by-word antique-gold highlight captions in the lower-middle safe zone
+  - Clean loop-friendly ending + build/shorts.json & preview stills in build/check/
 """
+import argparse
 import json
+import math
 import os
 import subprocess
 import sys
 
-from common import CHANNEL, episode, run, short_title, timeline
+import numpy as np
+import PIL.Image as I
+import skia
 
-EP, BUILD, S = episode(sys.argv[1])
+from common import CHANNEL, episode, headline, short_title, timeline
+
+ap = argparse.ArgumentParser()
+ap.add_argument('ep')
+ap.add_argument('--limit', type=int, default=0, help='Optional max number of Shorts to render (for fast local tests)')
+A = ap.parse_args()
+
+EP, BUILD, S = episode(A.ep)
 T = timeline(BUILD)
-import skia  # noqa: E402
 import engine as E  # noqa: E402
+import historykit as HK  # noqa: E402
+
+VW, VH = 1080, 1920
+FPS = 30
+TARGET_MIN_S = 18.0
+TARGET_MAX_S = 38.0
 
 final = os.path.join(BUILD, 'final.mp4')
-if not os.path.exists(final):
-    sys.exit('Missing build/final.mp4. Run engine/assemble.py first.')
+mix_m4a = os.path.join(BUILD, 'mix.m4a')
+audio_src = final if os.path.exists(final) else (mix_m4a if os.path.exists(mix_m4a) else os.path.join(BUILD, 'mix.wav'))
+if not os.path.exists(audio_src):
+    sys.exit('Missing audio source (build/final.mp4 or build/mix.m4a). Run mix/assemble first.')
+
 by_id = {s['id']: s for s in T['scenes']}
-E.YEL = CHANNEL.get('accent', E.YEL)
-chap = [s for s in T['scenes'] if s['level'] >= 1 and not s.get('close')]
-N = int(S.get('shorts_count', CHANNEL.get('shorts_count', 2)))
-long_enough = [s for s in chap if s['end'] - s['start'] >= 16]
-n = len(long_enough)
-order = [n - 1, n // 3 - 1, n * 2 // 3 - 1, n // 2 - 1] + list(range(n))
-pick = []
-for i in order:
-    if 0 <= i < n and long_enough[i]['id'] not in pick:
-        pick.append(long_enough[i]['id'])
-pick = [i for i in (S.get('shorts') or []) if i in by_id] + [i for i in pick if i not in (S.get('shorts') or [])]
-topic = S.get('topic', '')
-os.makedirs(os.path.join(BUILD, 'check'), exist_ok=True)
-VW, VH = 1080, 1920
+meta_by_id = {s['id']: s for s in S['scenes']}
+chapters = [s for s in T['scenes'] if s['level'] >= 1 and not s.get('close')]
 
+N = int(S.get('shorts_count') or CHANNEL.get('shorts_count', 5))
+if A.limit > 0:
+    N = min(N, A.limit)
 
-def overlay(path, sc):
-    surf = skia.Surface(VW, VH)
-    c = surf.getCanvas()
-    c.clear(skia.ColorTRANSPARENT)
-    c.drawRect(skia.Rect(0, 0, VW, 640), E.P(shader=E.lin(0, 0, 0, 640, [('#000000', 0.85), ('#000000', 0.0)])))
-    c.drawRect(skia.Rect(0, 1260, VW, VH), E.P(shader=E.lin(0, 1260, 0, VH, [('#000000', 0.0), ('#000000', 0.85)])))
-    kick = S.get('short_kicker') or S.get('title', '').upper()
-    ks = 44
-    while E.tw(kick, ks, 'black') > VW - 80 and ks > 26:
-        ks -= 2
-    E.text(c, kick, VW / 2, 200, ks, 'black', '#d7dce6')
-    lab = (sc.get('tag') or 'PART %d' % sc['level']).upper()
-    ls = 190
-    while E.tw(lab, ls, 'anton') > VW - 80 and ls > 90:
-        ls -= 10
-    E.text(c, lab, VW / 2, 420, ls, 'anton', E.YEL, stroke=10, stroke_col='#05070d')
-    name = sc['name'].upper()
-    size = 74
-    while E.tw(name, size, 'black') > VW - 120 and size > 40:
-        size -= 4
-    E.text(c, name, VW / 2, 530, size, 'black', '#ffffff', stroke=8, stroke_col='#05070d')
-    cta = (S.get('short_cta') or 'FULL VIDEO ON THE CHANNEL').upper()
-    w = E.tw(cta, 48, 'black')
-    E.rrect(c, VW / 2 - w / 2 - 34, 1440, VW / 2 + w / 2 + 34, 1530, 45, E.P(E.YEL))
-    E.text(c, cta, VW / 2, 1503, 48, 'black', '#05140c')
-    E.text(c, CHANNEL['handle'], VW / 2, 1620, 44, 'bold', '#d7dce6')
-    surf.makeImageSnapshot().save(path, skia.kPNG)
-
-
-CARD_S = 2.3  # seconds the title card stays over the middle of the frame
-
-
-def card(path, sc):
-    """Title card over the middle of the frame for the first CARD_S seconds (Dec 18, 2026). A Short starts in the
-    middle of the video, and the header above sits where nobody looks, so the first thing a viewer sees in the
-    middle of the screen is what the video is about and which part this is."""
-    surf = skia.Surface(VW, VH)
-    c = surf.getCanvas()
-    c.clear(skia.ColorTRANSPARENT)
-    c.drawRect(skia.Rect(0, 700, VW, 1220), E.P('#05070d', a=0.9))
-    subj = (sc.get('short_card') or S.get('short_card') or S.get('short_kicker') or S.get('title', '')).upper()
-    ss = 104
-    while E.tw(subj, ss, 'anton') > VW - 90 and ss > 56:
-        ss -= 4
-    if E.tw(subj, ss, 'anton') > VW - 90:  # still too wide: two lines
-        words = subj.split()
-        half = len(words) // 2
-        E.text(c, ' '.join(words[:half]), VW / 2, 880, ss, 'anton', '#ffffff', stroke=8, stroke_col='#05070d')
-        E.text(c, ' '.join(words[half:]), VW / 2, 880 + ss, ss, 'anton', '#ffffff', stroke=8, stroke_col='#05070d')
-        y = 880 + ss * 2 + 30
+# Prefer script.json "shorts" list, else pick the strongest narrative chapters across the arc
+pick = [sid for sid in (S.get('shorts') or []) if sid in by_id]
+if not pick:
+    # Spread across beginning, climax, turning points
+    candidates = [s['id'] for s in chapters if (s['end'] - s['start']) >= 15.0]
+    if len(candidates) > N:
+        step = len(candidates) / N
+        pick = [candidates[int(i * step)] for i in range(N)]
     else:
-        E.text(c, subj, VW / 2, 930, ss, 'anton', '#ffffff', stroke=8, stroke_col='#05070d')
-        y = 1060
-    part = ('%s: %s' % (sc.get('tag') or 'LEVEL %d' % sc['level'], sc['name'])).upper()
-    ps = 64
-    while E.tw(part, ps, 'black') > VW - 110 and ps > 36:
-        ps -= 4
-    E.text(c, part, VW / 2, y, ps, 'black', E.YEL, stroke=6, stroke_col='#05070d')
-    surf.makeImageSnapshot().save(path, skia.kPNG)
+        pick = candidates
+
+EP_ERA = S.get('era') or HK.infer_era(' '.join([S.get('topic', ''), S.get('title', '')]))
+EP_TOPIC = S.get('topic', '')
+HANDLE = CHANNEL.get('handle', '@YourLifeAsHistory')
+os.makedirs(os.path.join(BUILD, 'check'), exist_ok=True)
+
+
+def _select_clip_window(sc):
+    """Trim a chapter cleanly at sentence boundaries into the 20-38s Shorts sweet spot."""
+    lines = sc.get('lines') or []
+    if not lines:
+        dur = min(TARGET_MAX_S, max(16.0, sc['end'] - sc['start']))
+        return sc['start'], dur, []
+    # Start right when the first line speaks (0.00s instant hook, zero dead air!)
+    clip_start = max(sc['start'], lines[0]['start'] - 0.12)
+    kept = []
+    clip_end = clip_start
+    for ln in lines:
+        ln_end = ln['start'] + ln['dur']
+        if kept and (ln_end - clip_start) > TARGET_MAX_S:
+            # Stop at clean sentence boundary once we're past TARGET_MIN_S
+            if (clip_end - clip_start) >= TARGET_MIN_S:
+                break
+        kept.append(ln)
+        clip_end = ln_end
+    dur = max(15.5, min(56.0, (clip_end - clip_start) + 0.45))
+    return clip_start, dur, kept
+
+
+def _build_word_chunks(lines, clip_start):
+    """Build 2-4 word caption chunks with exact per-word start/end timestamps relative to clip_start."""
+    chunks = []
+    for ln in lines:
+        words = [w for w in (ln.get('cap') or '').split() if w]
+        if not words:
+            continue
+        t0 = max(0.0, ln['start'] - clip_start)
+        dur = max(0.25, float(ln['dur']))
+        # Weight word duration by character length so highlights track natural speech closely
+        weights = [max(2, len(w.strip('.,!?;:"\''))) for w in words]
+        total_w = float(sum(weights))
+        word_spans = []
+        cur = t0
+        for w, wt in zip(words, weights):
+            wd = dur * (wt / total_w)
+            word_spans.append((w, cur, cur + wd))
+            cur += wd
+        # Group into punchy 3-word chunks (2-4 words)
+        i = 0
+        while i < len(word_spans):
+            grp = word_spans[i:i + 3]
+            if len(word_spans) - (i + 3) == 1:
+                grp = word_spans[i:i + 4]
+                i += 4
+            else:
+                i += 3
+            chunks.append((grp[0][1], grp[-1][2] + 0.12, grp))
+    return chunks
+
+
+def _hook_header(sc, meta):
+    """Bold 4-7 word muted hook header."""
+    raw = meta.get('short_hook') or meta.get('payoff_headline') or sc.get('name') or EP_TOPIC
+    words = raw.strip().split()
+    if len(words) < 3 and EP_TOPIC:
+        raw = f"YOUR LIFE AS {EP_TOPIC}: {raw}"
+        words = raw.split()
+    return ' '.join(words[:9]).upper()
+
+
+def _draw_word_captions(c, chunks, t, accent):
+    """Big, crisp word-by-word highlight captions in the YouTube Shorts safe zone (y=1330..1490)."""
+    active = None
+    for s0, e0, grp in chunks:
+        if s0 <= t < e0:
+            active = grp
+            break
+    if not active:
+        return
+
+    # Measure total width of the chunk
+    base_size = 76
+    gap = 22
+    items = [w.upper() for (w, _, _) in active]
+    total_w = sum(E.tw(w, base_size, 'anton') for w in items) + gap * (len(items) - 1)
+    while total_w > VW - 170 and base_size > 48:
+        base_size -= 4
+        total_w = sum(E.tw(w, base_size, 'anton') for w in items) + gap * (len(items) - 1)
+
+    # Dark subtle backing pill for effortless mobile legibility
+    cy = 1415
+    pad_x, pad_y = 34, 24
+    E.rrect(c, (VW - total_w) / 2 - pad_x, cy - base_size * 0.88 - pad_y * 0.5,
+            (VW + total_w) / 2 + pad_x, cy + pad_y * 1.1, 22, E.P('#0B0807', 0.68))
+
+    x = (VW - total_w) / 2
+    for (w, ws, we), uw in zip(active, items):
+        ww = E.tw(uw, base_size, 'anton')
+        is_now = (ws <= t <= we + 0.08)
+        if is_now:
+            pop_k = 1.0 + 0.11 * math.sin(min(1.0, (t - ws) / max(0.08, we - ws)) * math.pi)
+            c.save()
+            c.translate(x + ww / 2, cy)
+            c.scale(pop_k, pop_k)
+            E.text(c, uw, 0, 0, base_size, 'anton', accent, 1.0, align='center',
+                   stroke=11, stroke_col='#0B0807', shadow=0.65)
+            c.restore()
+        else:
+            col_w = '#FFFFFF' if t > we else '#EDE4D3'
+            E.text(c, uw, x + ww / 2, cy, base_size, 'anton', col_w, 0.96, align='center',
+                   stroke=9, stroke_col='#0B0807', shadow=0.45)
+        x += ww + gap
+
+
+def _draw_short_frame(c, sc, meta, chunks, t, dur, era, arch, lmark, hook_txt):
+    pal = HK.palette(era)
+    p = E.clamp(t / max(0.1, dur))
+
+    # 1. Full-bleed native 9:16 animated era scene with continuous Ken Burns motion
+    z = E.lerp(1.02, 1.14, E.eio(p))
+    ox = math.sin(t * 0.55) * 24
+    oy = math.cos(t * 0.42) * 18
+    c.save()
+    c.translate(VW / 2 + ox, VH / 2 + oy)
+    c.scale(z, z)
+    c.translate(-VW / 2, -VH / 2)
+    HK.era_backdrop(c, era=era, t=t, mood='electric' if era == 'industrial' else 'drama', w=VW, h=VH, horizon=0.66)
+    HK.era_landmark(c, kind=lmark, x=VW * 0.56, y=VH * 0.68, scale=1.08, era=era, t=t, a=0.92)
+    HK.hero_figure(c, x=VW * 0.42, y=VH * 0.78, scale=1.58, archetype=arch, era=era, t=t, facing=1, a=1.0)
+    c.restore()
+
+    # Soft top/bottom readability gradients (preserving vibrant center artwork)
+    c.drawRect(skia.Rect(0, 0, VW, 470), E.P(shader=E.lin(0, 0, 0, 470, [('#0B0807', 0.78), ('#0B0807', 0.0)])))
+    c.drawRect(skia.Rect(0, 1220, VW, VH), E.P(shader=E.lin(0, 1220, 0, VH, [('#0B0807', 0.0), ('#0B0807', 0.84)])))
+
+    # 2. Top antique-gold playback progress bar
+    bar_x, bar_y, bar_w = 64, 96, VW - 128
+    E.rrect(c, bar_x, bar_y, bar_x + bar_w, bar_y + 10, 5, E.P('#FFFFFF', 0.22))
+    E.rrect(c, bar_x, bar_y, bar_x + bar_w * p, bar_y + 10, 5, E.P(pal['accent'], 0.95))
+
+    # 3. Bold 4-7 word muted hook header (instant frame 0 grab!)
+    badge = (sc.get('tag') or f'YOUR LIFE AS {EP_TOPIC}').upper()[:28]
+    bw = E.tw(badge, 32, 'black')
+    E.rrect(c, VW / 2 - bw / 2 - 26, 144, VW / 2 + bw / 2 + 26, 196, 26, E.P(pal['accent'], 0.96))
+    E.text(c, badge, VW / 2, 181, 32, 'black', '#120D0A', 1.0)
+
+    hlines = E.wrap(hook_txt, 74, VW - 120, 'anton')[:2]
+    hy = 278
+    for ln in hlines:
+        E.text(c, ln, VW / 2, hy, 74, 'anton', '#FFFFFF', 1.0, stroke=10, stroke_col='#0B0807', shadow=0.6)
+        hy += 82
+
+    # 4. Big word-by-word highlight captions (safe zone)
+    _draw_word_captions(c, chunks, t, pal['accent'])
+
+    # 5. Subtle channel handle watermark above YouTube bottom UI
+    E.text(c, f'YOUR LIFE AS {EP_TOPIC.upper()}  •  {HANDLE}', VW / 2, 1555, 28, 'bold', '#E8DEC8', 0.78,
+           stroke=4, stroke_col='#0B0807')
+
+    # Clean micro-fade at loop tail only (0.00s instant start!)
+    if t > dur - 0.22:
+        E.fill(c, '#000000', E.clamp((t - (dur - 0.22)) / 0.22) * 0.65)
 
 
 shorts = []
+arr = np.zeros((VH, VW, 4), np.uint8)
+surf = skia.Surface(arr, colorType=skia.kRGBA_8888_ColorType)
+c = surf.getCanvas()
+
 for k, sid in enumerate(pick[:N], 1):
     sc = by_id[sid]
-    start = sc['start']
-    end = sc['end'] - 0.25
-    if end - start > 58:  # cut at the last line that ends before 58 s
-        ends = [l['start'] + l['dur'] + 0.6 for l in sc['lines'] if l['start'] + l['dur'] + 0.6 - start <= 58]
-        end = ends[-1] if ends else start + 58
-    dur = round(end - start, 2)
-    ov = os.path.join(BUILD, 'short%d_overlay.png' % k)
-    overlay(ov, sc)
-    cd = os.path.join(BUILD, 'short%d_card.png' % k)
-    card(cd, sc)
+    meta = meta_by_id.get(sid, {})
+    clip_start, dur, lines = _select_clip_window(sc)
+    chunks = _build_word_chunks(lines, clip_start)
+    hint = ' '.join([EP_TOPIC, sc.get('name') or '', sc.get('tag') or ''])
+    era = meta.get('era') or EP_ERA
+    arch = meta.get('archetype') or HK.infer_archetype(hint)
+    lmark = meta.get('landmark') or HK.infer_landmark(hint, era)
+    hook_txt = _hook_header(sc, meta)
+
+    nf = int(round(dur * FPS))
     out = os.path.join(BUILD, 'short%d.mp4' % k)
-    fc = ('[0:v]split[a][b];[a]scale=-2:1920,crop=1080:1920,boxblur=28:4,eq=brightness=-0.22[bg];'
-          '[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2[v1];[v1][1:v]overlay=0:0[v2];'
-          '[2:v]format=rgba,fade=t=out:st=%.2f:d=0.35:alpha=1[cd];[v2][cd]overlay=0:0:eof_action=pass,'
-          'fade=t=in:st=0:d=0.25,fade=t=out:st=%.2f:d=0.35,format=yuv420p[v]' % (CARD_S - 0.35, dur - 0.35))
-    run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '%.3f' % start, '-t', '%.3f' % dur, '-i', final, '-i', ov,
-         '-loop', '1', '-t', '%.2f' % CARD_S, '-framerate', '30', '-i', cd,
-         '-filter_complex', fc, '-map', '[v]', '-map', '0:a',
-         '-af', 'afade=t=in:st=0:d=0.2,afade=t=out:st=%.2f:d=0.35' % (dur - 0.35),
-         '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-r', '30', '-c:a', 'aac', '-b:a', '128k', '-ar', '48000',
-         '-movflags', '+faststart', out])
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '%.2f' % min(dur / 2, 6), '-i', out, '-frames:v', '1',
-                    '-vf', 'scale=540:-2', os.path.join(BUILD, 'check', 'short%d.jpg' % k)])
-    title = short_title(S.get('title', ''), sc.get('tag'), sc['name'])
-    shorts.append({'file': 'short%d.mp4' % k, 'scene': sid, 'level': sc['level'], 'duration_s': dur,
-                   'title': title,
-                   'description': '%s: %s. One part of "%s". %s' % ((sc.get('tag') or '').title(), sc['name'],
-                                                                   S.get('title', ''), CHANNEL.get('disclaimer', '')),
-                   'tags': CHANNEL.get('short_tags', ['shorts']) + [topic.lower()]})
-    print(out, '%.1fs' % dur)
+    cmd = [
+        'ffmpeg', '-y', '-loglevel', 'error',
+        '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', '%dx%d' % (VW, VH), '-r', str(FPS), '-i', '-',
+        '-ss', '%.3f' % clip_start, '-t', '%.3f' % dur, '-i', audio_src,
+        '-map', '0:v:0', '-map', '1:a:0',
+        '-af', 'afade=t=in:st=0:d=0.12,afade=t=out:st=%.2f:d=0.25' % max(0.2, dur - 0.25),
+        '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', str(FPS),
+        '-c:a', 'aac', '-b:a', '128k', '-ar', '48000', '-shortest', '-movflags', '+faststart', out,
+    ]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    mid_f = min(nf - 1, max(15, int(nf * 0.25)))
+    for f in range(nf):
+        t = f / FPS
+        c.clear(skia.ColorBLACK)
+        _draw_short_frame(c, sc, meta, chunks, t, dur, era, arch, lmark, hook_txt)
+        proc.stdin.write(arr.tobytes())
+        if f == mid_f:
+            im = I.fromarray(arr[:, :, :3])
+            im.resize((540, 960), I.LANCZOS).save(os.path.join(BUILD, 'check', 'short%d.jpg' % k), quality=90)
+            if k == 1:
+                im.save(os.path.join(BUILD, 'check', 'short1_full.png'))
+    proc.stdin.close()
+    rc = proc.wait()
+    if rc != 0:
+        raise RuntimeError('ffmpeg failed rendering short%d.mp4 (rc=%d)' % (k, rc))
+
+    title = short_title(S.get('title', 'Your Life As ' + EP_TOPIC), sc.get('tag'), sc.get('name', ''))
+    desc = ('%s — %s. Full documentary "%s" on the channel.' % (
+        sc.get('tag') or ('Stage %d' % sc['level']), sc.get('name', ''), S.get('title', ''))).strip()
+    tags = list(dict.fromkeys((CHANNEL.get('short_tags') or ['shorts', 'history']) + [EP_TOPIC.lower()]))
+    shorts.append({
+        'file': 'short%d.mp4' % k,
+        'scene': sid,
+        'level': sc['level'],
+        'duration_s': round(dur, 2),
+        'title': title[:100],
+        'description': desc,
+        'tags': tags,
+    })
+    print(out, '%.1fs (native 1080x1920)' % dur, flush=True)
+
 json.dump(shorts, open(os.path.join(BUILD, 'shorts.json'), 'w'), indent=1, ensure_ascii=False)
-print('Look at build/check/short1.jpg .. short%d.jpg' % len(shorts))
+print('Wrote build/shorts.json (%d native 9:16 Shorts)' % len(shorts), flush=True)
