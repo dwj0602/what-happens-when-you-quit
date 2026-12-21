@@ -24,6 +24,7 @@ import urllib.request
 HOOK_MAX = 125          # characters visible before Instagram's "...more"
 MAX_HASHTAGS = 5        # Instagram hard cap since Dec 18, 2025
 CAPTION_MAX = 2200      # Instagram caption limit
+LINKTREE = 'https://linktr.ee/yourlifeas'
 
 # Fallback profile if channel.json has no "instagram" block (kept per-channel by channel name).
 _DEFAULTS = {
@@ -133,6 +134,7 @@ def instagram_caption(title, episode_title='', extra_hashtags=None):
     disc = ig.get('discussion', '').strip()
     tags = ' '.join(niche_hashtags(extra_hashtags))
     parts = [hook, body, (cta + (' ' + disc if disc else '')).strip(), tags]
+    parts.insert(3, 'More Your Life As: ' + LINKTREE)
     cap = '\n\n'.join(p for p in parts if p)
     # safety: strip any YouTube phrasing and enforce the 5-hashtag cap
     lines = []
@@ -152,10 +154,10 @@ def _caption(title, handle, hashtags, platform):
     t = title.replace(' #shorts', '').replace('#shorts', '').strip()
     tags = [h if h.startswith('#') else '#' + h for h in hashtags][:4]
     if platform == 'tiktok':
-        return ('%s %s' % (t, ' '.join(tags[:3]))).strip()[:150]
+        return ('%s %s %s' % (t, LINKTREE, ' '.join(tags[:3]))).strip()[:150]
     if platform == 'instagram':
         return instagram_caption(title)
-    return '%s\n\nFull video on YouTube: %s\n\n%s' % (t, handle, ' '.join(tags + ['#reels']))
+    return '%s\n\nFull video on YouTube: %s\nMore Your Life As: %s\n\n%s' % (t, handle, LINKTREE, ' '.join(tags + ['#reels']))
 
 
 def reel_metadata():
@@ -170,7 +172,7 @@ def reel_metadata():
     }
 
 
-def entry(episode, k, file, sh, handle, hashtags, episode_title=''):
+def entry(episode, k, file, sh, handle, hashtags, episode_title='', raw=''):
     e = {'episode': episode, 'k': k, 'file': file, 'post_at': sh['publish_at'],
          'title': sh['title'].replace(' #shorts', ''),
          'caption_instagram': instagram_caption(sh['title'], episode_title),
@@ -178,6 +180,9 @@ def entry(episode, k, file, sh, handle, hashtags, episode_title=''):
          'caption_tiktok': _caption(sh['title'], handle, hashtags, 'tiktok'),
          'cover': file.replace('.mp4', '_cover.jpg'),
          'key': 'ep%d-short%d' % (episode, k)}
+    e['mp4_url'] = (raw.rstrip('/') + '/' + file) if raw else file
+    e['cover_url'] = (raw.rstrip('/') + '/' + e['cover']) if raw else e['cover']
+    e['linktree'] = LINKTREE
     e.update(reel_metadata())
     return e
 
@@ -194,7 +199,7 @@ def _upgrade_carried(e):
 
 def build(info, shorts, raw, handle, hashtags, tmpdir):
     ep_title = info.get('title', '')
-    out = [entry(info['episode'], k, sh['file'], sh, handle, hashtags, ep_title) for k, sh in enumerate(shorts, 1)]
+    out = [entry(info['episode'], k, sh['file'], sh, handle, hashtags, ep_title, raw) for k, sh in enumerate(shorts, 1)]
     try:
         prev = json.loads(urllib.request.urlopen(raw + '/social.json?nocache=%d' % time.time(), timeout=30).read())
     except Exception:  # noqa: BLE001  (first run, or no queue yet)
@@ -221,6 +226,10 @@ def build(info, shorts, raw, handle, hashtags, tmpdir):
             urllib.request.urlretrieve(raw + '/' + e['cover'], os.path.join(tmpdir, cover))
         except Exception:  # noqa: BLE001  (older queues have no cover; Make falls back to thumbnail.jpg)
             cover = ''
-        out.append(_upgrade_carried(dict(e, file=name, cover=cover)))
+        carried = dict(e, file=name, cover=cover)
+        carried['mp4_url'] = raw.rstrip('/') + '/' + name
+        carried['cover_url'] = (raw.rstrip('/') + '/' + cover) if cover else ''
+        carried['linktree'] = LINKTREE
+        out.append(_upgrade_carried(carried))
     out.sort(key=lambda e: e['post_at'])
     return out

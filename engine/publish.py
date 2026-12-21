@@ -107,6 +107,7 @@ if M.get('help'):
 if CHANNEL.get('disclaimer'):
     top.append(CHANNEL['disclaimer'])
 desc = '\n\n'.join(top) + '\n\n' + CHANNEL['comment_prompt'] + '\n\nCHAPTERS\n' + '\n'.join(chap)
+desc += '\n\nMore Your Life As: https://linktr.ee/yourlifeas'
 if M.get('sources'):
     desc += '\n\nSOURCES\n' + '\n'.join(M['sources'])
 if M.get('hashtags'):
@@ -126,6 +127,8 @@ if os.path.exists(sj):
         sh['publish_at'] = when.astimezone(UTC).strftime('%Y-%m-%dT%H:%M:%SZ')
         sh['publish_at_local'] = when.strftime('%a %b %d %I:%M %p ET')
         sh['description'] = sh['description'].replace('<', '').replace('>', '')
+        if 'linktr.ee/yourlifeas' not in sh['description']:
+            sh['description'] = sh['description'].rstrip() + ' More Your Life As: https://linktr.ee/yourlifeas'
         sh['title'] = sh['title'].replace('<', '').replace('>', '')[:100]
         shorts.append(sh)
 
