@@ -1,0 +1,387 @@
+{
+ "episode": 9,
+ "slug": "nikola-tesla",
+ "topic": "Nikola Tesla",
+ "title": "Your Life As Nikola Tesla: Lightning, AC Power and Madness",
+ "short_kicker": "ELECTRIC GENIUS",
+ "next_topic": "a Medieval Executioner",
+ "shorts": [
+  "c1",
+  "c3",
+  "c5",
+  "c6",
+  "c7"
+ ],
+ "thumb": {
+  "word": "LIGHTNING STORM",
+  "badge": "1856 • AGE 0",
+  "archetype": "",
+  "landmark": ""
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Cold Open",
+   "lines": [
+    [
+     "Lightning splits the midnight sky over the Austrian Empire as Nikola Tesla draws his first breath."
+    ],
+    [
+     "You are about to engineer the modern world and die completely alone in a New York hotel room."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "1856 • AGE 0",
+   "name": "Smiljan Storm",
+   "payoff_headline": "MIDNIGHT LIGHTNING BIRTH",
+   "short_hook": "Born during a violent lightning storm.",
+   "fact": "Born during a fierce flash of lightning in Smiljan.",
+   "fact_at": 2,
+   "lines": [
+    [
+     "Nikola Tesla enters the world inside a howling thunderstorm in the remote village of Smiljan."
+    ],
+    [
+     "Your father is an Orthodox priest, your mother invents small household appliances in the dark."
+    ],
+    [
+     "Static electricity clings to your cat's fur, shooting bright blue sparks across your stroking hand."
+    ],
+    [
+     "You stare at the glowing embers and wonder if the universe is nothing more than a giant machine."
+    ],
+    [
+     "Flashes of blinding light strobe across your eyelids even when your eyes are squeezed tight."
+    ],
+    [
+     "You dismiss these glowing visions as mere childhood quirks while walking through the muddy fields."
+    ],
+    [
+     "Cholera strikes your village next, leaving you bedridden and hovering near the freezing gates of death."
+    ],
+    [
+     "Your father promises to send you to the finest engineering school if you miraculously survive the fever."
+    ],
+    [
+     "The fever breaks by dawn, locking your fate to the relentless pursuit of unseen electrical forces."
+    ],
+    [
+     "But the academic halls of Graz will soon demand a dangerous price for your photographic mind."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "1873 • AGE 17",
+   "name": "Graz University",
+   "payoff_headline": "PHOTOGRAPHIC MEMORY VISIONS",
+   "short_hook": "Memorizing entire books in seconds.",
+   "fact": "Memorized entire logarithm books page by photographic page.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Nikola Tesla sits in the Graz lecture hall watching professors demonstrate massive dynamos."
+    ],
+    [
+     "You memorize entire library volumes page by page using an involuntary photographic memory."
+    ],
+    [
+     "Exhaustion burns behind your eyes as you study eighteen hours a day without a single break."
+    ],
+    [
+     "Sparks fly inside your head, blinding geometric shapes and brilliant rotating magnetic fields."
+    ],
+    [
+     "You sketch intricate motor designs in the dirt with a broken stick behind the lecture hall."
+    ],
+    [
+     "Professors mock your bizarre theories about alternating current as an impossible mathematical dream."
+    ],
+    [
+     "Gambling addiction grips your waking hours, draining your tuition money down to the final copper coin."
+    ],
+    [
+     "Your mother borrows money from terrified relatives to bail you out of crushing student debts."
+    ],
+    [
+     "Nervous exhaustion shatters your health, plunging your frail body into a terrifying sensory overload."
+    ],
+    [
+     "Yet out of this absolute academic ruin, an invisible rotating force begins spinning in your mind."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "1884 • AGE 28",
+   "name": "New York Arrival",
+   "payoff_headline": "FOUR CENTS IN POCKET",
+   "short_hook": "Stepping off the boat with nothing.",
+   "fact": "Arrived in New York with four cents and a torn letter.",
+   "fact_at": 2,
+   "lines": [
+    [
+     "Nikola Tesla steps off the steamship in New York Harbor with four cents in his vest pocket."
+    ],
+    [
+     "A torn recommendation letter from Charles Batchelor to Thomas Edison is your only passport."
+    ],
+    [
+     "Pickpockets and hustlers circle the docks while you walk briskly toward the glittering Manhattan skyline."
+    ],
+    [
+     "You find Edison's dusty laboratory on Pearl Street and hand over the grease-stained letter."
+    ],
+    [
+     "The Wizard of Menlo Park looks you up and down with instant suspicion and corporate arrogance."
+    ],
+    [
+     "Edison offers you fifty thousand dollars if you can completely redesign his failing DC generators."
+    ],
+    [
+     "You work eighty-hour weeks without sleep, solving complex engineering puzzles that baffle American experts."
+    ],
+    [
+     "You hand over the redesigned dynamos, expecting your promised fortune to transform your struggling life."
+    ],
+    [
+     "Edison laughs loudly and tells you that you simply do not understand American humor."
+    ],
+    [
+     "But the man who just cheated you is about to face the wrath of an alternating current war."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "1886 • AGE 30",
+   "name": "Ditch Digging",
+   "payoff_headline": "DIGGING DITCHES FOR FOOD",
+   "short_hook": "Digging Manhattan ditches for survival.",
+   "fact": "Dug ditches in New York for two dollars a day.",
+   "fact_at": 2,
+   "lines": [
+    [
+     "Nikola Tesla swings a heavy iron shovel into frozen Manhattan clay for two dollars a day."
+    ],
+    [
+     "Your brilliant brain, capable of calculating complex equations, now focuses entirely on surviving winter."
+    ],
+    [
+     "Foremen curse your foreign accent while your blistered hands bleed through coarse leather gloves."
+    ],
+    [
+     "A sympathetic construction worker notices your refined manners and introduces you to wealthy investors."
+    ],
+    [
+     "You pitch the polyphase alternating current system over a cheap tavern dinner table."
+    ],
+    [
+     "Investors hand you capital to build a modest laboratory on South Fifth Avenue."
+    ],
+    [
+     "Here, you finally construct the miraculous AC motor that will power entire modern cities."
+    ],
+    [
+     "George Westinghouse hears rumors of your invention and rides an express train straight to your door."
+    ],
+    [
+     "He offers a king's ransom in cash and stock royalties for your revolutionary patents."
+    ],
+    [
+     "Suddenly, Thomas Edison launches a brutal propaganda war to destroy your reputation forever."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "1893 • AGE 37",
+   "name": "World's Fair Glory",
+   "payoff_headline": "LIGHTING THE WORLD'S FAIR",
+   "short_hook": "Lighting the Chicago World Fair.",
+   "fact": "Lit 100,000 incandescent lamps at the 1893 Chicago Fair.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Nikola Tesla stands in the vast, echoing machinery hall of the Chicago World's Fair."
+    ],
+    [
+     "One hundred thousand incandescent lamps suddenly ignite in a blinding wall of alternating current."
+    ],
+    [
+     "Awestruck crowds gasp as you pass high-frequency electricity directly through your own living body."
+    ],
+    [
+     "Sparks dance harmlessly from your fingertips, lighting glass vacuum tubes without any wires attached."
+    ],
+    [
+     "Edison's direct current empire looks hopelessly primitive against the glowing majesty of Niagara Falls."
+    ],
+    [
+     "You sign a contract to harness the roaring cataract, sending power twenty miles away to Buffalo."
+    ],
+    [
+     "Reporters call you a wizard, a master of physics, and the greatest inventor of the modern age."
+    ],
+    [
+     "You dine in exclusive Manhattan clubs with Mark Twain while smoking expensive imported cigars."
+    ],
+    [
+     "Your mind races past wires and dynamos toward wireless global communication and free energy."
+    ],
+    [
+     "But your grandest ambition will soon attract the suspicious eye of Wall Street financiers."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "1899 • AGE 43",
+   "name": "Colorado Springs Storms",
+   "payoff_headline": "ARTIFICIAL LIGHTNING STORMS",
+   "short_hook": "Creating artificial lightning in Colorado.",
+   "fact": "Created 130-foot artificial lightning bolts in Colorado.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Nikola Tesla steps outside his wooden shed in Colorado Springs while giant thunderheads gather."
+    ],
+    [
+     "You activate the colossal magnifying transmitter, sending millions of volts roaring into the earth."
+    ],
+    [
+     "One-hundred-thirty-foot artificial lightning bolts crackle across the prairie, deafening local residents."
+    ],
+    [
+     "The local power plant explodes into a shower of sparks, plunging the entire town into total darkness."
+    ],
+    [
+     "You receive ghostly signals on your primitive radio receivers and suspect messages from outer space."
+    ],
+    [
+     "J.P. Morgan reads your grandiose plans to transmit free wireless electricity across the entire planet."
+    ],
+    [
+     "The billionaire financier realizes he cannot meter free energy and instantly cuts off all funding."
+    ],
+    [
+     "Your laboratory is seized by angry creditors to pay off unpaid local carpenter bills."
+    ],
+    [
+     "You watch your magnificent Wardenclyffe Tower stand unfinished and abandoned against the Long Island sky."
+    ],
+    [
+     "Yet beneath your eccentric exterior, a darker loneliness begins settling into your aging bones."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "1912 • AGE 56",
+   "name": "Decline and Obsession",
+   "payoff_headline": "WARDENCLYFFE BANKRUPTCY",
+   "short_hook": "Bankruptcy and heartbreak in New York.",
+   "fact": "Lost Wardenclyffe Tower to bankruptcy and debt.",
+   "fact_at": 2,
+   "lines": [
+    [
+     "Nikola Tesla walks the streets of New York in a threadbare suit held together with safety pins."
+    ],
+    [
+     "You spend your afternoons in Bryant Park feeding feral pigeons with absolute surgical precision."
+    ],
+    [
+     "A specific white pigeon with gray wingtips becomes your sole confidant and obsessive love."
+    ],
+    [
+     "You claim the bird visits your hotel window every evening to tell you it is dying."
+    ],
+    [
+     "Hotel managers lock you out of successive luxury rooms because of mounting unpaid room tabs."
+    ],
+    [
+     "You survive on warm milk and crackers while drafting blueprints for an unstoppable death ray."
+    ],
+    [
+     "World War I breaks out, and military officials dismiss your particle-beam weapon as pure fiction."
+    ],
+    [
+     "Reporters find you living among stray birds, interviewing you as a harmless eccentric curiosity."
+    ],
+    [
+     "You keep your true genius hidden behind a wall of eccentric habits and failing eyesight."
+    ],
+    [
+     "But on a cold January morning in 1943, your hotel door remains firmly locked from the inside."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "1943 • AGE 86",
+   "name": "Room 3327",
+   "payoff_headline": "FBI TRUNK SEIZURE",
+   "short_hook": "FBI seizes papers in Room 3327.",
+   "fact": "FBI seized all belongings from Room 3327 after death.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Nikola Tesla lies motionless on the narrow bed in Room 3327 of the Hotel New Yorker."
+    ],
+    [
+     "A maid ignores the 'Do Not Disturb' sign and finds your frail body cold beneath the sheet."
+    ],
+    [
+     "Government agents rush to the hotel before your body is even cold in the county morgue."
+    ],
+    [
+     "Men in dark suits sweep through your hotel room, confiscating every notebook, sketch, and manuscript."
+    ],
+    [
+     "Your secret plans for a directed-energy particle beam vanish instantly into classified government vaults."
+    ],
+    [
+     "Decades later, engineers will use your forgotten patents to build cell phones, radar, and Wi-Fi."
+    ],
+    [
+     "You built the invisible electrical infrastructure that powers every screen, light, and home today."
+    ],
+    [
+     "You lived as a lightning-born visionary who gave humanity the modern world while keeping nothing."
+    ],
+    [
+     "As your final pulse fades into the ether, the high-voltage hum of civilization keeps ticking."
+    ],
+    [
+     "Before your next electrical spark jumps the gap, step into the executioner's block."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT LIFE",
+   "name": "Would you have survived?",
+   "lines": [
+    [
+     "You wired the entire modern world, only to die feeding pigeons in an empty hotel room. Drop your verdict in the comments."
+    ],
+    [
+     "Next, step into a Medieval Executioner."
+    ]
+   ]
+  }
+ ]
+}

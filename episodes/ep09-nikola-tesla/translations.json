@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Tu vida como Nikola Tesla: Rayos, corriente alterna y locura",
+  "intro": "Los rayos surcan el cielo de medianoche sobre el Imperio austríaco cuando Nikola Tesla da su primer aliento. Estás a punto de diseñar el mundo moderno y morir completamente solo en una habitación de hotel en Nueva York.",
+  "chapters": [
+   "Tormenta en Smiljan",
+   "Universidad de Graz",
+   "Llegada a Nueva York",
+   "Cavando zanjas",
+   "Gloria en la Feria Mundial",
+   "Tormentas en Colorado Springs",
+   "Declive y obsesión",
+   "Habitación 3327",
+   "¿Habrías sobrevivido?",
+   "Un Verdugo Medieval"
+  ]
+ },
+ "pt": {
+  "title": "Sua Vida Como Nikola Tesla: Raios, Corrente Alternada e Loucura",
+  "intro": "Relâmpagos cortam o céu da meia-noite sobre o Império Austríaco quando Nikola Tesla dá seu primeiro suspiro. Você está prestes a projetar o mundo moderno e morrer completamente sozinho em um quarto de hotel em Nova York.",
+  "chapters": [
+   "Tempestade em Smiljan",
+   "Universidade de Graz",
+   "Chegada a Nova York",
+   "Cavando valetas",
+   "Glória na Feira Mundial",
+   "Tempestades em Colorado Springs",
+   "Declínio e obsessão",
+   "Quarto 3327",
+   "Você teria sobrevivido?",
+   "Um Carrasco Medieval"
+  ]
+ },
+ "hi": {
+  "title": "Nikola Tesla ke roop mein aapka jeevan: Bijli, AC power aur pagalpan",
+  "intro": "Austrian Empire ke upar aadhi raat ke toofan mein bijli kadakti hai jab Nikola Tesla apni pehli saans lete hain. Aap aadhunik duniya ko banane aur New York ke ek hotel mein akkele marne ja rahe hain.",
+  "chapters": [
+   "Smiljan Toofan",
+   "Graz University",
+   "New York Aagaman",
+   "Khaddai Khodna",
+   "World's Fair Safalta",
+   "Colorado Springs Toofan",
+   "Patan aur Junoon",
+   "Room 3327",
+   "Kya aap bach paate?",
+   "Ek Madhyakaleen Jallad"
+  ]
+ },
+ "fr": {
+  "title": "Votre vie en tant que Nikola Tesla : Foudre, courant alternatif et folie",
+  "intro": "La foudre illumine le ciel de minuit au-dessus de l'Empire autrichien lorsque Nikola Tesla pousse son premier cri. Vous vous apprêtez à concevoir le monde moderne et à mourir totalement seul dans une chambre d'hôtel à New York.",
+  "chapters": [
+   "Tempête à Smiljan",
+   "Université de Graz",
+   "Arrivée à New York",
+   "Creusement de fossés",
+   "Gloire à l'Exposition universelle",
+   "Tempêtes du Colorado",
+   "Déclin et obsession",
+   "Chambre 3327",
+   "Auriez-vous survécu ?",
+   "Un Bourreau Médiéval"
+  ]
+ },
+ "de": {
+  "title": "Dein Leben als Nikola Tesla: Blitze, Wechselstrom und Wahnsinn",
+  "intro": "Blitze zucken über den nächtlichen Himmel des Österreichischen Kaiserreichs, als Nikola Tesla seinen ersten Atemzug tut. Du bist dabei, die moderne Welt zu entwerfen und völlig allein in einem New Yorker Hotelzimmer zu sterben.",
+  "chapters": [
+   "Smiljan-Sturm",
+   "Universität Graz",
+   "Ankunft in New York",
+   "Gräben graben",
+   "Weltausstellungs-Ruhm",
+   "Colorado-Springs-Gewitter",
+   "Niedergang und Besessenheit",
+   "Zimmer 3327",
+   "Hättest du überlebt?",
+   "Ein Mittelalterlicher Scharfrichter"
+  ]
+ }
+}

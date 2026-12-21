@@ -7,7 +7,8 @@
   "years": "1856–1943",
   "angle": "Birth during a midnight lightning storm in Smiljan (1856, Age 0) -> cholera & photographic memory visions in Graz (Age 17–24) -> stepping off the steamship in New York with 4 cents and a letter to Edison (1884, Age 28) -> Edison's $50,000 practical joke & digging ditches for $2/day (Age 29–30) -> AC motor & War of the Currents with Westinghouse (Age 31–37) -> lighting the 1893 World's Fair & Niagara Falls (Age 37–40) -> Colorado Springs artificial lightning & Wardenclyffe Tower bankruptcy (Age 43–49) -> Room 3327 of the New Yorker Hotel feeding pigeons & FBI trunk seizure (1943, Age 86)",
   "why": "Iconic second-person biography hook (born in a lightning storm -> 4 cents in NYC -> betrayal by Edison -> tragic lonely genius ending).",
-  "status": "todo"
+  "status": "done",
+  "episode": 9
  },
  {
   "slug": "medieval-executioner",

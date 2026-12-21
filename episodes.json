@@ -70,5 +70,14 @@
   "publish_at_local": "Tue Dec 22 2026 03:00 PM ET",
   "duration_s": 315.0,
   "created_at": "2026-12-19T18:04:52Z"
+ },
+ {
+  "episode": 9,
+  "slug": "nikola-tesla",
+  "title": "Your Life As Nikola Tesla: Lightning, AC Power and Madness",
+  "publish_at": "2026-12-24T20:00:00Z",
+  "publish_at_local": "Thu Dec 24 2026 03:00 PM ET",
+  "duration_s": 580.4,
+  "created_at": "2026-12-21T11:31:48Z"
  }
 ]
