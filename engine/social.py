@@ -203,6 +203,11 @@ def build(info, shorts, raw, handle, hashtags, tmpdir):
     for e in prev:
         if e.get('episode') == info['episode']:
             continue
+        # Rebrand cleanup: never carry old 'What Happens When You Quit' Reels into a Your Life As queue.
+        old_txt = ' '.join(str(e.get(k) or '') for k in ('title', 'caption_instagram', 'caption_facebook', 'caption_tiktok'))
+        if re.search(r'what happens when you quit|whathappenswhenyouquit', old_txt, re.I):
+            print('dropping old Quit Reel from queue:', e.get('key'), e.get('title'))
+            continue
         if dt.datetime.fromisoformat(e['post_at'].replace('Z', '+00:00')) < cutoff:
             continue
         name = 'ep%d_short%d.mp4' % (e['episode'], e['k'])

@@ -209,10 +209,15 @@ def infer_landmark(text_hint='', era='industrial'):
 
 
 # ---------- Animated Atmospheric Backdrops ----------
-def era_backdrop(c, era='industrial', t=0.0, mood='drama', w=W, h=H, horizon=0.70):
-    """Rich multi-layered warm cinematic historical backdrop with continuous subtle motion."""
+def era_backdrop(c, era='industrial', t=0.0, mood='drama', w=W, h=H, horizon=0.70, bright=False):
+    """Rich multi-layered warm cinematic historical backdrop with continuous subtle motion.
+    bright=True (thumbnails): daylight version of the era palette, so the payoff art reads bright, never dusk/dark."""
     pal = palette(era)
     sky = pal['sky']
+    if bright:
+        # lift the dusk sky toward a bright daylight sky and warm horizon, keeping each era's hue
+        sky = [mix(sky[0], '#6FB7EE', 0.88), mix(sky[1], '#A9D6F5', 0.85),
+               mix(sky[2], '#FFD98A', 0.70), mix(sky[3], '#FFE7A8', 0.55)]
     # Sky gradient
     c.drawRect(skia.Rect(0, 0, w, h), P(shader=lin(0, 0, 0, h * (horizon + 0.15), sky, [0.0, 0.36, 0.72, 1.0])))
 
@@ -262,7 +267,10 @@ def era_backdrop(c, era='industrial', t=0.0, mood='drama', w=W, h=H, horizon=0.7
         c.drawPath(p, P(col_hex, alpha))
 
     # Foreground ground plane
-    c.drawRect(skia.Rect(0, hy + h * 0.06, w, h), P(shader=lin(0, hy + h * 0.06, 0, h, [pal['ground'], '#09080C'])))
+    if bright:
+        c.drawRect(skia.Rect(0, hy + h * 0.06, w, h), P(shader=lin(0, hy + h * 0.06, 0, h, [mix(pal['ground'], pal['accent'], 0.45), mix(pal['ground'], pal['mid'], 0.5)])))
+    else:
+        c.drawRect(skia.Rect(0, hy + h * 0.06, w, h), P(shader=lin(0, hy + h * 0.06, 0, h, [pal['ground'], '#09080C'])))
 
     # Continuous atmospheric particles (embers, dust motes, sparks, soot, rain)
     ptype = pal.get('particle', 'dust')
@@ -705,7 +713,7 @@ def payoff_hero_frame(c, era='industrial', archetype='inventor', landmark='tesla
     NEVER dark, NEVER blank, NEVER clips words mid-text."""
     pal = palette(era)
     # Element 1: Vibrant warm/dramatic era backdrop (bright sky, rich contrast)
-    era_backdrop(c, era=era, t=t, mood='electric' if era == 'industrial' else 'drama', w=w, h=h, horizon=0.74)
+    era_backdrop(c, era=era, t=t, mood='electric' if era == 'industrial' else 'drama', w=w, h=h, horizon=0.74, bright=True)
 
     # Element 2: Iconic era landmark on the right third + oversized rim-lit hero figure (>=40% frame height)
     era_landmark(c, kind=landmark, x=w * 0.74, y=h * 0.79, scale=w / 1920.0 * 1.15, era=era, t=t, a=0.94)
