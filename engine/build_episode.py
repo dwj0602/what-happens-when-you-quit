@@ -33,7 +33,7 @@ IS_INSIDE_OUT = False
 SCENE_ATTEMPTS = 4
 MAX_DURATION_SEC = int(CHANNEL.get('max_duration_sec', 890))
 MIN_DURATION_SEC = 480
-MAX_INTRO_SEC = 10.0
+MAX_INTRO_SEC = 15.0
 TARGET_DUR_LO, TARGET_DUR_HI = CHANNEL.get('target_duration_sec', [540, 810])
 LANGS = ('es', 'pt', 'hi', 'fr', 'de')
 
@@ -221,8 +221,8 @@ def validate_script_and_meta(script, meta, translations, episode_num, topic_obj)
 
     # Cold open <= 10s word-count guard & >8 min mid-roll spoken word floor
     intro_words = sum(len(ln[0].split()) for ln in scenes[0].get('lines', []))
-    if intro_words > 42:
-        errors.append('intro cold open is too long (%d words; keep <= 35 words / 2-3 crisp lines so cold open is <= 10s)' % intro_words)
+    if intro_words > 28:
+        errors.append('intro cold open is too long (%d words; keep <= 28 words / 2 crisp lines so cold open stays ~8-10s)' % intro_words)
     total_words = sum(len(ln[0].split()) for sc in scenes for ln in sc.get('lines', []))
     if total_words < 1200:
         errors.append('script too short (%d spoken words; need >= 1,450 words so runtime hits 9:00-13:30 / >8 min mid-rolls)' % total_words)

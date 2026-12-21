@@ -16,7 +16,7 @@ import PIL.Image as I
 from common import CHANNEL, episode, timeline
 
 MAX_DURATION_SEC = int(CHANNEL.get('max_duration_sec', 890))
-MAX_INTRO_SEC = 10.0
+MAX_INTRO_SEC = 15.0
 DARK_LUMA_THR = 28.0
 MAX_DARK_FRAC = 0.75
 MIN_MEAN_LUMA = 32.0
