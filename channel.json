@@ -39,5 +39,29 @@
   "kokoro_voice": "bm_george",
   "kokoro_speed": 0.96
  },
- "cycle_anchor": "2026-12-14"
+ "cycle_anchor": "2026-12-14",
+ "instagram": {
+  "seo_name": "Your Life As | Interactive History Stories",
+  "bio": "Step into history in the second person\nYour daily life as a Roman soldier, Viking, or medieval peasant\nFull historical biographies on YouTube",
+  "hashtags": [
+   "#historyexplained",
+   "#medievalhistory",
+   "#ancienthistory",
+   "#secondpersonhistory",
+   "#yourlifeas"
+  ],
+  "account_type": "Creator",
+  "share_cta": "Send this to a history nerd who thinks they'd thrive back then.",
+  "discussion": "Which era should you live next?",
+  "max_hashtags": 5,
+  "hook_max_chars": 125,
+  "settings": {
+   "upload_highest_quality": true,
+   "allow_remix_and_story_share": true,
+   "google_search_indexing": true,
+   "ai_label_for_tts": true
+  },
+  "monetization_angle": "Shoppable Reels (history books, audiobooks) + history/genealogy sponsorships + subscriber era voting after 10k followers",
+  "body": "A second-person history story: step into this life and live the real daily routine, from waking up to the moments that decided everything. Immersive \"your life as\" history biographies."
+ }
 }
