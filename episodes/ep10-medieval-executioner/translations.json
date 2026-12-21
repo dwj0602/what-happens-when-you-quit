@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Tu vida como verdugo medieval en la Núremberg del siglo XVI",
+  "intro": "El acero silba en el aire húmedo de Núremberg antes de que tus ojos registren el destello.",
+  "chapters": [
+   "Nacido en la infamia",
+   "El registro del aprendiz",
+   "El primer golpe",
+   "La mesa del paria",
+   "El sanador secreto",
+   "El libro de los malditos",
+   "El golpe final",
+   "Restaurando tu linaje",
+   "¿Habrías sobrevivido?",
+   "Cleopatra"
+  ]
+ },
+ "pt": {
+  "title": "Sua vida como carrasco medieval na Nuremberg do século XVI",
+  "intro": "O aço sibila no ar úmido de Nuremberg antes que seus olhos registrem o clarão.",
+  "chapters": [
+   "Nascido na infâmia",
+   "O registro do aprendiz",
+   "O primeiro golpe",
+   "A mesa do pária",
+   "O curandeiro secreto",
+   "O livro dos condenados",
+   "O golpe final",
+   "Restaurando sua linhagem",
+   "Você teria sobrevivido?",
+   "Cleópatra"
+  ]
+ },
+ "hi": {
+  "title": "16वीं शताब्दी के नूरेमबर्ग में एक मध्ययुगीन जल्लाद के रूप में आपका जीवन",
+  "intro": "आपकी आँखें चमक देख पातीं उससे पहले ही स्टील नूरेमबर्ग की नम हवा में सनसनाता है।",
+  "chapters": [
+   "बदनामी में जन्म",
+   "प्रशिक्षु का बहीखाता",
+   "पहला प्रहार",
+   "बहिष्कृत की मेज",
+   "गुप्त वैद्य",
+   "श्रापियों की डायरी",
+   "अंतिम प्रहार",
+   "अपने वंश का सम्मान",
+   "क्या आप जीवित बचते?",
+   "क्लियोपेट्रा"
+  ]
+ },
+ "fr": {
+  "title": "Votre vie de bourreau médiéval dans le Nuremberg du XVIe siècle",
+  "intro": "L'acier fend l'air humide de Nuremberg avant même que vos yeux n'enregistrent l'éclair.",
+  "chapters": [
+   "Né dans l'infamie",
+   "Le registre de l'apprenti",
+   "Le premier coup",
+   "La table du banni",
+   "Le guérisseur secret",
+   "Le registre des damnés",
+   "Le coup final",
+   "Restaurer votre lignage",
+   "Auriez-vous survécu ?",
+   "Cléopâtre"
+  ]
+ },
+ "de": {
+  "title": "Dein Leben als Scharfrichter im Nürnberg des 16. Jahrhunderts",
+  "intro": "Stahl saust durch die feuchte Nürnberger Luft, bevor deine Augen das Blitzen erfassen.",
+  "chapters": [
+   "In die Infamie geboren",
+   "Das Lehrlingsbuch",
+   "Der erste Streich",
+   "Der Tisch des Geächteten",
+   "Der geheime Heiler",
+   "Das Buch der Verdammten",
+   "Der letzte Streich",
+   "Wiederherstellung der Ehre",
+   "Hättest du überlebt?",
+   "Kleopatra"
+  ]
+ }
+}

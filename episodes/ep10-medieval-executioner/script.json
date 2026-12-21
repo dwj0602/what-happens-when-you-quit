@@ -1,0 +1,432 @@
+{
+ "episode": 10,
+ "slug": "medieval-executioner",
+ "topic": "a Medieval Executioner",
+ "title": "Your Life As a Medieval Executioner in 16th-Century Nuremberg",
+ "short_kicker": "394 SWINGS TO REDEEM YOUR BLOODLINE",
+ "next_topic": "Cleopatra",
+ "shorts": [
+  "c1",
+  "c3",
+  "c5",
+  "c6",
+  "c7"
+ ],
+ "thumb": {
+  "word": "THE BLOODY SWORD",
+  "badge": "NUREMBERG 1573",
+  "archetype": "",
+  "landmark": ""
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Cold Open",
+   "lines": [
+    [
+     "Steel whistles through the damp Nuremberg air before your eyes even register the flash."
+    ],
+    [
+     "You are born into the executioner's branded bloodline, and your first lesson begins now."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "1573 • AGE 0",
+   "name": "Born into Infamy",
+   "payoff_headline": "BORN INTO INFAMY",
+   "short_hook": "Born into Nuremberg's most hated family.",
+   "fact": "Executioners lived outside city walls as infamous outcasts.",
+   "fact_at": 2,
+   "lines": [
+    [
+     "As a medieval executioner's son in 16th-century Nuremberg, your baptism is marked by silent stares from respectable townsfolk."
+    ],
+    [
+     "Your father is Master Heinrich, a man whose touch soils bread, silver, and the very church pews where you sit."
+    ],
+    [
+     "Other children throw stones at your door, shouting curses that brand your surname before you can even walk."
+    ],
+    [
+     "You learn early that your family name is a cage built of fear, executioner's fees, and ancient municipal superstition."
+    ],
+    [
+     "No honest guild master will ever let his daughter marry into your house, locking your destiny before your teens."
+    ],
+    [
+     "You grow up behind the city walls in a fortified stone cottage by the river, smelling of lye and old blood."
+    ],
+    [
+     "Your toys are wooden blocks shaped like the gallows, and your lullabies are whispers of midnight tortures."
+    ],
+    [
+     "Every market day reminds you that you belong to the dishonored, untouchable class of Nuremberg's twilight society."
+    ],
+    [
+     "Yet your father pulls you aside by the ear and whispers that the executioner's trade holds secret, terrifying power."
+    ],
+    [
+     "You realize escape is impossible, because the city executioner's blood is inherited down through your very bones."
+    ],
+    [
+     "But before you turn fourteen, your father places a heavy, oiled broadsword into your small, trembling hands."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "1587 • AGE 14",
+   "name": "The Apprentice's Ledger",
+   "payoff_headline": "THE GRISLY APPRENTICESHIP",
+   "short_hook": "Memorizing human anatomy for clean decapitation.",
+   "fact": "Apprentices studied anatomy to ensure quick, painless deaths.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "As a teenage executioner's apprentice, you spend your nights studying stolen medical treatises and animal carcasses."
+    ],
+    [
+     "Your father forces you to memorize the exact location of the cervical vertebrae and carotid arteries by candlelight."
+    ],
+    [
+     "One millimeter off with the heavy two-handed sword means a agonizing second blow and a riotous, angry crowd."
+    ],
+    [
+     "You practice blindfolded swings in the courtyard, listening to the whistle of the wind to gauge your form."
+    ],
+    [
+     "Blunt instruments, burning stakes, and wheel breaks are laid out before you like tools in a master carpenter's shed."
+    ],
+    [
+     "You learn how to tie the executioner's knot so it snaps a neck instantly without wasting precious rope."
+    ],
+    [
+     "Your hands callous into thick, yellowed leather from hoisting heavy timbers and sharpening blades on gritty sandstone."
+    ],
+    [
+     "Every week you accompany your father to the gallows hill, watching him dispatch thieves, forgers, and murderers."
+    ],
+    [
+     "You gag at the coppery stench of iron and offal, forcing yourself to stand steady while your stomach rebels."
+    ],
+    [
+     "Master Heinrich strikes your shoulders with a switch whenever you flinch, teaching you cold emotional detachment."
+    ],
+    [
+     "You are transforming from an innocent boy into a cold instrument of municipal justice and divine wrath."
+    ],
+    [
+     "Soon, the magistrate will test whether your iron nerves can survive your very first public execution alone."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "1590 • AGE 17",
+   "name": "The First Swing",
+   "payoff_headline": "YOUR FIRST EXECUTION",
+   "short_hook": "The terrifying moment of your first swing.",
+   "fact": "Crowds judged executioners harshly for botched swings.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As a young executioner facing his first prisoner, your knees shake beneath your heavy velvet executioner's hood."
+    ],
+    [
+     "Thousands of spectators pack the Nuremberg market square, craning their necks to watch if the rookie will fail."
+    ],
+    [
+     "The convicted counterfeiter kneels on the wooden scaffold, weeping softly into a heap of fresh sawdust."
+    ],
+    [
+     "You lift the heavy two-handed sword above your head, its broad steel surface catching the harsh midday sun."
+    ],
+    [
+     "A deafening hush falls over the massive crowd, the silence pressing against your eardrums like lead weights."
+    ],
+    [
+     "Dilemma: Do you strike with absolute maximum force risking a glancing blow, or measured precision?"
+    ],
+    [
+     "You channel your father's harsh training, drawing power from your core and letting the heavy steel fall."
+    ],
+    [
+     "The blade arcs downward in a terrifying blur, severing the neck cleanly on the very first try."
+    ],
+    [
+     "A collective gasp ripples through the mob as the head rolls into the basket with a dull, sickening thud."
+    ],
+    [
+     "You wipe the blade clean with a woolen cloth soaked in vinegar, your heart hammering against your ribs."
+    ],
+    [
+     "You have survived your baptism of blood, but the social curse of your profession sinks deeper into your soul."
+    ],
+    [
+     "Yet within hours, a desperate citizen knocks on your door asking not for death, but for a miracle healing."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "1598 • AGE 25",
+   "name": "The Outcast's Table",
+   "payoff_headline": "THE OUTCAST'S TAVERN",
+   "short_hook": "Drinking alone at your reserved tavern table.",
+   "fact": "Executioners had reserved tavern seats to avoid mixing with citizens.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As Nuremberg's resident executioner, you walk through the cobblestone streets while citizens dive into doorways to avoid you."
+    ],
+    [
+     "You enter the local tavern and head straight for the solitary table reserved exclusively for the executioner's guild."
+    ],
+    [
+     "The innkeeper slides your ale mug across the counter with trembling fingers, refusing to touch your bare hand."
+    ],
+    [
+     "You drink in complete isolation, watching merchants laugh and share tankards while you sit like a plague victim."
+    ],
+    [
+     "No respectable woman will look your way, forcing you to seek companionship among the desperate and marginalized."
+    ],
+    [
+     "You purchase a fine horse and wear velvet slashed doublets, flaunting the high fees the city pays for your grim service."
+    ],
+    [
+     "Wealth cannot buy dignity when every churchgoer makes the sign of the cross the moment you walk past."
+    ],
+    [
+     "You learn to find solace in solitude, sharpening your blades and keeping meticulous, detailed journals of every client."
+    ],
+    [
+     "The city council relies on your steady hand for torture, banishment, and capital punishment across the province."
+    ],
+    [
+     "You are simultaneously the most feared man in Nuremberg and its most indispensable municipal employee."
+    ],
+    [
+     "But the townspeople's hatred hides a bizarre contradiction that will soon turn your life completely upside down."
+    ],
+    [
+     "Before the month ends, the local apothecary discovers you possess a secret talent that defies all medical science."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "1608 • AGE 35",
+   "name": "The Secret Healer",
+   "payoff_headline": "THE SECRET HEALER",
+   "short_hook": "Townsfolk secretly begging you to heal them.",
+   "fact": "Many executioners doubled as bonesetters and folk healers.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As Nuremberg's most infamous executioner, you secretly double as the town's most sought-after bonesetter and healer."
+    ],
+    [
+     "Desperate peasants and wealthy merchants alike knock on your door after midnight, hiding behind heavy woolen hoods."
+    ],
+    [
+     "They trust your intimate knowledge of human anatomy to reset dislocated shoulders, fractures, and chronic joint pain."
+    ],
+    [
+     "You apply herbal salves and poultices derived from secret recipes passed down through generations of hangmen."
+    ],
+    [
+     "A wealthy city alderman groans in agony as you snap his dislocated hip back into place with practiced ease."
+    ],
+    [
+     "He leaves a heavy pouch of gold on your wooden table, whispering frantic oaths of absolute secrecy."
+    ],
+    [
+     "The church turns a blind eye to your healing arts because even priests secretly seek your miraculous touch."
+    ],
+    [
+     "You save limbs that university-trained physicians want to amputate, earning a quiet reputation for quiet mercy."
+    ],
+    [
+     "Your ledger fills up with glowing testimonials from people who curse your name by day and bless it by torchlight."
+    ],
+    [
+     "You realize that your sword breaks bodies, but your hands possess the rare, contradictory power to mend them."
+    ],
+    [
+     "This bizarre double life grants you a peculiar kind of influence over the very society that brands you an outcast."
+    ],
+    [
+     "Yet the emotional weight of hundreds of executions continues to pile up inside your weary, aging mind."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "1618 • AGE 45",
+   "name": "The Ledger of the Damned",
+   "payoff_headline": "THE LEDGER OF THE DAMNED",
+   "short_hook": "Recording every single execution in your diary.",
+   "fact": "Franz Schmidt's real diary recorded 394 executions over 45 years.",
+   "fact_at": 2,
+   "lines": [
+    [
+     "As master executioner Franz Schmidt, you open your leather-bound journal to record your latest grisly assignment."
+    ],
+    [
+     "Every single execution, branding, flogging, and wheel-breaking is meticulously logged with chilling bureaucratic precision."
+    ],
+    [
+     "Thieves, murderers, witches, and anabaptists pass through your hands like a grim procession of broken humanity."
+    ],
+    [
+     "You note their final words, their crimes, and whether they met their maker with courage or pitiful screaming."
+    ],
+    [
+     "The number in your ledger creeps steadily upward toward a horrifying milestone that haunts your sleepless nights."
+    ],
+    [
+     "Three hundred executions pass, then three hundred fifty, turning your personal history into a monument of death."
+    ],
+    [
+     "You look in the mirror and see a grandfatherly man with kind eyes and hands stained with the blood of hundreds."
+    ],
+    [
+     "Your children grow up, and you desperately want to wipe away the hereditary stain that dooms them to infamy."
+    ],
+    [
+     "The Holy Roman Emperor himself holds the only authority capable of restoring your family's lost honor and status."
+    ],
+    [
+     "You decide to risk everything on an unprecedented legal petition to wipe the executioner's brand clean."
+    ],
+    [
+     "You draft a formal appeal to Emperor Matthias, laying out your decades of faithful, flawless public service."
+    ],
+    [
+     "Before the imperial court delivers its verdict, you must step onto the scaffold for one final, agonizing duty."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "1630 • AGE 57",
+   "name": "The Final Stroke",
+   "payoff_headline": "THE FINAL STROKE",
+   "short_hook": "Retiring after nearly four hundred executions.",
+   "fact": "Schmidt retired in 1618 after executing 394 people.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As veteran executioner Franz Schmidt, you step onto the Nuremberg scaffold for the three hundred ninety-fourth time."
+    ],
+    [
+     "Your joints ache with arthritis, and your hands tremble slightly as you lift the familiar two-handed execution sword."
+    ],
+    [
+     "The prisoner kneels in the damp autumn air, waiting for the swift, merciful blow that ends his miserable existence."
+    ],
+    [
+     "You take a slow, deep breath, focusing your remaining strength for one final, flawless professional stroke."
+    ],
+    [
+     "The steel flashes downward in a clean, perfect arc, ending your long career with absolute, textbook precision."
+    ],
+    [
+     "You sheath the broadsword for the last time, unbuckle your heavy leather harness, and lay your tools on the bench."
+    ],
+    [
+     "The city council accepts your retirement with honors, granting you a comfortable pension and a quiet townhouse."
+    ],
+    [
+     "You walk away from the gallows hill forever, leaving the blood-soaked wooden blocks behind in the mist."
+    ],
+    [
+     "Yet the ghosts of three hundred ninety-four souls crowd your quiet parlor, whispering from the dark corners."
+    ],
+    [
+     "You spend your remaining days writing medical treatises and lobbying imperial authorities for your family's pardon."
+    ],
+    [
+     "You have survived a lifetime of society's hatred, but your ultimate battle is securing a clean name for your sons."
+    ],
+    [
+     "And then, an imperial courier rides through the Nuremberg gates carrying a heavy wax-sealed parchment from Vienna."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "1634 • AGE 61",
+   "name": "Restoring the Bloodline",
+   "payoff_headline": "RESTORING YOUR HONOR",
+   "short_hook": "Emperor restores your family's honor.",
+   "fact": "Emperor Ferdinand II restored Schmidt's noble standing in 1624.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As retired executioner Franz Schmidt reading the imperial decree, your aging hands trace the Emperor's golden seal."
+    ],
+    [
+     "Emperor Ferdinand II formally declares your family restored to honest civil standing and respectable bourgeois honor."
+    ],
+    [
+     "Your sons can now join trade guilds, marry respectable women, and walk through Nuremberg without lowered heads."
+    ],
+    [
+     "The generational curse of the executioner's bloodline is officially broken by imperial decree and legal pardon."
+    ],
+    [
+     "You sit back in your velvet chair, closing the thick leather execution ledger for the very final time."
+    ],
+    [
+     "The townspeople who once spat on your shadow now nod respectfully when you pass them by on the sunny street."
+    ],
+    [
+     "You have lived as an untouchable outcast, a master torturer, a secret healer, and a humble public servant."
+    ],
+    [
+     "Your life proves that even within the darkest machinery of medieval justice, human dignity could still be carved out."
+    ],
+    [
+     "You close your tired eyes as church bells ring across Nuremberg, finally hearing peace instead of judgment."
+    ],
+    [
+     "Your story ends in quiet redemption, proving that your bloodline was defined not by the sword, but by survival."
+    ],
+    [
+     "You leave behind a masterpiece of historical truth that opens a rare window into Europe's darkest century."
+    ],
+    [
+     "But across the Mediterranean, another ruler is writing her own legendary finale in poison, power, and absolute myth."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT LIFE",
+   "name": "Would you have survived?",
+   "lines": [
+    [
+     "You traded executioner's steel for healing hands, proving honor could be reclaimed from the gallows."
+    ],
+    [
+     "Next, step into Cleopatra."
+    ]
+   ]
+  }
+ ]
+}
