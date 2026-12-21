@@ -377,9 +377,9 @@ Return JSON with top-level keys "script", "meta", "translations":
     raise SystemExit('Failed to generate valid script/meta/translations after 3 attempts: %s' % feedback)
 
 
-HISTORY_REFERENCE_SCENES = "\"\"\"Bright, animated historykit reference scenes.py (every narration line has motion, <=10s action intro, abrupt 5-8s binge outro).\"\"\"\nimport math\nimport skia\nfrom engine import *\nfrom scenekit import *\nfrom historykit import *\n\nERA = 'industrial'\n\ndef scene_intro(C):\n    \"\"\"Frame 0 opens immediately on vivid action (<=8-10s cold open, NO slow title card).\"\"\"\n    def draw(c, t):\n        p = clamp(t / max(0.1, C.dur))\n        # Instant camera push-in from Frame 0\n        z = lerp(1.04, 1.16, eout(p))\n        ox = math.sin(t * 2.2) * 18\n        c.save()\n        c.translate(W / 2 + ox, H / 2)\n        c.scale(z, z)\n        c.translate(-W / 2, -H / 2)\n        era_backdrop(c, era=ERA, t=t, mood='electric', w=W, h=H, horizon=0.72)\n        era_landmark(c, kind='tesla_lab', x=W * 0.72, y=H * 0.78, scale=1.18, era=ERA, t=t)\n        hero_figure(c, x=W * 0.28 + t * 14, y=H * 0.88, scale=1.62, archetype='inventor', era=ERA, t=t)\n        c.restore()\n        # Visual beat every line (2-4s): dynamic arc + stake callout\n        if len(C.ls) > 1 and t >= C.ls[1]:\n            lightning_arc(c, W * 0.34, H * 0.42, W * 0.72, H * 0.34, '#5CE1FF', t, seed=3, width=5.0)\n            a = eout((t - C.ls[1]) / 0.25)\n            rrect(c, 1180, 170, 1820, 265, 16, P('#120E0D', 0.78 * a))\n            text(c, '4 CENTS IN NEW YORK', 1500, 232, 42, 'anton', '#E8A838', a)\n    return draw\n\ndef scene_c1(C):\n    \"\"\"Dynamic chapter: distinct visual beat on EVERY narration line (every 2-4 seconds).\"\"\"\n    waypoints = [(0.16, 0.68, 'SMILJAN', ''), (0.48, 0.44, 'PARIS', ''), (0.84, 0.36, 'NEW YORK', '')]\n    def draw(c, t):\n        dur = max(1.0, C.dur)\n        # Find active narration line index so visuals shift every 2-4s\n        li = 0\n        for idx, lt in enumerate(C.ls):\n            if t >= lt:\n                li = idx\n        p = clamp(t / dur)\n        # Continuous lively camera pan + per-line beat framing\n        pan_x = math.sin(t * 0.85) * 42 + (li % 3 - 1) * 24\n        z = lerp(1.02, 1.14, eio(p))\n        c.save()\n        c.translate(W / 2 + pan_x, H / 2)\n        c.scale(z, z)\n        c.translate(-W / 2, -H / 2)\n        era_backdrop(c, era=ERA, t=t, mood='drama' if li % 2 == 0 else 'electric', w=W, h=H, horizon=0.72)\n        era_landmark(c, kind='ship' if li < 3 else 'tesla_lab', x=W * 0.72, y=H * 0.78, scale=1.12 + 0.04 * (li % 3), era=ERA, t=t)\n        hero_figure(c, x=W * (0.26 + 0.03 * (li % 4)), y=H * 0.88, scale=1.52, archetype='inventor', era=ERA, t=t)\n        c.restore()\n        # Animated historical map overlay during middle lines\n        if 2 <= li <= 5:\n            mp = clamp((t - C.ls[2]) / max(1.0, (C.ls[min(len(C.ls) - 1, 5)] - C.ls[2]) + 2.0))\n            history_map(c, W * 0.46, H * 0.18, W * 0.48, H * 0.54, waypoints, progress=mp, era=ERA, title='CROSSING THE ATLANTIC', t=t, a=0.95)\n        elif li >= 6:\n            lightning_arc(c, W * 0.30, H * 0.44, W * 0.70, H * 0.30, '#E8A838', t, seed=li + 1, width=4.5)\n    return draw\n\ndef scene_outro(C):\n    \"\"\"Abrupt 5-8s visual next-episode bridge.\"\"\"\n    def draw(c, t):\n        p = clamp(t / max(0.1, C.dur))\n        era_backdrop(c, era='ancient', t=t, mood='drama', w=W, h=H, horizon=0.74)\n        era_landmark(c, kind='colosseum', x=W * 0.74, y=H * 0.78, scale=1.15 + 0.08 * p, era='ancient', t=t)\n        hero_figure(c, x=W * 0.28, y=H * 0.88, scale=1.65, archetype='gladiator', era='ancient', t=t)\n        a = eout(t / 0.35)\n        rrect(c, 580, 190, 1340, 315, 18, P('#120E0D', 0.82 * a))\n        text(c, 'NEXT LIFE IN HISTORY', 960, 240, 30, 'black', '#E8A838', a)\n        text(c, 'STEP INTO THE ARENA', 960, 296, 48, 'anton', '#FFFFFF', a)\n    return draw\n\nBUILDERS = {'intro': scene_intro, 'c1': scene_c1, 'outro': scene_outro}\n"
+HISTORY_REFERENCE_SCENES = "# FILE: scenes.py\n\"\"\"Bright, animated historykit reference scenes.py (every narration line has motion, <=10s action intro, abrupt 5-8s binge outro).\"\"\"\nimport math\nimport skia\nfrom engine import *\nfrom scenekit import *\nfrom historykit import *\n\nERA = 'industrial'\n\ndef scene_intro(C):\n    \"\"\"Frame 0 opens immediately on vivid action (<=8-10s cold open, NO slow title card).\"\"\"\n    def draw(c, t):\n        p = clamp(t / max(0.1, C.dur))\n        # Instant camera push-in from Frame 0\n        z = lerp(1.04, 1.16, eout(p))\n        ox = math.sin(t * 2.2) * 18\n        c.save()\n        c.translate(W / 2 + ox, H / 2)\n        c.scale(z, z)\n        c.translate(-W / 2, -H / 2)\n        era_backdrop(c, era=ERA, t=t, mood='electric', w=W, h=H, horizon=0.72)\n        era_landmark(c, kind='tesla_lab', x=W * 0.72, y=H * 0.78, scale=1.18, era=ERA, t=t)\n        hero_figure(c, x=W * 0.28 + t * 14, y=H * 0.88, scale=1.62, archetype='inventor', era=ERA, t=t)\n        c.restore()\n        # Visual beat every line (2-4s): dynamic arc + stake callout\n        if len(C.ls) > 1 and t >= C.ls[1]:\n            lightning_arc(c, W * 0.34, H * 0.42, W * 0.72, H * 0.34, '#5CE1FF', t, seed=3, width=5.0)\n            a = eout((t - C.ls[1]) / 0.25)\n            rrect(c, 1180, 170, 1820, 265, 16, P('#120E0D', 0.78 * a))\n            text(c, '4 CENTS IN NEW YORK', 1500, 232, 42, 'anton', '#E8A838', a)\n    return draw\n\ndef scene_c1(C):\n    \"\"\"Dynamic chapter: distinct visual beat on EVERY narration line (every 2-4 seconds).\"\"\"\n    waypoints = [(0.16, 0.68, 'SMILJAN', ''), (0.48, 0.44, 'PARIS', ''), (0.84, 0.36, 'NEW YORK', '')]\n    def draw(c, t):\n        dur = max(1.0, C.dur)\n        # Find active narration line index so visuals shift every 2-4s\n        li = 0\n        for idx, lt in enumerate(C.ls):\n            if t >= lt:\n                li = idx\n        p = clamp(t / dur)\n        # Continuous lively camera pan + per-line beat framing\n        pan_x = math.sin(t * 0.85) * 42 + (li % 3 - 1) * 24\n        z = lerp(1.02, 1.14, eio(p))\n        c.save()\n        c.translate(W / 2 + pan_x, H / 2)\n        c.scale(z, z)\n        c.translate(-W / 2, -H / 2)\n        era_backdrop(c, era=ERA, t=t, mood='drama' if li % 2 == 0 else 'electric', w=W, h=H, horizon=0.72)\n        era_landmark(c, kind='ship' if li < 3 else 'tesla_lab', x=W * 0.72, y=H * 0.78, scale=1.12 + 0.04 * (li % 3), era=ERA, t=t)\n        hero_figure(c, x=W * (0.26 + 0.03 * (li % 4)), y=H * 0.88, scale=1.52, archetype='inventor', era=ERA, t=t)\n        c.restore()\n        # Animated historical map overlay during middle lines\n        if 2 <= li <= 5:\n            mp = clamp((t - C.ls[2]) / max(1.0, (C.ls[min(len(C.ls) - 1, 5)] - C.ls[2]) + 2.0))\n            history_map(c, W * 0.46, H * 0.18, W * 0.48, H * 0.54, waypoints, progress=mp, era=ERA, title='CROSSING THE ATLANTIC', t=t, a=0.95)\n        elif li >= 6:\n            lightning_arc(c, W * 0.30, H * 0.44, W * 0.70, H * 0.30, '#E8A838', t, seed=li + 1, width=4.5)\n    return draw\n\ndef scene_outro(C):\n    \"\"\"Abrupt 5-8s visual next-episode bridge.\"\"\"\n    def draw(c, t):\n        p = clamp(t / max(0.1, C.dur))\n        era_backdrop(c, era='ancient', t=t, mood='drama', w=W, h=H, horizon=0.74)\n        era_landmark(c, kind='colosseum', x=W * 0.74, y=H * 0.78, scale=1.15 + 0.08 * p, era='ancient', t=t)\n        hero_figure(c, x=W * 0.28, y=H * 0.88, scale=1.65, archetype='gladiator', era='ancient', t=t)\n        a = eout(t / 0.35)\n        rrect(c, 580, 190, 1340, 315, 18, P('#120E0D', 0.82 * a))\n        text(c, 'NEXT LIFE IN HISTORY', 960, 240, 30, 'black', '#E8A838', a)\n        text(c, 'STEP INTO THE ARENA', 960, 296, 48, 'anton', '#FFFFFF', a)\n    return draw\n\nBUILDERS = {'intro': scene_intro, 'c1': scene_c1, 'outro': scene_outro}\n"
 
-HISTORY_REFERENCE_SFX = "MUSIC = \"history\"\n\ndef cues(m):\n    m.put(m.whoosh(), 0.05)\n    m.put(m.boom(), m.L('c1', 0))\n    m.put(m.ding(), m.L('c1', 3))\n    m.put(m.whoosh(), m.L('outro', 0))\n"
+HISTORY_REFERENCE_SFX = "# FILE: sfx.py\nMUSIC = \"history\"\n\ndef cues(m):\n    m.put(m.whoosh(), 0.05)\n    m.put(m.boom(), m.L('c1', 0))\n    m.put(m.ding(), m.L('c1', 3))\n    m.put(m.whoosh(), m.L('outro', 0))\n"
 
 
 def sample_reference_scenes():
@@ -438,11 +438,15 @@ def engine_api_reference():
 
 
 def _code_block(text, name):
-    """Extract a named Python code block robustly even if Gemini varies markdown fence labels."""
-    m = re.search(r'(?i)%s[^\n]*\n+```(?:python|py)?\s*\n(.*?)```' % re.escape(name), text, re.S)
-    if m:
-        return m.group(1).strip() + '\n'
-    blocks = re.findall(r'```(?:python|py)?\s*\n(.*?)```', text, re.S)
+    """Extract a named Python code block robustly even if Gemini varies markdown fence labels or omits a closing fence."""
+    # Tolerate missing closing fence (\Z), CRLF, and python/python3/py fence labels
+    blocks = re.findall(r'```(?:python3?|py)?[ \t]*\r?\n(.*?)(?:```|\Z)', text, re.S)
+    # 1. Exact '# FILE: <name>' header inside a fenced block (matches prompt instructions)
+    for b in blocks:
+        first_line = b.lstrip().splitlines()[0].strip().lower() if b.lstrip() else ''
+        if first_line in ('# file: ' + name.lower(), '# ' + name.lower()):
+            return b.strip() + '\n'
+    # 2. Content-based match inside fenced blocks
     if name == 'scenes.py':
         for b in blocks:
             if 'BUILDERS' in b:
@@ -451,7 +455,19 @@ def _code_block(text, name):
         for b in blocks:
             if 'def cues' in b and 'BUILDERS' not in b:
                 return b.strip() + '\n'
-    return ''
+    # 3. Standalone filename heading immediately before an opening fence
+    m = re.search(r'(?im)^[ \t#*`]*?(?:file:\s*)?%s[ \t#*`]*\r?\n+```(?:python3?|py)?[ \t]*\r?\n(.*?)(?:```|\Z)' % re.escape(name), text, re.S)
+    if m:
+        return m.group(1).strip() + '\n'
+    # 4. Unfenced '# FILE: <name>' fallback
+    marker = '# FILE: %s' % name
+    if marker in text:
+        rest = text.split(marker, 1)[1]
+        chunk = rest.split('# FILE: ', 1)[0].split('```', 1)[0]
+        return (marker + chunk).strip() + '\n'
+    # 5. Positional fallback
+    idx = {'scenes.py': 0, 'sfx.py': 1}.get(name, 0)
+    return (blocks[idx].strip() + '\n') if len(blocks) > idx else ''
 
 
 def _write_fallback_scenes_and_sfx(ep_dir, script, timeline):
@@ -481,6 +497,14 @@ def _write_fallback_scenes_and_sfx(ep_dir, script, timeline):
     if not os.path.exists(sfx_path):
         open(sfx_path, 'w').write('MUSIC = "history"\n\ndef cues(m):\n    pass\n')
     print('WARN: Used deterministic historykit fallback for scenes.py (%d scenes)' % len(ids), flush=True)
+    # Export stills for fallback scenes so Visual QA Gate #1A (drawing_example) always has images to inspect
+    probes = []
+    for ts in timeline['scenes']:
+        d = max(1.0, float(ts['end']) - float(ts['start']))
+        probes += ['%s:%.1f' % (ts['id'], d * frac) for frac in (0.2, 0.5, 0.8)]
+    r = run([sys.executable, 'engine/render.py', ep_dir, '--still', ','.join(probes), '--clean'], capture=True)
+    if r.returncode != 0:
+        print('WARN: fallback still export failed (rc=%d): %s' % (r.returncode, (r.stderr or r.stdout)[-400:]), flush=True)
 
 
 def generate_scenes_and_sfx(ep_dir, script, timeline, qa_feedback=''):
@@ -582,8 +606,9 @@ the second with "# FILE: sfx.py"."""
         scenes_code = _code_block(text, 'scenes.py')
         sfx_code = _code_block(text, 'sfx.py')
         if 'BUILDERS' not in scenes_code:
-            err_feedback = 'scenes.py was missing or had no BUILDERS dict.'
-            print(err_feedback, flush=True)
+            preview = re.sub(r'\s+', ' ', (text or '')[:200])
+            err_feedback = 'scenes.py was missing or had no BUILDERS dict. Always include BUILDERS = {...} at the bottom of scenes.py.'
+            print('%s (raw_len=%d, extracted_len=%d, preview=%r)' % (err_feedback, len(text or ''), len(scenes_code), preview), flush=True)
             continue
         open(sp, 'w').write(scenes_code)
         open(xp, 'w').write(sfx_code or 'def cues(m):\n    pass\n')
