@@ -79,5 +79,14 @@
   "publish_at_local": "Thu Dec 24 2026 03:00 PM ET",
   "duration_s": 580.4,
   "created_at": "2026-12-21T11:31:48Z"
+ },
+ {
+  "episode": 10,
+  "slug": "medieval-executioner",
+  "title": "Your Life As a Medieval Executioner in 16th-Century Nuremberg",
+  "publish_at": "2026-12-26T20:00:00Z",
+  "publish_at_local": "Sat Dec 26 2026 03:00 PM ET",
+  "duration_s": 757.8,
+  "created_at": "2026-12-23T16:39:57Z"
  }
 ]
