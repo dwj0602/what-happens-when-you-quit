@@ -1,0 +1,429 @@
+{
+ "episode": 12,
+ "slug": "roman-gladiator",
+ "topic": "a Roman Gladiator Who Actually Survived",
+ "title": "Your Life As a Roman Gladiator: 10 Years to Freedom",
+ "short_kicker": "SWORN IN BLOOD",
+ "next_topic": "a Victorian Chimney Sweep",
+ "shorts": [
+  "c1",
+  "c2",
+  "c4",
+  "c6",
+  "c7"
+ ],
+ "thumb": {
+  "word": "THE ARENA CALLS",
+  "badge": "80 AD • 10 YEARS TO FREEDOM",
+  "archetype": "",
+  "landmark": ""
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Cold Open",
+   "lines": [
+    [
+     "Iron shackles bite into your raw ankles as fifty thousand Romans scream for your blood."
+    ],
+    [
+     "You are a gladiator, and tomorrow you step onto the red sands of the Colosseum."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "78 AD • AGE 19",
+   "name": "Sold in Chains",
+   "payoff_headline": "SWORN IN BLOOD",
+   "short_hook": "Sold in chains to the lanista.",
+   "fact": "Gladiators swore an oath to be burned and beaten.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As a captured nineteen-year-old soldier, you are sold in chains to a ruthless Roman lanista."
+    ],
+    [
+     "Your wrists bleed against iron rings while merchants inspect your teeth like prized war horses."
+    ],
+    [
+     "The slave auctioneer shouts your weight and muscle mass to a crowd of jeering speculators."
+    ],
+    [
+     "You stand in the oppressive Italian heat, stripped of your name and your former homeland."
+    ],
+    [
+     "A heavy iron collar is clamped around your neck, marking you as property of the ludus."
+    ],
+    [
+     "You are marched down dusty roads toward Capua, where the oldest training barracks looms ahead."
+    ],
+    [
+     "The heavy oak gates slam shut behind you, echoing like a final thunderclap on your freedom."
+    ],
+    [
+     "Inside the courtyard, veteran fighters stare at you with cold, indifferent eyes carved by trauma."
+    ],
+    [
+     "A magistrate hands you a heavy bronze tablet inscribed with your permanent slave registration number."
+    ],
+    [
+     "You are led before a smoking altar to swear the terrifying gladiatorial sacrament of absolute doom."
+    ],
+    [
+     "You must recite the brutal oath swearing to burn, to be bound, to be beaten, and to die by iron."
+    ],
+    [
+     "Refusing the sacred words brings immediate flogging with lead-tipped whips across your bare spine."
+    ],
+    [
+     "You raise your trembling right hand toward the marble statue of Mars and utter your own death sentence."
+    ],
+    [
+     "But before the echo fades, armed guards shove you down damp stone stairs into the subterranean cells."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "79 AD • AGE 20",
+   "name": "The Ludus Barracks",
+   "payoff_headline": "BARLEY AND ASH",
+   "short_hook": "Training in the brutal ludus barracks.",
+   "fact": "Gladiators ate a high-carb vegetarian diet of barley.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "Inside the Ludus Magnus, you learn that every Roman gladiator lives on a strange, heavy diet."
+    ],
+    [
+     "You sit on rough wooden benches chewing thick porridge made from crushed barley and boiled beans."
+    ],
+    [
+     "Cooks drop roasted wood ash into your daily meals to fortify your bones against shattering impacts."
+    ],
+    [
+     "This high-carb vegetarian diet builds a thick layer of subcutaneous fat to protect vital organs."
+    ],
+    [
+     "Your trainer tosses you a heavy wooden sword twice the weight of standard tempered steel."
+    ],
+    [
+     "You strike a thick wooden practice post for hours until your palms blister and bleed profusely."
+    ],
+    [
+     "A physician inspects your calluses daily, scraping away infection with curved bronze medical instruments."
+    ],
+    [
+     "Surgeons here are remarkably skilled, using clean stitching techniques to preserve valuable investment assets."
+    ],
+    [
+     "You share a cramped stone cell with three other fighters who speak entirely different foreign dialects."
+    ],
+    [
+     "At night, you sleep on straw mats while listening to the distant muffled cries of broken men."
+    ],
+    [
+     "You wake before dawn to run wind sprints across the muddy courtyard under a freezing winter moon."
+    ],
+    [
+     "Your lanista paces the sidelines watching your footwork, calculating your future market profitability."
+    ],
+    [
+     "A senior instructor warns you that weakness or hesitation brings swift execution in the courtyard."
+    ],
+    [
+     "Yet tomorrow, your rigorous training ends because the imperial herald has posted your debut match."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "80 AD • AGE 21",
+   "name": "First Blood in the Flavian Amphitheatre",
+   "payoff_headline": "TRAPDOOR TO HELL",
+   "short_hook": "Stepping into the roaring Colosseum arena.",
+   "fact": "The Colosseum held up to 50,000 screaming spectators.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As a terrified novice gladiator, you ascend a creaking wooden trapdoor deep beneath the Colosseum."
+    ],
+    [
+     "Fifty thousand screaming spectators roar above you like an incoming Mediterranean hurricane of violence."
+    ],
+    [
+     "The scent of wet sand, spilled wine, and human terror hits your nostrils with sickening force."
+    ],
+    [
+     "You grip your heavy shield as creaking capstans hoist wooden elevators carrying wild beasts upward."
+    ],
+    [
+     "The massive iron gate unlocks, and blinding desert sunlight floods your dilated, exhausted eyes."
+    ],
+    [
+     "You step onto the crimson-stained sand while trumpets blare a shrill, terrifying battle overture."
+    ],
+    [
+     "Your opponent is a seasoned dimachaerus wielding two curved bronze daggers with lethal precision."
+    ],
+    [
+     "He rushes you instantly, aiming a vicious slash toward your exposed throat and collarbone."
+    ],
+    [
+     "You instinctively drop your shoulder, catching his blade on the thick bronze boss of your shield."
+    ],
+    [
+     "The impact jars your entire arm, sending searing white-hot pain shooting straight up your spine."
+    ],
+    [
+     "You counter with a desperate horizontal sweep of your short gladius sword, nicking his thigh."
+    ],
+    [
+     "Dark red blood wells from his leg, and the roaring crowd instantly surges to a deafening pitch."
+    ],
+    [
+     "You stand panting over your wounded rival, waiting for the imperial box to cast a verdict."
+    ],
+    [
+     "But before the crowd signals thumbs up or down, a horn blows to signal a sudden twist."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "81 AD • AGE 22",
+   "name": "The Math of Survival",
+   "payoff_headline": "REFEREES AND MERCY",
+   "short_hook": "Mastering the brutal math of survival.",
+   "fact": "Roughly nine out of ten gladiators survived their matches.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "As an experienced gladiator, you discover that the grim math of survival favors professional athletes."
+    ],
+    [
+     "Popular historical myths claim every match ends in death, but skilled fighters rarely perish."
+    ],
+    [
+     "Lanistas invest fortunes training you, so referees step in quickly to stop terminal bleeding."
+    ],
+    [
+     "Roughly nine out of ten bouts end in a draw, a technical submission, or royal mercy."
+    ],
+    [
+     "You learn to read the fickle crowd politics, playing to the cheaper upper rows for applause."
+    ],
+    [
+     "If you fight with technical brilliance and theatrical flair, the mob will spare your life."
+    ],
+    [
+     "A referee in a white tunic stands ready with a wooden staff to separate locked combatants."
+    ],
+    [
+     "When you take a deep slash across your chest, you drop your weapon and raise one finger."
+    ],
+    [
+     "This signals an appeal for missio, throwing your fate entirely upon the mercy of the sponsor."
+    ],
+    [
+     "The crowd waves white handkerchiefs and roars for your reprieve because you entertained them well."
+    ],
+    [
+     "You walk back to the subterranean dressing rooms nursing deep lacerations and bruised ribs."
+    ],
+    [
+     "Slaves apply soothing herbal compresses of vinegar and honey to seal your gaping knife wounds."
+    ],
+    [
+     "You survive another bloody afternoon, but your body accumulates a terrifying map of scar tissue."
+    ],
+    [
+     "Yet as your fame spreads across Rome's graffiti-covered walls, a bizarre new obsession awaits you."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "84 AD • AGE 25",
+   "name": "Idol of the Pavements",
+   "payoff_headline": "SWEAT AND PERFUME",
+   "short_hook": "Your sweat is sold as perfume.",
+   "fact": "Roman fans bought gladiator sweat mixed with olive oil.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As a celebrated Roman gladiator superstar, your face is painted on tavern walls across the city."
+    ],
+    [
+     "Wealthy aristocratic women bribe guards just to catch a glimpse of you walking through the forum."
+    ],
+    [
+     "Street vendors bottle your discarded training sweat mixed with olive oil and scrapings of dirt."
+    ],
+    [
+     "Patricians buy this bizarre cosmetic elixir to dab behind their ears as an aphrodisiac perfume."
+    ],
+    [
+     "You receive expensive gifts of imported wine, silk tunics, and gold rings from secret admirers."
+    ],
+    [
+     "Children play street games in the alleyways pretending to be you slaying ferocious beasts."
+    ],
+    [
+     "Your sponsor pays you a generous cash bonus for every single victory inside the arena."
+    ],
+    [
+     "You hoard your silver coins in a locked cedar chest hidden beneath your barracks cot."
+    ],
+    [
+     "Fame brings immense wealth, but it also paints a giant target on your scarred back."
+    ],
+    [
+     "Rival stables plot your downfall, slipping laxatives into your communal soup kettle before games."
+    ],
+    [
+     "You must taste-test every meal with meticulous paranoia while checking your bedroom door latches."
+    ],
+    [
+     "A corrupt senator approaches you with a massive bribe to intentionally throw tomorrow's match."
+    ],
+    [
+     "If you refuse his gold, he threatens to frame you for treason against the reigning emperor."
+    ],
+    [
+     "You stare at the bag of heavy coins on the table, knowing your next choice is fatal."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "88 AD • AGE 29",
+   "name": "The Veteran's Choice",
+   "payoff_headline": "FIGHT OR BUY FREEDOM",
+   "short_hook": "Facing the ultimate high-stakes dilemma.",
+   "fact": "Top fighters could buy their freedom with prize money.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As a battle-hardened veteran gladiator, you face the most dangerous political dilemma of your life."
+    ],
+    [
+     "You have accumulated enough prize money in your secret chest to purchase your legal freedom."
+    ],
+    [
+     "However, your lanista begs you to stay on contract for one final high-profile imperial exhibition."
+    ],
+    [
+     "He promises you a massive cut of the gate receipts and a personal villa in the countryside."
+    ],
+    [
+     "If you demand your manumission papers today, you risk angering a powerful political patron."
+    ],
+    [
+     "If you step into the arena one more time, a stray blade could end your life before retirement."
+    ],
+    [
+     "You pace your stone cell through the dead of night, weighing silver against your breath."
+    ],
+    [
+     "Dawn breaks with the sound of trumpets echoing across the barracks courtyard for morning muster."
+    ],
+    [
+     "You march into the lanista's private office, placing your heavy coin chest on the desk."
+    ],
+    [
+     "You slam your fists down and demand your freedom papers according to ancient gladiatorial law."
+    ],
+    [
+     "The lanista narrows his eyes, weighs your coins, and finally signs the official parchment release."
+    ],
+    [
+     "Your heart pounds as you realize you are no longer legally a piece of property."
+    ],
+    [
+     "You step outside the iron gates into the Roman sunshine as a completely free citizen."
+    ],
+    [
+     "Yet your fighting days are not quite finished, because an unexpected imperial summons arrives."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "91 AD • AGE 32",
+   "name": "The Rudis and Retirement",
+   "payoff_headline": "WOODEN SWORD OF FREEDOM",
+   "short_hook": "Earning the wooden rudis sword.",
+   "fact": "The rudis was a wooden sword symbol of retirement.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As a retired gladiator master trainer, the emperor himself honors you with the sacred rudis."
+    ],
+    [
+     "The emperor steps into your training school and hands you a polished wooden practice sword."
+    ],
+    [
+     "This carved wooden wand symbolizes your absolute, permanent exemption from arena combat."
+    ],
+    [
+     "You hang your sharp steel gladius above your hearth as a relic of a violent past."
+    ],
+    [
+     "Recruits now bow respectfully when you walk through the training yards of the ludus."
+    ],
+    [
+     "You teach young novices how to parry thrusts, throw shields, and read opponents' eyes."
+    ],
+    [
+     "Your body aches with chronic arthritis from dozens of poorly healed bone fractures."
+    ],
+    [
+     "Yet you sleep peacefully on a soft wool mattress inside your own private suburban villa."
+    ],
+    [
+     "You own slaves, vineyards in Campania, and a bustling tavern near the city gates."
+    ],
+    [
+     "Citizens recognize your scarred visage on the street and tip their togas in quiet awe."
+    ],
+    [
+     "You survived the chains, the barley diet, the trapdoors, and the blood-soaked sands."
+    ],
+    [
+     "Statisticians note that less than five percent of all captured slaves ever achieve this milestone."
+    ],
+    [
+     "You pour a cup of Falernian wine, raise it to the setting sun, and toast your survival."
+    ],
+    [
+     "But across the city in London, another young soul is waking up to an entirely different trap."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 8,
+   "tag": "NEXT LIFE",
+   "name": "Would you have survived?",
+   "lines": [
+    [
+     "You beat impossible odds to die an old, wealthy man—drop your survival score in the comments."
+    ],
+    [
+     "Next, step into soot and darkness as a Victorian Chimney Sweep."
+    ]
+   ]
+  }
+ ]
+}

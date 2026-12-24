@@ -8,5 +8,15 @@
   "asset_id": 935045794,
   "size_mb": 115.6,
   "created_at": "2026-12-24T14:44:49Z"
+ },
+ {
+  "episode": 12,
+  "slug": "roman-gladiator",
+  "title": "Your Life As a Roman Gladiator: 10 Years to Freedom",
+  "ep_dir": "episodes/ep12-roman-gladiator",
+  "asset": "ep12-roman-gladiator.tar.gz",
+  "asset_id": 935581999,
+  "size_mb": 118.3,
+  "created_at": "2026-12-24T16:36:51Z"
  }
 ]

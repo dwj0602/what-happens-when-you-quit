@@ -1,0 +1,77 @@
+{
+ "es": {
+  "title": "Tu vida como gladiador romano: 10 años hasta la libertad",
+  "intro": "Grilletes de hierro muerden tus tobillos lacerados mientras cincuenta mil romanos gritan pidiendo tu sangre. Eres un gladiador y mañana pisas la arena roja del Coliseo.",
+  "chapters": [
+   "Apertura en frío",
+   "Vendido con cadenas",
+   "El cuartel Ludus",
+   "Primer sangre en el Coliseo",
+   "Las matemáticas de sobrevivir",
+   "Ídolo de las calles",
+   "La elección del veterano",
+   "El rudis y el retiro",
+   "¿Habrías sobrevivido?"
+  ]
+ },
+ "pt": {
+  "title": "Sua vida como gladiador romano: 10 anos até a liberdade",
+  "intro": "Grilhões de ferro cortam seus tornozelos machucados enquanto cinquenta mil romanos gritam por sangue. Você é um gladiador e amanhã pisa na areia vermelha do Coliseu.",
+  "chapters": [
+   "Abertura fria",
+   "Vendido em correntes",
+   "O quartel Ludus",
+   "Primeiro sangue no Coliseu",
+   "A matemática da sobrevivência",
+   "Ídolo das ruas",
+   "A escolha do veterano",
+   "O rudis e a aposentadoria",
+   "Você teria sobrevivido?"
+  ]
+ },
+ "hi": {
+  "title": "एक रोमन ग्लेadiator के रूप में आपका जीवन: आज़ादी के 10 साल",
+  "intro": "लोहे की बेड़ियाँ आपके छिलके हुए टखनों में चुभती हैं जबकि पचास हज़ार रोमन आपके खून के लिए चिल्ला रहे हैं। आप एक ग्लेadiator हैं, और कल आप कोलोसियम की लाल रेत पर कदम रखते हैं।",
+  "chapters": [
+   "कोल्ड ओपन",
+   "जंजीरों में बेचा गया",
+   "लुडस बैरैक",
+   "पहला खून कोलोसियम में",
+   "जीवित रहने का गणित",
+   "गलियों का मूर्ति",
+   "वेटरन की पसंद",
+   "रुडिस और सेवानिवृत्ति",
+   "क्या आप जीवित बचते?"
+  ]
+ },
+ "fr": {
+  "title": "Votre vie de gladiateur romain : 10 ans jusqu'à la liberté",
+  "intro": "Des entraves en fer mordent vos chevilles à vif tandis que cinquante mille Romains hurlent pour votre sang. Vous êtes un gladiateur, et demain vous foulerez le sable rouge du Colisée.",
+  "chapters": [
+   "Scène d'ouverture",
+   "Vendu en chaînes",
+   "La caserne du Ludus",
+   "Premier sang au Colisée",
+   "Les maths de la survie",
+   "Idole des pavés",
+   "Le choix du vétéran",
+   "Le rudis et la retraite",
+   "Auriez-vous survécu ?"
+  ]
+ },
+ "de": {
+  "title": "Dein Leben als römischer Gladiator: 10 Jahre bis zur Freiheit",
+  "intro": "Eiserne Fesseln schneiden in deine wunden Fußknöchel, während fünfzigtausend Römer nach deinem Blut schreien. Du bist ein Gladiator, und morgen betrittst du den roten Sand des Kolosseums.",
+  "chapters": [
+   "Kalter Einstieg",
+   "In Ketten verkauft",
+   "Die Ludus-Kaserne",
+   "Erstes Blut im Kolosseum",
+   "Die Mathematik des Überlebens",
+   "Idol der Straßen",
+   "Die Wahl des Veteranen",
+   "Das Rudis und der Ruhestand",
+   "Hättest du überlebt?"
+  ]
+ }
+}
