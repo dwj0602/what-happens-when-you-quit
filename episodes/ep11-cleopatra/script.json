@@ -1,0 +1,373 @@
+{
+ "episode": 11,
+ "slug": "cleopatra",
+ "topic": "Cleopatra",
+ "title": "Your Life As Cleopatra: The Last Queen of the Nile",
+ "short_kicker": "BRIBING THE DESERT",
+ "next_topic": "a Roman Gladiator Who Actually Survived",
+ "shorts": [
+  "c1",
+  "c3",
+  "c5",
+  "c6",
+  "c7"
+ ],
+ "thumb": {
+  "word": "QUEEN OF EGYPT",
+  "badge": "51-30 BC",
+  "archetype": "",
+  "landmark": ""
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Cold Open",
+   "lines": [
+    [
+     "You roll across the dusty floor inside a rough linen sack, tied shut with thick hemp rope."
+    ],
+    [
+     "Outside this canvas tomb, the most powerful man in Rome is about to decide whether you live or die."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "51 BC • AGE 18",
+   "name": "The Marble Cage",
+   "payoff_headline": "PALACE OF VIPERS",
+   "short_hook": "Speaking nine languages to survive siblings.",
+   "lines": [
+    [
+     "As the young queen Cleopatra, you walk the gleaming marble halls of the Alexandria palace under a heavy, oppressive silence."
+    ],
+    [
+     "You are only eighteen years old, but you already speak nine languages fluently, reading Greek, Egyptian, and Persian with ease."
+    ],
+    [
+     "Your father Auletes is dead, leaving the Ptolemaic throne to you and your ten-year-old brother Ptolemy the Thirteenth."
+    ],
+    [
+     "Court eunuchs and greedy generals whisper in the shadows, trading poisoned wine for political favors."
+    ],
+    [
+     "You watch your back at every banquet, knowing your own flesh and blood are plotting your immediate execution."
+    ],
+    [
+     "Your brother's regents want absolute control, and your royal crown sits precariously over a pool of shifting blood."
+    ],
+    [
+     "Grain ships sit idle in the Great Harbor while civil war brews in the crowded streets outside."
+    ],
+    [
+     "You sit on the golden throne holding a cedar stylus, drafting royal decrees while assassins sharpen daggers in the courtyard."
+    ],
+    [
+     "Every servant who tastes your food is a potential traitor hired by the inner circle."
+    ],
+    [
+     "You refuse to become another forgotten princess in a long line of murdered royalty."
+    ],
+    [
+     "History demands that you outsmart your own family or perish in the sands of Egypt."
+    ],
+    [
+     "But before the new moon rises, palace guards kick open your bedroom doors with drawn swords."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "48 BC • AGE 21",
+   "name": "Exile in the Sand",
+   "payoff_headline": "BANISHED TO THE WASTELAND",
+   "short_hook": "Escaping assassination into the burning desert.",
+   "lines": [
+    [
+     "As Cleopatra in exile, you flee the marble opulence of Alexandria for the blistering wastes of the Arabian desert."
+    ],
+    [
+     "Your ten-year-old brother-husband has stripped you of your crown and forced you out at swordpoint."
+    ],
+    [
+     "You ride a dusty Arabian stallion through scorching winds, your skin burning beneath heavy woolen headscarves."
+    ],
+    [
+     "Loyal mercenaries and surviving guards form a protective circle around your makeshift canvas tent each night."
+    ],
+    [
+     "You survive on lukewarm goat milk and sun-baked flatbread while raising an army of desert nomads."
+    ],
+    [
+     "Word reaches your campfire that Pompey the Great has been murdered on the shores of Egypt by your brother's men."
+    ],
+    [
+     "Rome's conquering general Julius Caesar has just landed in Alexandria with four thousand elite legionnaires."
+    ],
+    [
+     "You stare into the flickering campfire coals, weighing a desperate and terrifying gamble."
+    ],
+    [
+     "Do you stay in the desert gathering more troops, or sneak right past your brother's guards into Caesar's palace?"
+    ],
+    [
+     "Choosing the stealth route, you pack yourself into a cargo sack and hire a trusted merchant to smuggle you."
+    ],
+    [
+     "If Caesar's guards catch you, they will toss your bound body straight into the Mediterranean Sea."
+    ],
+    [
+     "Yet as the sack lands heavily on a marble floor inside the palace, the greatest gamble of your life begins."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "48 BC • AGE 21",
+   "name": "The Linen Sack",
+   "payoff_headline": "FACE TO FACE WITH CAESAR",
+   "short_hook": "Smuggled inside a sack to meet Caesar.",
+   "lines": [
+    [
+     "As Cleopatra meeting Julius Caesar, you tumble out of rough brown linen right onto the mosaic floor of his private quarters."
+    ],
+    [
+     "The fifty-two-year-old Roman dictator looks down in stunned silence at the disheveled twenty-one-year-old queen."
+    ],
+    [
+     "You brush the dust from your linen gown, lift your chin, and speak to him in flawless Latin."
+    ],
+    [
+     "Instead of ordering his guards to throw you out, Caesar is utterly captivated by your sharp intellect and fearless wit."
+    ],
+    [
+     "You spend the entire night locked in discussion, mapping out military strategy and sharing vast Egyptian history."
+    ],
+    [
+     "By morning, Caesar realizes you are the only true ruler capable of stabilizing the fractured breadbasket of Rome."
+    ],
+    [
+     "When your young brother bursts into the palace demanding answers, Caesar orders him back to his own quarters."
+    ],
+    [
+     "Rioters surround the royal palace the next day, setting fire to the ancient docks and pelting Roman shields with stones."
+    ],
+    [
+     "You and Caesar fight for your lives behind barricaded doors during the brutal Alexandrian War."
+    ],
+    [
+     "Roman reinforcements finally break through the harbor blockade, crushing your brother's forces in the Nile delta."
+    ],
+    [
+     "Ptolemy the Thirteenth drowns in the muddy river waters, weighed down by his own heavy golden armor."
+    ],
+    [
+     "You now sit securely upon the throne of Egypt, but Roman politics will soon drag you into deeper waters."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "46-44 BC • AGE 23-25",
+   "name": "Golden Barge in Rome",
+   "payoff_headline": "QUEEN OF THE TIBER",
+   "short_hook": "Sailing into Rome as Caesar's scandalous queen.",
+   "lines": [
+    [
+     "As Queen Cleopatra visiting Rome, you glide down the Tiber River on a magnificent golden barge draped in purple silk."
+    ],
+    [
+     "Roman senators peer from marble balconies with bitter jealousy, whispering insults about foreign queens and corrupted morals."
+    ],
+    [
+     "You bring your infant son Caesarion with you, claiming he is the biological flesh and blood of Julius Caesar."
+    ],
+    [
+     "Caesar installs you in a lavish villa outside the city walls, defying conservative Roman tradition at every turn."
+    ],
+    [
+     "Crowds gather daily to marvel at your exotic pearls, your braided hair, and your absolute royal authority."
+    ],
+    [
+     "You introduce sophisticated Egyptian mathematics and calendar reforms to the bewildered Roman scholars."
+    ],
+    [
+     "Then, on the Ides of March in 44 BC, the impossible happens right before your eyes."
+    ],
+    [
+     "Senators with concealed daggers plunge steel into Julius Caesar at the Theater of Pompey, leaving him dead on the floor."
+    ],
+    [
+     "Panic erupts across the Forum as assassins wave bloody daggers and call for liberty across the cobblestones."
+    ],
+    [
+     "You pack your royal baggage in the dead of night, slipping away from Rome before the mob turns on you."
+    ],
+    [
+     "Your golden dream on the Tiber has turned into a nightmare of smoking ruins and political backstabbing."
+    ],
+    [
+     "You stare across the deck of your returning ship, knowing a new Roman warlord is already hunting you."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "41 BC • AGE 28",
+   "name": "The Golden Meeting",
+   "payoff_headline": "ENTER MARK ANTONY",
+   "short_hook": "Seducing Mark Antony on a golden barge.",
+   "lines": [
+    [
+     "As Cleopatra waiting in Tarsus, you orchestrate a theatrical entrance that will echo through the corridors of history."
+    ],
+    [
+     "Mark Antony, the powerful triumvir of Rome, summons you to answer for your lack of support during the civil wars."
+    ],
+    [
+     "Instead of coming as a humble petitioner, you sail up the Cydnus River dressed as the goddess Aphrodite."
+    ],
+    [
+     "Your ship features purple sails, silver oars that stroke to the rhythm of flutes, and fragrant clouds of burning incense."
+    ],
+    [
+     "Antony sits alone in the public square, abandoned by his crowd as every citizen rushes to the riverbank to watch you."
+    ],
+    [
+     "When he invites you to dinner, you host a banquet so breathtakingly lavish that he is instantly mesmerized."
+    ],
+    [
+     "You charm him with your quick wit, your fluent Greek, and your dazzling display of wealth and confidence."
+    ],
+    [
+     "Over the next decade, you and Antony forge a legendary political and romantic alliance in the heart of Alexandria."
+    ],
+    [
+     "You bear him three children and shower his legions with Egyptian gold, wheat, and military supplies."
+    ],
+    [
+     "Yet back in Rome, Antony's bitter rival Octavian uses your relationship as fuel for an unprecedented propaganda war."
+    ],
+    [
+     "Senate decrees brand you an evil eastern sorceress who has bewitched Rome's finest general."
+    ],
+    [
+     "War fleets gather across the Mediterranean, and the ultimate showdown between East and West is about to detonate."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "31 BC • AGE 38",
+   "name": "Catastrophe at Actium",
+   "payoff_headline": "THE BURNING FLEET",
+   "short_hook": "Fleeing the disastrous naval battle of Actium.",
+   "lines": [
+    [
+     "As Cleopatra at the Battle of Actium, you watch your grand naval alliance tear itself apart on the open sea."
+    ],
+    [
+     "Octavian's nimble warships ram your heavy Egyptian galleys while flaming arrows rain down on the panic-stricken decks."
+    ],
+    [
+     "Confusion spreads among your captains as thick black smoke blots out the glaring Mediterranean sun."
+    ],
+    [
+     "Seeing the battle hopelessly lost, you order your flagship to hoist its purple sails and break through the enemy line."
+    ],
+    [
+     "Mark Antony abandons his flagship mid-combat to follow your vessel into the open waters of the Egyptian retreat."
+    ],
+    [
+     "You sail back into Alexandria under the guise of victory, hiding the grim reality of your shattered fleet from the citizens."
+    ],
+    [
+     "Octavian's victorious legions march relentlessly through the Middle East, closing the net around your capital city."
+    ],
+    [
+     "Your former allies surrender one by one, leaving you and Antony isolated in the royal palace."
+    ],
+    [
+     "You construct a magnificent mausoleum filled with gold, ivory, and precious cedar wood, stacking piles of kindling inside."
+    ],
+    [
+     "False rumors reach Antony that you have already taken your own life inside the stone tomb."
+    ],
+    [
+     "In deep despair, Antony drives his own sword into his stomach, collapsing in a pool of his own blood."
+    ],
+    [
+     "Guards carry the dying general into your mausoleum, where he breathes his last breath in your shaking arms."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "30 BC • AGE 39",
+   "name": "The Final Hour",
+   "payoff_headline": "THE ASP'S VENOM",
+   "short_hook": "Outsmarting Octavian in the final hour.",
+   "lines": [
+    [
+     "As Cleopatra facing Octavian's victorious army, you stand inside your stone mausoleum refusing to become a Roman trophy."
+    ],
+    [
+     "Octavian's soldiers break through a high second-story window, wrestling you to the floor and stripping away your weapons."
+    ],
+    [
+     "You are placed under heavy guard, learning that Octavian plans to parade you through the streets of Rome in chains."
+    ],
+    [
+     "You smile bitterly, knowing a Ptolemaic queen will never walk in shackles behind a Roman chariot."
+    ],
+    [
+     "You request one final audience at Antony's tomb, leaving guards waiting outside the heavy wooden doors."
+    ],
+    [
+     "A humble peasant sneaks past the checkpoint carrying a woven fig basket filled with fresh, green Mediterranean figs."
+    ],
+    [
+     "Inside that heavy basket, coiled beneath the sweet fruit, rests an Egyptian asp with deadly venom."
+    ],
+    [
+     "You write a final letter to Octavian asking to be buried alongside Mark Antony in the same stone tomb."
+    ],
+    [
+     "When Roman guards kick open the doors of your chamber, they find you lying lifeless on a golden couch."
+    ],
+    [
+     "Your faithful handmaidens are dying beside you, and two tiny puncture marks adorn your royal arm."
+    ],
+    [
+     "Octavian rushes into the room in horror, realizing your final escape has beaten his greatest triumph."
+    ],
+    [
+     "The Ptolemaic dynasty ends in absolute silence, and the legend of the Queen of the Nile is born."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 8,
+   "tag": "NEXT LIFE",
+   "name": "Would you have survived?",
+   "lines": [
+    [
+     "You ruled an empire of sand and marble, outsmarting emperors until the very end."
+    ],
+    [
+     "Next, step into the sandals of a Roman Gladiator Who Actually Survived."
+    ]
+   ]
+  }
+ ]
+}

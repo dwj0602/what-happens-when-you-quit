@@ -1,0 +1,77 @@
+{
+ "es": {
+  "title": "Tu vida como Cleopatra: La última reina del Nilo",
+  "intro": "Rodaras por el suelo polvoriento dentro de un saco de lino áspero, atado con una gruesa cuerda de cáñamo. Fuera de esta tumba de lona, el hombre más poderoso de Roma está a punto de decidir si vives o mueres.",
+  "chapters": [
+   "Apertura en frío",
+   "La jaula de mármol",
+   "Exilio en la arena",
+   "El saco de lino",
+   "Barcaza de oro en Roma",
+   "El encuentro dorado",
+   "Catástrofe en Accio",
+   "La hora final",
+   "¿Habrías sobrevivido?"
+  ]
+ },
+ "pt": {
+  "title": "Sua vida como Cleópatra: A última rainha do Nilo",
+  "intro": "Você rola pelo chão empoeirado dentro de um saco de linho áspero, amarrado com uma corda grossa de cânhamo. Fora desta tumba de lona, o homem mais poderoso de Roma está prestes a decidir se você vive ou morre.",
+  "chapters": [
+   "Abertura fria",
+   "A gaiola de mármore",
+   "Exílio na areia",
+   "O saco de linho",
+   "Barcaça de ouro em Roma",
+   "O encontro dourado",
+   "Catástrofe em Ácio",
+   "A hora final",
+   "Você teria sobrevivido?"
+  ]
+ },
+ "hi": {
+  "title": "क्लियोपेट्र के रूप में आपका जीवन: नील नदी की अंतिम रानी",
+  "intro": "आप मोटे भांग के रस्सी से बंधे एक खुरदरे लिनेन के बोरे के अंदर धूल भरी फर्श पर लुढ़कते हैं। इस कैनवास की कब्र के बाहर, रोम का सबसे शक्तिशाली व्यक्ति यह तय करने वाला है कि आप जिएंगे या मरेंगे।",
+  "chapters": [
+   "कोल्ड ओपन",
+   "संगमरमर का पिंजरा",
+   "रेत में निर्वासन",
+   "लिनेन का बोरा",
+   "रोम में सोने की नाव",
+   "स्वर्ण बैठक",
+   "एक्टियम की तबाही",
+   "अंतिम घंटा",
+   "क्या आप बच जाते?"
+  ]
+ },
+ "fr": {
+  "title": "Votre vie en tant que Cléopâtre : La dernière reine du Nil",
+  "intro": "Vous roulez sur le sol poussiéreux à l'intérieur d'un sac en lin grossier, fermé par une épaisse corde de chanvre. En dehors de cette tombe de toile, l'homme le plus puissant de Rome s'apprête à décider si vous vivez ou mourrez.",
+  "chapters": [
+   "Ouverture à froid",
+   "La cage de marbre",
+   "Exil dans le sable",
+   "Le sac en lin",
+   "Barge dorée à Rome",
+   "La rencontre dorée",
+   "Catastrophe à Actium",
+   "L'heure finale",
+   "Auriez-vous survécu ?"
+  ]
+ },
+ "de": {
+  "title": "Dein Leben als Kleopatra: Die letzte Königin des Nils",
+  "intro": "Du rollst über den staubigen Boden in einem groben Leinenesack, der mit dickem Hanfseil verschlossen ist. Vor diesem Leinentumor ist der mächtigste Mann Roms im Begriff zu entscheiden, ob du lebst oder stirbst.",
+  "chapters": [
+   "Kalter Einstieg",
+   "Der Marmorkäfig",
+   "Exil im Sand",
+   "Der Leinensack",
+   "Goldene Barke in Rom",
+   "Das goldene Treffen",
+   "Katastrophe von Actium",
+   "Die letzte Stunde",
+   "Hättest du überlebt?"
+  ]
+ }
+}
