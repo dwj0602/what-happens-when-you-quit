@@ -1,0 +1,417 @@
+{
+ "episode": 14,
+ "slug": "genghis-khan",
+ "topic": "Genghis Khan",
+ "title": "Your Life As Genghis Khan: From Frozen River Exile to Master of the World",
+ "short_kicker": "BORN IN BLOOD, FORGED ON THE STEPPE",
+ "next_topic": "a Black Death Plague Doctor",
+ "shorts": [
+  "c1",
+  "c2",
+  "c3",
+  "c4",
+  "c5"
+ ],
+ "thumb": {
+  "word": "CONQUER THE WORLD",
+  "badge": "1162 - 1227 AD",
+  "archetype": "",
+  "landmark": ""
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Cold Open",
+   "lines": [
+    [
+     "You are Genghis Khan, clutching a dark, coagulated blood clot in your tiny newborn fist."
+    ],
+    [
+     "Before you take your first breath, the brutal Mongolian steppe demands your absolute survival."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "1162 • AGE 0",
+   "name": "The Blood Clot Birth",
+   "payoff_headline": "BORN TO CONQUER",
+   "short_hook": "Born clutching a bloody clot.",
+   "fact": "Temujin was born holding a blood clot in his fist in 1162.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As Temujin, future Genghis Khan, you emerge screaming into the freezing gales of the Onon River in 1162."
+    ],
+    [
+     "Your mother Hoelun stares in absolute awe at the heavy dark blood clutched tightly inside your right palm."
+    ],
+    [
+     "Local shamans whisper among themselves, declaring it a terrifying omen of a destined warrior king."
+    ],
+    [
+     "You are wrapped in coarse animal pelts while howling winter winds batter the fragile felt yurt walls."
+    ],
+    [
+     "Your father Yesugei proudly names you after a defeated Tatar chieftain he captured just moments before."
+    ],
+    [
+     "You grow up running across endless seas of golden grass, chasing wild hares with miniature wooden bows."
+    ],
+    [
+     "You learn to ride a shaggy Mongolian pony before your tiny legs can even reach its stirrups."
+    ],
+    [
+     "Every single day is a grueling test of balance, endurance, and raw instinct against the elements."
+    ],
+    [
+     "You share horse milk wine and roasted mutton with your growing family around a glowing dung fire."
+    ],
+    [
+     "You believe your father's fierce reputation will protect you from every looming danger on the horizon."
+    ],
+    [
+     "You are completely unaware that political poison is already brewing among rival tribes far across the plain."
+    ],
+    [
+     "But before you reach your tenth birthday, a poisoned bowl of fermented milk changes your entire universe."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "1171 • AGE 9",
+   "name": "Abandoned on the Steppe",
+   "payoff_headline": "LEFT TO STARVE",
+   "short_hook": "Abandoned by your own tribe.",
+   "fact": "The Tayichi'ud tribe abandoned Hoelun and her children after Yesugei died.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As the young Genghis Khan, you watch your father writhe in agonizing pain after dining with hostile Tatars."
+    ],
+    [
+     "Yesugei gasps his final breaths, leaving you, your mother, and your siblings utterly defenseless and alone."
+    ],
+    [
+     "The fierce Tayichi'ud clan promptly strips away your family's horses, livestock, and felt tents overnight."
+    ],
+    [
+     "Chieftain Targutai declares you all worthless burdens and abandons you to die on the frozen steppe."
+    ],
+    [
+     "You watch their long horse processions vanish into the dust while your mother desperately raises a standard."
+    ],
+    [
+     "That standard features horse tails flying high, urging remaining loyal followers to stay beside your family."
+    ],
+    [
+     "Almost everyone turns their backs, riding away until only a tiny handful of faithful souls remain."
+    ],
+    [
+     "You scavenge for wild roots, dig up frozen rodent burrows, and hunt tiny marmots just to stay alive."
+    ],
+    [
+     "You and your brothers constantly fight over scraps of bird meat, learning the harsh reality of hunger."
+    ],
+    [
+     "You learn that friendship on the steppe is fleeting, but sheer stubborn endurance keeps your heart beating."
+    ],
+    [
+     "You grow lean, mean, and fiercely protective of your younger half-brother Bekter during bitter daily disputes."
+    ],
+    [
+     "But when Bekter steals your catch from a riverbank, your growing rage sets off a fatal family showdown."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "1178 • AGE 16",
+   "name": "The Wooden Cangue Collar",
+   "payoff_headline": "ESCAPING THE CANGUE",
+   "short_hook": "Locked inside a heavy wooden cangue.",
+   "fact": "Temujin escaped captivity wearing a heavy wooden neck collar in 1178.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "As the teenage Genghis Khan, you hide in the rugged Burkhan Khaldun mountains to evade enemy search parties."
+    ],
+    [
+     "Vengeful Tayichi'ud warriors finally track your tracks through the snow and swarm your mountain hideout."
+    ],
+    [
+     "You are dragged from the thickets in heavy chains and locked inside a brutal wooden cangue neck collar."
+    ],
+    [
+     "This massive wooden board clamps your wrists and neck tight, preventing you from feeding yourself or lying down."
+    ],
+    [
+     "You are paraded from camp to camp as a public spectacle of humiliation while mocking children throw stones."
+    ],
+    [
+     "You memorize every guard's patrol route, noting when fatigue overtakes their drowsy, flickering campfires."
+    ],
+    [
+     "During a chaotic night feast filled with fermented mare's milk, the distracted guards let their guard down."
+    ],
+    [
+     "You slam the heavy wooden cangue directly onto a sleeping guard's head, crushing his skull in the dark."
+    ],
+    [
+     "You sprint blindly toward the freezing Onon River with the heavy wooden collar still locked to your arms."
+    ],
+    [
+     "You plunge into the icy current, letting the water carry your submerged body away from searching torchlight."
+    ],
+    [
+     "You wedge yourself deep beneath a tangle of submerged river reeds, breathing through a hollow hollow reed."
+    ],
+    [
+     "Hours later, a sympathetic herdsman finds you half-drowned, smashes the wooden collar, and gives you a horse."
+    ],
+    [
+     "You ride back toward your mother's camp, vowing that no man will ever cage you again."
+    ],
+    [
+     "Yet your enemies are already organizing a massive raid to steal your newly won bride Borte away."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "1184 • AGE 22",
+   "name": "Rescuing Borte",
+   "payoff_headline": "WARRIOR DIPLOMACY",
+   "short_hook": "Riding hard to rescue your wife.",
+   "fact": "Temujin allied with Jamukha and Toghrul Khan to rescue Borte from the Merkits.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "As the rising Genghis Khan, you return home to find your encampment burned to blackened ash by Merkit riders."
+    ],
+    [
+     "Your beloved wife Borte has been kidnapped and given away as a war prize to a rival chieftain."
+    ],
+    [
+     "You refuse to accept this devastating loss and ride hard across the mountains to seek powerful alliances."
+    ],
+    [
+     "You approach your childhood blood brother Jamukha and your father's old ally Toghrul Khan for help."
+    ],
+    [
+     "You forge a massive coalition of hardened steppe warriors, promising them absolute loyalty and rich spoils."
+    ],
+    [
+     "You lead a surprise nocturnal cavalry assault directly into the sleeping Merkit river valley camp."
+    ],
+    [
+     "Tents shatter under thundering hooves as your warriors sweep through the settlement with blazing torches."
+    ],
+    [
+     "You frantically search every fleeing crowd until you spot Borte calling out your name in the dark."
+    ],
+    [
+     "You lift her onto your saddle, pressing your forehead against hers as tears cut through soot on your cheeks."
+    ],
+    [
+     "This daring rescue catapults your reputation across the entire Mongolian plateau as a leader of destiny."
+    ],
+    [
+     "Instead of dividing captured plunder by noble birth, you distribute weapons and horses purely based on merit."
+    ],
+    [
+     "Thousands of ambitious young warriors flock to your banner, abandoning their traditional aristocratic clans."
+    ],
+    [
+     "This radical shift makes you fiercely popular among common herdsmen but deeply dangerous to old lords."
+    ],
+    [
+     "Before long, a bitter ideological split with your lifelong blood brother Jamukha tears the steppe apart."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "1206 • AGE 44",
+   "name": "Crowned Khagan",
+   "payoff_headline": "HAIL THE KHAGAN",
+   "short_hook": "Uniting every warring steppe tribe.",
+   "fact": "Temujin was proclaimed Genghis Khan, universal ruler, at the 1206 Kurultai.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As the newly crowned Genghis Khan, you stand atop a grassy hill as thousands of warriors roar your name."
+    ],
+    [
+     "It is the year 1206, and the great Kurultai council has officially united every single warring nomadic clan."
+    ],
+    [
+     "A holy shaman named Kokochu steps forward, declaring that heaven itself has ordained you universal ruler."
+    ],
+    [
+     "You raise your hands toward the endless blue sky, accepting the sacred title of Genghis Khan."
+    ],
+    [
+     "You abolish old tribal blood feuds, replacing ancient chaos with a strict new legal code called the Yassa."
+    ],
+    [
+     "You establish an elite imperial bodyguard corps, selecting the bravest sons of commoners and nobles alike."
+    ],
+    [
+     "You organize your unstoppable cavalry units into decimal squads of tens, hundreds, thousands, and tumens."
+    ],
+    [
+     "Communication lines span thousands of miles through the ingenious Yam relay station network of galloping riders."
+    ],
+    [
+     "Merit rules above all else; your greatest generals are former shepherds who proved their brilliance in battle."
+    ],
+    [
+     "You gaze south toward the massive, walled empires of China, knowing your nomadic confederation needs room to grow."
+    ],
+    [
+     "Your horse archers practice daily maneuvers until they can hit galloping targets with deadly precision."
+    ],
+    [
+     "You order the creation of a written Mongolian script using the Uighur alphabet to record laws and decrees."
+    ],
+    [
+     "The fractured tribes of the steppe are now a singular, perfectly coordinated military juggernaut."
+    ],
+    [
+     "Yet your diplomatic overtures to the wealthy Khwarazmian Empire to the west are about to be violently rejected."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "1219 • AGE 57",
+   "name": "The Khwarazmian Vengeance",
+   "payoff_headline": "UNSTOPPABLE WRATH",
+   "short_hook": "Avenging slaughtered envoys in Persia.",
+   "fact": "Genghis Khan invaded the Khwarazmian Empire after his trade caravan was massacred.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As the veteran Genghis Khan, you stare in cold fury at a caravan leader carrying the shaved heads of your envoys."
+    ],
+    [
+     "Shah Muhammad of the Khwarazmian Empire murdered your trade merchants and insulted your peaceful embassies."
+    ],
+    [
+     "You climb the Burkhan Khaldun mountain alone to pray for three days and nights to the eternal sky god Tengri."
+    ],
+    [
+     "You descend the mountain with absolute clarity, unleashing a tidal wave of two hundred thousand horsemen."
+    ],
+    [
+     "You shatter the great Silk Road cities of Bukhara and Samarkand with terrifying psychological warfare."
+    ],
+    [
+     "You force captured enemy civilians to march ahead of your frontline troops to absorb defending arrow fire."
+    ],
+    [
+     "Engineers captured from conquered Chinese cities build massive catapults and battering rams on the spot."
+    ],
+    [
+     "You flood entire fertile river valleys, turning once-glorious desert oases into muddy wasteland graveyards."
+    ],
+    [
+     "Shah Muhammad flees in absolute terror across the Caspian Sea, dying a broken fugitive on a tiny island."
+    ],
+    [
+     "You ride through the grand plazas of defeated Persian cities, proclaiming yourself the Scourge of God."
+    ],
+    [
+     "Caravans can now travel safely from China to Europe under the ironclad peace of the Pax Mongolica."
+    ],
+    [
+     "You send your brilliant generals Subutai and Jebe on an epic reconnaissance raid deep into Russian lands."
+    ],
+    [
+     "Your vast empire now stretches from the Yellow Sea all the way to the gates of Eastern Europe."
+    ],
+    [
+     "But back on the dusty campaign trail, old age catches up with your battle-hardened body during the Tangut war."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "1227 • AGE 65",
+   "name": "The Secret Burial",
+   "payoff_headline": "VANISHED FOREVER",
+   "short_hook": "Taking your burial secret to death.",
+   "fact": "Genghis Khan died in August 1227 during the campaign against the Western Xia.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As the aging Genghis Khan, you feel your strength fading fast after falling from your horse during a hunt."
+    ],
+    [
+     "Fever racks your weathered body as your final campaign against the stubborn Tangut kingdom nears its end."
+    ],
+    [
+     "You summon your sons and generals to your bedside, laying out final instructions for ruling the empire."
+    ],
+    [
+     "You remind them that an empire conquered on horseback cannot be easily governed from a golden throne."
+    ],
+    [
+     "You pass away quietly in August 1227, leaving behind a realm larger than the entire Roman Empire."
+    ],
+    [
+     "Your loyal honor guards place your body on a simple wooden cart, beginning a silent, sorrowful journey home."
+    ],
+    [
+     "Every single living soul encountered along the funeral procession route is quietly executed to keep the route secret."
+    ],
+    [
+     "Your remains are buried in an unmarked grave deep in the remote, wind-swept Burkhan Khaldun mountains."
+    ],
+    [
+     "A thousand galloping horses trample the burial site until the earth is completely smooth and indistinguishable."
+    ],
+    [
+     "Two thousand mourning guards execute anyone who witnessed the funeral before riding off in different directions."
+    ],
+    [
+     "A forest of trees is deliberately planted over the sacred site so nature conceals your tomb for eternity."
+    ],
+    [
+     "To this day, your exact resting place remains one of history's greatest, most impenetrable mysteries."
+    ],
+    [
+     "Your bloodline goes on to conquer half the known world, creating the largest contiguous land empire ever seen."
+    ],
+    [
+     "You started life as a starving outcast on the Onon River and died as the undisputed master of Eurasia."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 8,
+   "tag": "NEXT LIFE",
+   "name": "Would you have survived?",
+   "lines": [
+    [
+     "You forged an empire from blood and bone, leaving a legacy that still echoes across the modern world. Drop your thoughts in the comments."
+    ],
+    [
+     "Next, step into a Black Death Plague Doctor."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "es": {
+  "title": "Tu vida como Gengis Kan: Del destierro en el río helado al amo del mundo",
+  "intro": "Eres Gengis Kan, aferrando un coágulo de sangre oscura y coagulada en tu diminuto puño de recién nacido. Antes de dar tu primer aliento, la brutal estepa mongola exige tu absoluta supervivencia.",
+  "chapters": [
+   "Apertura en frío",
+   "El nacimiento sangriento",
+   "Abandonado en la estepa",
+   "El collar de madera",
+   "Rescatando a Borte",
+   "Coronado Kan",
+   "La venganza corasmia",
+   "El entierro secreto",
+   "¿Habrías sobrevivido?"
+  ]
+ },
+ "pt": {
+  "title": "Sua Vida Como Gengis Khan: Do Exílio no Rio Congelado ao Mestre do Mundo",
+  "intro": "Você é Gengis Khan, segurando um coágulo de sangue escuro e coagulado em seu pequeno punho de recém-nascido. Antes de dar seu primeiro suspiro, a estepa mongol brutal exige sua sobrevivência absoluta.",
+  "chapters": [
+   "Abertura Fria",
+   "O Nascimento Sanguinolento",
+   "Abandonado na Estepa",
+   "O colar de cangue de madeira",
+   "Resgatando Borte",
+   "Coroado Khagan",
+   "A Vingança Corásmia",
+   "O Sepultamento Secreto",
+   "Você teria sobrevivido?"
+  ]
+ },
+ "hi": {
+  "title": "चंगेज़ खान के रूप में आपका जीवन: जमे हुए नदी के निर्वासन से दुनिया के मालिक तक",
+  "intro": "आप चंगेज़ खान हैं, अपनी नन्हीं नवजात मुट्ठी में खून का एक काला, जमा हुआ थक्का पकड़े हुए। अपनी पहली सांस लेने से पहले ही, क्रूर मंगोलियाई स्टेपी आपकी पूर्ण उत्तरजीवित रहने की मांग करती है।",
+  "chapters": [
+   "कोल्ड ओपन",
+   "रक्त के साथ जन्म",
+   "स्टेपी में परित्यक्त",
+   "लकड़ी का कांगू कॉलर",
+   "बोर्टे को बचाना",
+   "ताजपोशी ख़गान",
+   "ख्वारज्म का बदला",
+   "गुप्त दफ़नाने",
+   "क्या आप जीवित बचते?"
+  ]
+ },
+ "fr": {
+  "title": "Votre vie de Gengis Khan : De l'exil sur une rivière gelée au maître du monde",
+  "intro": "Vous êtes Gengis Khan, serrant un caillot de sang sombre et coagulé dans votre tout petit poing de nouveau-né. Avant même votre premier souffle, la steppe mongole exige votre survie absolue.",
+  "chapters": [
+   "Scène d'ouverture",
+   "La naissance sanglante",
+   "Abandonné dans la steppe",
+   "La cangue en bois",
+   "Le sauvetage de Borte",
+   "Couronné Khagan",
+   "La vengeance du Khwarezm",
+   "L'enterrement secret",
+   "Auriez-vous survécu ?"
+  ]
+ },
+ "de": {
+  "title": "Dein Leben als Dschingis Khan: Vom Exil am gefrorenen Fluss zum Weltherrscher",
+  "intro": "Du bist Dschingis Khan und hältst einen dunklen, geronnenen Blutklumpen in deiner winzigen Neugeborenenfaust. Noch bevor du deinen ersten Atemzug machst, fordert die brutale mongolische Steppe dein absolutes Überleben.",
+  "chapters": [
+   "Kalter Einstieg",
+   "Die blutige Geburt",
+   "Ausgesetzt in der Steppe",
+   "Die Halseisen-Fessel",
+   "Borte retten",
+   "Zum Khagan gekrönt",
+   "Die Rache an Choresm",
+   "Das geheime Begräbnis",
+   "Hättest du überlebt?"
+  ]
+ }
+}
