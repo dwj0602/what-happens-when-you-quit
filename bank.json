@@ -18,5 +18,15 @@
   "asset_id": 935581999,
   "size_mb": 118.3,
   "created_at": "2026-12-24T16:36:51Z"
+ },
+ {
+  "episode": 13,
+  "slug": "victorian-chimney-sweep",
+  "title": "Your Life As a Victorian Chimney Sweep in 1848: Six Years Old and Going Down",
+  "ep_dir": "episodes/ep13-victorian-chimney-sweep",
+  "asset": "ep13-victorian-chimney-sweep.tar.gz",
+  "asset_id": 940828816,
+  "size_mb": 115.2,
+  "created_at": "2026-12-25T13:41:42Z"
  }
 ]

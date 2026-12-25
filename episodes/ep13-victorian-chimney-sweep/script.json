@@ -1,0 +1,459 @@
+{
+ "episode": 13,
+ "slug": "victorian-chimney-sweep",
+ "topic": "a Victorian Chimney Sweep",
+ "title": "Your Life As a Victorian Chimney Sweep in 1848: Six Years Old and Going Down",
+ "short_kicker": "SOLD TO A MASTER SWEEP AT AGE SIX",
+ "next_topic": "Genghis Khan",
+ "shorts": [
+  "c1",
+  "c2",
+  "c4",
+  "c6",
+  "c8"
+ ],
+ "thumb": {
+  "word": "BURIED ALIVE IN SOOT",
+  "badge": "1848 • AGE 6",
+  "archetype": "",
+  "landmark": ""
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Cold Open",
+   "lines": [
+    [
+     "Hot soot blinds your eyes while narrow, pitch-black brick walls press crushing weight against your chest."
+    ],
+    [
+     "You are six years old, you are a Victorian chimney sweep, and your first terrifying descent starts now."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "1848 • AGE 6",
+   "name": "The Sale",
+   "payoff_headline": "SOLD FOR TWO GUINEAS",
+   "short_hook": "Sold away to a brutal master.",
+   "fact": "Climbing boys were often sold by destitute parents to sweeps for two guineas.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "You are a Victorian chimney sweep whose small childhood ends forever inside a damp London cellar."
+    ],
+    [
+     "Your mother signs your indenture papers for two gold sovereigns because the bread basket is empty."
+    ],
+    [
+     "Master Grime smells of cold grease, stale gin, and years of unwashed coal dust."
+    ],
+    [
+     "He strips off your warm coat and hands you a coarse flannel shirt that immediately scratches raw skin."
+    ],
+    [
+     "The apprentice boys crowd the dark cellar corner, their faces permanently stained black by carbon."
+    ],
+    [
+     "You learn your new name quickly: climbing boy, nuisance, or simply property."
+    ],
+    [
+     "A wooden brush handle smacks against the stone floor, signaling the start of your training."
+    ],
+    [
+     "You are forced into a narrow wooden box to practice folding your arms tightly over your head."
+    ],
+    [
+     "Master Grime explains how your tiny ribs must compress to slip down standard flue designs."
+    ],
+    [
+     "Tears carve white streaks through the soot already settling thick upon your cheeks."
+    ],
+    [
+     "You curl into a ball on a sack of sweepings, listening to the London rats scurry outside."
+    ],
+    [
+     "Morning arrives before your eyes adjust, and the heavy iron scraper hits the cold flagstones."
+    ],
+    [
+     "Your tiny bare feet hit the frost-covered cobblestones as you march toward your very first chimney."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "1849 • AGE 7",
+   "name": "The First Climb",
+   "payoff_headline": "INTO THE NINE-INCH FLUE",
+   "short_hook": "First climb into absolute darkness.",
+   "fact": "Many Georgian and Victorian flues measured only nine by fourteen inches.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "As a young Victorian chimney sweep, you face a terrifying nine-inch square brick chimney."
+    ],
+    [
+     "Master Grime shoves you feet-first into the gaping, soot-choked fireplace opening."
+    ],
+    [
+     "Absolute darkness swallows you whole as the walls close in tightly around your shoulders."
+    ],
+    [
+     "Your elbows scrape raw against sharp jutting mortar while you shove your brush upward."
+    ],
+    [
+     "Hot soot rains down your throat, making you cough violently in the oxygen-starved shaft."
+    ],
+    [
+     "There is no room to turn around, no space to breathe deeply, only forward or suffocation."
+    ],
+    [
+     "You wedge your knees against the bricks and hitch your hips upward inch by agonizing inch."
+    ],
+    [
+     "Somewhere miles above, a faint square of grey daylight flickers through the chimney pot."
+    ],
+    [
+     "You push harder with your bleeding toes, ignoring the blinding sting in your red-raw eyes."
+    ],
+    [
+     "A sudden blockage of hardened soot stops your ascent dead in the pitch-black void."
+    ],
+    [
+     "You beat your small fists against the packed coal tar, praying the obstruction gives way."
+    ],
+    [
+     "The walls seem to squeeze your chest flat as panic threatens to steal your final breath."
+    ],
+    [
+     "Then the soot gives way with a roar, and you tumble out onto the freezing rooftop."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "1852 • AGE 10",
+   "name": "The Soot Life",
+   "payoff_headline": "SLEEPING ON SOOT SACKS",
+   "short_hook": "Bathing once a year in May.",
+   "fact": "Chimney sweeps often washed only once a year during the May Day festival.",
+   "fact_at": 5,
+   "lines": [
+    [
+     "Life as a Victorian chimney sweep means your bed is a sack of unwashed soot in a damp cellar."
+    ],
+    [
+     "You wake up each morning with black dust caked so deep into your pores it becomes your skin."
+    ],
+    [
+     "Scabs form on your elbows and knees, only to be torn open again during the next morning climb."
+    ],
+    [
+     "Master Grime feeds you scraps of stale bread and greasy fat tossed into a communal wooden bowl."
+    ],
+    [
+     "You carry heavy bags of carcinogenic soot through wealthy West End squares before dawn breaks."
+    ],
+    [
+     "Passersby pinch their noses and step off the sidewalk to avoid your wretched, filthy stench."
+    ],
+    [
+     "You watch rich children in velvet coats playing with wooden hoops through iron gates."
+    ],
+    [
+     "A burning itch begins to develop in your groin and scrotum, refusing to wash away."
+    ],
+    [
+     "You scratch the raw skin in secret while huddled under damp wool blankets in the dark."
+    ],
+    [
+     "Master Grime laughs when you mention the swelling, telling you it is just part of the trade."
+    ],
+    [
+     "You do not know that chimney sweep's cancer is slowly eating away at your young body."
+    ],
+    [
+     "The church bells strike midnight, and tomorrow's round of narrow flues waits in the dark."
+    ],
+    [
+     "Before you can close your eyes, Master Grime kicks your ribs to check if you are still breathing."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "1856 • AGE 14",
+   "name": "The Stuck Flue",
+   "payoff_headline": "TRAPPED IN THE BRICKWORK",
+   "short_hook": "Trapped headfirst in the chimney.",
+   "fact": "Stuck climbing boys were frequently rescued only after master sweeps built fires below.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "The life of a Victorian chimney sweep hangs by a thread when a narrow flue turns sharply diagonal."
+    ],
+    [
+     "You dive upward into a twisting kitchen chimney, trusting your momentum to carry you through."
+    ],
+    [
+     "Suddenly, a sharp turn traps your hips at an impossible angle against the rough brickwork."
+    ],
+    [
+     "You thrash frantically in the dark, but every movement wedges your body tighter into the trap."
+    ],
+    [
+     "Below you, Master Grime realizes you are stuck and shouts curses up the black shaft."
+    ],
+    [
+     "You scream at the top of your lungs, but the sound absorbs into the thick soot walls."
+    ],
+    [
+     "A wave of suffocating heat rolls up from the hearth as someone lights straw down below."
+    ],
+    [
+     "The master sweep lights a small fire beneath you to force you upward with smoke and terror."
+    ],
+    [
+     "Thick acrid smoke fills your lungs, and black spots dance violently across your burning vision."
+    ],
+    [
+     "You must choose instantly: pass out from carbon monoxide or tear your hips free against the stone."
+    ],
+    [
+     "With one final primal scream of agony, you wrench your bruised pelvis past the narrow bottleneck."
+    ],
+    [
+     "You crash out onto the hearth rug below, vomiting black sludge onto the clean white carpet."
+    ],
+    [
+     "The furious homeowner flings a copper coin at Master Grime while you drag your bleeding legs outside."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "1862 • AGE 20",
+   "name": "Growing Too Large",
+   "payoff_headline": "TOO BIG FOR THE FLUES",
+   "short_hook": "Outgrowing the flues means starvation.",
+   "fact": "The 1864 Chimney Sweepers Regulation Act made employing climbing boys under 21 illegal.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As a seasoned Victorian chimney sweep, your shoulders are now too broad for standard town flues."
+    ],
+    [
+     "Master Grime beats you with a strap because you can no longer wedge into nine-inch chimneys."
+    ],
+    [
+     "You pack your few ragged belongings into a damp bundle and walk out into the London fog."
+    ],
+    [
+     "Reformers are marching through Parliament, demanding absolute bans on child climbing labour."
+    ],
+    [
+     "New mechanical brushes with flexible cane rods are starting to replace boys in wealthy homes."
+    ],
+    [
+     "You wander the foggy docks of the Thames looking for any heavy labor that needs doing."
+    ],
+    [
+     "Foremen turn you away because your stunted height and soot-scarred lungs look sickly."
+    ],
+    [
+     "You sleep beneath the arches of the brick railway viaduct with dozens of other outcasts."
+    ],
+    [
+     "A police constable shines a heavy lantern into your face and orders you to move along."
+    ],
+    [
+     "You rub your aching joints as the winter rain begins to freeze upon your thin coat."
+    ],
+    [
+     "Survival in industrial London requires finding a new trade before the winter frost sets in."
+    ],
+    [
+     "You spot a team of navvies digging a deep sewer trench near the muddy riverbank."
+    ],
+    [
+     "You grab an abandoned iron shovel and step straight into the freezing mud to prove your worth."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "1871 • AGE 29",
+   "name": "The Mechanical Era",
+   "payoff_headline": "MACHINES TAKE OVER",
+   "short_hook": "Sweeping with iron rods and brushes.",
+   "fact": "By the 1870s, mechanical brushes largely superseded child labor despite enforcement gaps.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Life as a former Victorian chimney sweep enters a strange new era of clanking iron rods."
+    ],
+    [
+     "You join a crew of adult sweeps pushing sectional cane brushes up modern factory chimneys."
+    ],
+    [
+     "The work is safer from suffocation, but the pay is miserable and barely buys a crust."
+    ],
+    [
+     "You spin the heavy screw joints together in the soot-blackened basement of a cotton mill."
+    ],
+    [
+     "The mill owner stands over you with a pocket watch, timing your flue-clearing speed."
+    ],
+    [
+     "You push the stiff whalebone brush upward, feeling every twist through your calloused palms."
+    ],
+    [
+     "Soot still settles into the deep wrinkles of your face, marking you as a sweep for life."
+    ],
+    [
+     "Younger men mock your stunted stature and the deep hacking cough that shakes your chest."
+    ],
+    [
+     "You sit on an upturned bucket during lunch, eating dry cheese and cold potato peelings."
+    ],
+    [
+     "The soot cancer on your thigh begins to throb with a dull, persistent, agonizing pain."
+    ],
+    [
+     "You press your dirty hand against your trousers to hide the growing, weeping sore underneath."
+    ],
+    [
+     "The afternoon whistle blows across the smog-choked London skyline, signaling the next boiler."
+    ],
+    [
+     "You grip the iron handle tightly as the supervisor barks the order to clear the main flue."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "1880 • AGE 38",
+   "name": "The London Slums",
+   "payoff_headline": "SURVIVING THE FOG",
+   "short_hook": "Struggling to survive in the slums.",
+   "fact": "Great London smogs in the late 19th century killed thousands with respiratory illnesses.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "As a weathered Victorian chimney sweep in your late thirties, you rent a dank Whitechapel room."
+    ],
+    [
+     "The yellow pea-souper fog rolls off the Thames and fills your chamber with sulfur and coal gas."
+    ],
+    [
+     "You sit by a dying grate fire, clutching a tin mug of watered tea to warm your hands."
+    ],
+    [
+     "Your chest rattles with every breath, sounding like dry leaves crushed inside a tin box."
+    ],
+    [
+     "The tumor on your thigh has broken open through your trousers, staining the coarse fabric dark."
+    ],
+    [
+     "You have no money for a hospital bed, and the workhouse infirmary is a place of certain death."
+    ],
+    [
+     "Street vendors hawk stale pies outside your cracked window through the freezing London gloom."
+    ],
+    [
+     "You patch your threadbare coat with pieces of old burlap sacking salvaged from the yard."
+    ],
+    [
+     "A neighbor knocks on your thin wooden door to share news of another sweep found dead."
+    ],
+    [
+     "You stare at your reflection in the greasy windowpane, barely recognizing the ruined face."
+    ],
+    [
+     "Age has stolen your youth, your health, and every coin you ever managed to earn."
+    ],
+    [
+     "The church clock chimes three in the morning as another coughing fit tears your throat."
+    ],
+    [
+     "You pull the thin blanket higher over your shoulders and wait for the dawn to break."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "1893 • AGE 51",
+   "name": "The Final Ledger",
+   "payoff_headline": "THE LAST CHIMNEY",
+   "short_hook": "Looking back on a brutal life.",
+   "fact": "Many former climbing boys died prematurely from pulmonary disease and soot-induced cancers.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "You are now a forgotten Victorian chimney sweep watching the nineteenth century draw to a close."
+    ],
+    [
+     "Electric lights and steam engines are beginning to transform the sprawling face of London."
+    ],
+    [
+     "Your hands are permanently stained black, a badge of the dark flues that consumed your youth."
+    ],
+    [
+     "You walk slowly along the Thames embankment, leaning heavily on a carved wooden walking stick."
+    ],
+    [
+     "Barges churn the muddy brown water while gulls scream wheeling through the heavy coal smoke."
+    ],
+    [
+     "You survived the narrow nine-inch flues, the beatings, the starvation, and the black lung."
+    ],
+    [
+     "Not many climbing boys made it past forty, but you outlived the brutal trade itself."
+    ],
+    [
+     "A chimney fire flares up in a distant brick townhouse, sending a column of sparks into the night."
+    ],
+    [
+     "You feel a familiar ache in your stunted shoulders as you watch the dark smoke climb."
+    ],
+    [
+     "The ghosts of the master sweeps and the cold cellars whisper to you from the shadows."
+    ],
+    [
+     "You take one final deep breath of London air, tasting the familiar grit of coal and ash."
+    ],
+    [
+     "Your journey through the darkest flues of the Victorian empire is finally at an end."
+    ],
+    [
+     "But across the vast Asian steppe, a blood-stained conqueror is already gathering his horsemen."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT LIFE",
+   "name": "Would you have survived?",
+   "lines": [
+    [
+     "You crawled through the darkest chimneys of the British Empire, trading your childhood for survival. Drop your survival score in the comments below."
+    ],
+    [
+     "Next, step into Genghis Khan."
+    ]
+   ]
+  }
+ ]
+}

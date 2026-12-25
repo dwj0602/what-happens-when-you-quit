@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Tu vida como un deshollinador victoriano en 1848: Seis años y hacia abajo",
+  "intro": "El hollín caliente ciega tus ojos mientras los muros de ladrillo presionan tu pecho. Eres un deshollinador victoriano y tu primer descenso comienza ahora.",
+  "chapters": [
+   "La venta",
+   "El primer ascenso",
+   "La vida de hollín",
+   "El tiro atascado",
+   "Demasiado grande para los conductos",
+   "La era mecánica",
+   "Las chabolas de Londres",
+   "El libro de cuentas final",
+   "¿Habrías sobrevivido?",
+   "Genghis Khan"
+  ]
+ },
+ "pt": {
+  "title": "Sua vida como um limpador de chaminés vitoriano em 1848: Seis anos e descendo",
+  "intro": "A fuligem quente cega seus olhos enquanto as paredes de tijolo esmagam seu peito. Você é um limpador de chaminés vitoriano e sua primeira descida começa agora.",
+  "chapters": [
+   "A venda",
+   "A primeira subida",
+   "A vida de fuligem",
+   "A chaminé entupida",
+   "Grande demais para os dutos",
+   "A era mecânica",
+   "As favelas de Londres",
+   "O balanço final",
+   "Você teria sobrevivido?",
+   "Genghis Khan"
+  ]
+ },
+ "hi": {
+  "title": "1848 में एक विक्टोरियन चिमनी स्वीप के रूप में आपका जीवन: छह साल की उम्र और नीचे जाना",
+  "intro": "गर्म कालिख आपकी आंखें अंधी कर देती है जबकि ईंट की दीवारें आपकी छाती पर दबाव डालती हैं। आप एक विक्टोरियन चिमनी स्वीप हैं और आपकी पहली खतरनाक चढ़ाई अब शुरू होती है।",
+  "chapters": [
+   "बिक्री",
+   "पहली चढ़ाई",
+   "कालिख का जीवन",
+   "फंसी हुई चिमनी",
+   "फ्लू के लिए बहुत बड़े",
+   "यांत्रिक युग",
+   "लंदन की झुग्गियां",
+   "अंतिम बहीखाता",
+   "क्या आप जीवित बचते?",
+   "चंगेज खान"
+  ]
+ },
+ "fr": {
+  "title": "Votre vie de ramoneur victorien en 1848 : Six ans et descente aux enfers",
+  "intro": "La suie chaude aveugle vos yeux tandis que les murs de brique écrasent votre poitrine. Vous êtes un ramoneur victorien et votre première descente commence maintenant.",
+  "chapters": [
+   "La vente",
+   "La première ascension",
+   "La vie de suie",
+   "Le conduit bloqué",
+   "Trop grand pour les conduits",
+   "L'ère mécanique",
+   "Les taudis de Londres",
+   "Le bilan final",
+   "Auriez-vous survécu ?",
+   "Gengis Khan"
+  ]
+ },
+ "de": {
+  "title": "Dein Leben als viktorianischer Schornsteinfeger im Jahr 1848: Mit sechs Jahren nach unten",
+  "intro": "Heißer Ruß blendet deine Augen, während Ziegelwände deine Brust erdrücken. Du bist ein viktorianischer Schornsteinfeger und dein erster Abstieg beginnt jetzt.",
+  "chapters": [
+   "Der Verkauf",
+   "Der erste Aufstieg",
+   "Das Rußleben",
+   "Der verstopfte Kamin",
+   "Zu groß für die Züge",
+   "Das mechanische Zeitalter",
+   "Die Slums von London",
+   "Die letzte Abrechnung",
+   "Hättest du überlebt?",
+   "Dschingis Khan"
+  ]
+ }
+}
