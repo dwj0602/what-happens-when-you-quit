@@ -1,0 +1,387 @@
+{
+ "episode": 15,
+ "slug": "plague-doctor",
+ "topic": "a Black Death Plague Doctor",
+ "title": "Your Life As a Plague Doctor in 1348: 100 Days in the Death Cart Capital",
+ "short_kicker": "PLAGUE DOCTOR 1348",
+ "next_topic": "a Masterless Samurai in 1600 Japan",
+ "shorts": [
+  "c1",
+  "c2",
+  "c4",
+  "c6",
+  "c7"
+ ],
+ "thumb": {
+  "word": "BEAK MASK",
+  "badge": "1348 • AGE 24",
+  "archetype": "",
+  "landmark": ""
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Cold Open",
+   "lines": [
+    [
+     "You grip your cedar cane while the city council begs you to step inside the infected gates."
+    ],
+    [
+     "Real physicians have fled, leaving twenty thousand dying souls to rot in the summer heat."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "1348 • AGE 24",
+   "name": "The Deserted Gate",
+   "payoff_headline": "PHYSICIANS FLEE",
+   "short_hook": "When real doctors fled the city",
+   "fact": "Qualified university doctors fled quarantine zones.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As a young plague doctor in 1348, you watch university physicians pack their horses and gallop away."
+    ],
+    [
+     "Panic grips the cobblestones as the city council scrambles to hire any desperate medical hand."
+    ],
+    [
+     "You sign the high-risk municipal contract with shaking fingers and a purse of silver coins."
+    ],
+    [
+     "Corpses line the cathedral steps while terrified magistrates lock themselves behind iron-studded oak."
+    ],
+    [
+     "You inherit a ghost town where every doorway hides a swollen bubo and a family's final breath."
+    ],
+    [
+     "The town clerk hands you the official parchment authorizing your terrifying new municipal authority."
+    ],
+    [
+     "You step into an abandoned apothecary to assemble the crude instruments of your survival."
+    ],
+    [
+     "Heavy velvet curtains block the sunlight in your freezing, damp rented room above the butcher's."
+    ],
+    [
+     "You boil vinegar on a small iron hearth to sterilize your scalpels and leather gloves."
+    ],
+    [
+     "But before dawn breaks, the church bells begin tolling a frantic double-time for the morning dead."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "1349 • AGE 25",
+   "name": "The Waxed Armor",
+   "payoff_headline": "SUITING UP",
+   "short_hook": "Crafting the terrifying bird mask",
+   "fact": "Beak masks were stuffed with camphor and herbs.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "As a municipal plague doctor, you pull heavy waxed leather over your sweating shoulders to seal your skin."
+    ],
+    [
+     "Thick glass eye-lenses clip into place, fogging instantly with the hot moisture of your nervous breath."
+    ],
+    [
+     "You slide your arms into stiff gauntlets that nothing short of an iron dagger can pierce."
+    ],
+    [
+     "Most importantly, you strap on the iconic leather beak filled with camphor, cloves, and dried rose petals."
+    ],
+    [
+     "The foul stench of putrefying flesh filters through the herbs as you take your first muffled step."
+    ],
+    [
+     "Children point and scream from second-story windows at the faceless leather monster in their street."
+    ],
+    [
+     "You test your wooden pointing stick, ensuring you can examine bodies without skin-to-skin contact."
+    ],
+    [
+     "Every breath sounds hollow inside your enclosed beak like wind howling through an empty tomb."
+    ],
+    [
+     "You check your belt pouch for vinegar-soaked sponges and small bronze instruments of autopsy."
+    ],
+    [
+     "Yet as you turn the corner into Merchant Street, a howling mob blocks your narrow escape."
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "1350 • AGE 26",
+   "name": "Marking the Cross",
+   "payoff_headline": "RED CROSSES",
+   "short_hook": "Painting doom on locked wooden doors",
+   "fact": "Red paint marked infected households for quarantine.",
+   "fact_at": 2,
+   "lines": [
+    [
+     "As a sworn plague doctor, you walk silent, fog-choked alleyways with a bucket of blood-red paint."
+    ],
+    [
+     "You press your wooden pointer against heavy oak doors to check for frantic scratching inside."
+    ],
+    [
+     "When muffled groans answer your knock, you dip a coarse bristle brush into the crimson tin."
+    ],
+    [
+     "You slash a giant red cross across the threshold, sentencing everyone inside to strict quarantine."
+    ],
+    [
+     "Husbands weep through cracks in the timber while you nail heavy wooden planks across their entrance."
+    ],
+    [
+     "No food enters and no living soul leaves until the death cart makes its evening rounds."
+    ],
+    [
+     "You feel the weight of absolute power over life and death in every stroke of red pigment."
+    ],
+    [
+     "A desperate mother throws a silver ring from her window, begging for clean water and bread."
+    ],
+    [
+     "You kick the trinket into the gutter because anything touching that house carries invisible poison."
+    ],
+    [
+     "Suddenly, a heavy ceramic chamber pot smashes onto the cobblestones inches from your leather boots."
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "1351 • AGE 27",
+   "name": "Recording Last Wills",
+   "payoff_headline": "LAST WILLS",
+   "short_hook": "Notarizing wills in dying chambers",
+   "fact": "Plague doctors doubled as legal notaries for the dying.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As an official plague doctor, you sit beside fever-racked merchants to draft their final earthly wishes."
+    ],
+    [
+     "Your gloved fingers scratch ink onto parchment as gasping voices divide up gold and tenements."
+    ],
+    [
+     "Blackened buboes swell beneath the patient's armpits while you witness their shaky final signature."
+    ],
+    [
+     "You press your official wax seal into hot red tallow, sealing fortunes before the scavengers arrive."
+    ],
+    [
+     "Greedy relatives hover outside the shuttered windows, waiting to loot the dying man's silver."
+    ],
+    [
+     "You bar the door with your iron cane, enforcing the dead merchant's exact legal testament."
+    ],
+    [
+     "The air inside the bedchamber grows thick with the sweet, sickening odor of terminal gangrene."
+    ],
+    [
+     "You murmur brief Latin prayers through your herb-stuffed beak as the chest stops rising."
+    ],
+    [
+     "You slice open a bubo with a lancet to drain the black fluid, searching for signs of a miracle."
+    ],
+    [
+     "Instead, a sudden violent pounding echoes from the heavy street door down below."
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "1352 • AGE 28",
+   "name": "Dodging the Riot",
+   "payoff_headline": "MOB ATTACK",
+   "short_hook": "Surviving enraged quarantine riots",
+   "fact": "Citizens often attacked doctors blaming them for poison.",
+   "fact_at": 2,
+   "lines": [
+    [
+     "As an embattled plague doctor, you sprint down twisting alleys while angry citizens hurl cobblestones."
+    ],
+    [
+     "They scream that your mysterious powders and beak masks are spreading the sickness intentionally."
+    ],
+    [
+     "A heavy stone clips your leather shoulder guard, sending a sharp shock down your spine."
+    ],
+    [
+     "You whip out your heavy cedar staff, swinging blindly through the thick cloud of dust and panic."
+    ],
+    [
+     "You duck beneath a wooden cart loaded with bloated corpses as pitchforks flash in the moonlight."
+    ],
+    [
+     "Dilemma: Do you take refuge inside an infected plague house or run toward the open river docks?"
+    ],
+    [
+     "You dive into the pest-house basement, locking the rotting door just as the mob crashes behind you."
+    ],
+    [
+     "Huddled among dozens of groaning patients, you pray the rioters lose your scent in the dark."
+    ],
+    [
+     "Dawn filters through the dirty floorboards, revealing that three people in the basement died overnight."
+    ],
+    [
+     "You climb through a narrow coal chute into the foggy morning air before the mob returns."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "1353 • AGE 29",
+   "name": "The Endless Cart",
+   "payoff_headline": "DEATH CARTS",
+   "short_hook": "Loading endless bodies into carts",
+   "fact": "Gravediggers chanted to collect bodies every hour.",
+   "fact_at": 2,
+   "lines": [
+    [
+     "As a veteran plague doctor, you supervise the midnight gravediggers hauling human stacks to the pits."
+    ],
+    [
+     "Drunk on cheap gin, the drivers chant grim rhymes while tossing naked corpses like split firewood."
+    ],
+    [
+     "You tally the daily toll in your damp leather ledger by the flickering light of a tallow torch."
+    ],
+    [
+     "Two hundred souls yesterday, three hundred today, and the mass graves are overflowing the walls."
+    ],
+    [
+     "You spot a twitching arm beneath a pile of stiff bodies and grab the gravedigger's iron hook."
+    ],
+    [
+     "You drag the half-conscious orphan out of the heap, defying the burial protocol in the mud."
+    ],
+    [
+     "The child's skin burns with raging fire, but her pulse beats a stubborn, frantic rhythm."
+    ],
+    [
+     "You carry her back to your quarantined clinic, risking your own life against city regulations."
+    ],
+    [
+     "For three sleepless nights, you force cold water and willow bark tea down her parched throat."
+    ],
+    [
+     "Yet outside your shutters, the autumn winds shift, carrying an even deadlier wave from the north."
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "1354 • AGE 30",
+   "name": "The Final Patient",
+   "payoff_headline": "TESTING FATE",
+   "short_hook": "Treating the final infected citizen",
+   "fact": "Only a fraction of plague doctors survived the epidemic.",
+   "fact_at": 2,
+   "lines": [
+    [
+     "As a seasoned plague doctor, you stand alone in the grand town hall facing the municipal magistrates."
+    ],
+    [
+     "Only three of your original twenty medical colleagues remain alive inside the fortified city walls."
+    ],
+    [
+     "The chief magistrate falls violently ill on the velvet bench, clutching his neck in sudden agony."
+    ],
+    [
+     "The councilmen step back in horror, turning their pleading, tearful eyes directly toward you."
+    ],
+    [
+     "You step forward, lifting your heavy cedar cane and pulling off your stained leather gauntlets."
+    ],
+    [
+     "You reach out bare-handed to examine the most powerful, terrified man in the dying city."
+    ],
+    [
+     "His skin is burning parchment, his pulse erratic and shallow like a trapped bird's wings."
+    ],
+    [
+     "You apply hot poultices of crushed lilies and dried toad while the council watches in breathless silence."
+    ],
+    [
+     "For forty-eight hours you refuse to sleep, spooning broth into the delirious magistrate's mouth."
+    ],
+    [
+     "Then, on the third morning, the fever breaks in a torrent of sweat and labored breathing."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "1355 • AGE 35",
+   "name": "The Perilous Stipend",
+   "payoff_headline": "COLLECTING GOLD",
+   "short_hook": "Collecting your dangerous city stipend",
+   "fact": "Surviving doctors demanded exorbitant municipal fees.",
+   "fact_at": 2,
+   "lines": [
+    [
+     "As a survivor of the great pestilence, you march into the treasury to collect your hazard stipend."
+    ],
+    [
+     "The city treasurer counts out heavy bags of silver florins across the scarred oak counter."
+    ],
+    [
+     "You earned every single coin through five years of wading through rivers of human decay."
+    ],
+    [
+     "You peel off your waxed leather hood and toss your terrifying bird mask into the roaring fireplace."
+    ],
+    [
+     "Flames consume the camphor and rose herbs, turning centuries of medical superstition into ash."
+    ],
+    [
+     "You walk out into the bright spring sunlight without your wooden cane or your red paint brush."
+    ],
+    [
+     "Citizens bow in fearful respect as you pass the newly reopened taverns and market stalls."
+    ],
+    [
+     "You are a rich man, but every time you cough, cold dread freezes your chest."
+    ],
+    [
+     "You survived the deadliest plague in human history when doctors and kings abandoned their posts."
+    ],
+    [
+     "But across the stormy seas, another warlord is drawing a bloody katana to claim your soul."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT LIFE",
+   "name": "Would you have survived?",
+   "lines": [
+    [
+     "You traded your life for a bag of silver and a rotting city. Would you have survived the beak?"
+    ],
+    [
+     "Next, step into a Masterless Samurai in 1600 Japan."
+    ]
+   ]
+  }
+ ]
+}

@@ -28,5 +28,15 @@
   "asset_id": 941115805,
   "size_mb": 114.5,
   "created_at": "2026-12-25T14:45:15Z"
+ },
+ {
+  "episode": 15,
+  "slug": "plague-doctor",
+  "title": "Your Life As a Plague Doctor in 1348: 100 Days in the Death Cart Capital",
+  "ep_dir": "episodes/ep15-plague-doctor",
+  "asset": "ep15-plague-doctor.tar.gz",
+  "asset_id": 946644836,
+  "size_mb": 98.5,
+  "created_at": "2026-12-26T13:36:34Z"
  }
 ]

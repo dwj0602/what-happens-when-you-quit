@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Tu vida como médico de la peste en 1348",
+  "intro": "Te pones tu bastón de cedro mientras el consejo de la ciudad te ruega que cruces las puertas infectadas.",
+  "chapters": [
+   "La puerta abandonada",
+   "La armadura encerada",
+   "Marcando la cruz",
+   "Registrando testamentos",
+   "Esquivando el motín",
+   "El carro sin fin",
+   "El último paciente",
+   "El estipendio peligroso",
+   "¿Habrías sobrevivido?",
+   "Un samurái sin amo en el Japón de 1600"
+  ]
+ },
+ "pt": {
+  "title": "Sua vida como médico da peste em 1348",
+  "intro": "Você segura sua bengala de cedro enquanto o conselho municipal implora para você entrar nos portões infectados.",
+  "chapters": [
+   "O portão abandonado",
+   "A armadura encerada",
+   "Marcando a cruz",
+   "Registrando testamentos",
+   "Esquivando do motín",
+   "A carroça sem fim",
+   "O último paciente",
+   "O estipendio perigoso",
+   "Você teria sobrevivido?",
+   "Um samurai sem mestre no Japão de 1600"
+  ]
+ },
+ "hi": {
+  "title": "1348 में प्लेग डॉक्टर के रूप में आपका जीवन",
+  "intro": "आप अपनी लकड़ी की छड़ी पकड़ते हैं जबकि नगर परिषद आपसे संक्रमित फाटकों के अंदर जाने की विनती करती है।",
+  "chapters": [
+   "छोड़ा गया फाटक",
+   "मोम लगा कवच",
+   "लाल क्रॉस लगाना",
+   "वसीयत दर्ज करना",
+   "दंगों से बचना",
+   "अंतहीन गाड़ी",
+   "अंतिम रोगी",
+   "खतरनाक वजीफा",
+   "क्या आप जीवित बचते?",
+   "1600 के जापान में एक मालिकहीन समुराई"
+  ]
+ },
+ "fr": {
+  "title": "Votre vie de médecin de la peste en 1348",
+  "intro": "Vous agrippez votre canne de cèdre tandis que le conseil municipal vous supplie de franchir les portes infectées.",
+  "chapters": [
+   "La porte abandonnée",
+   "L'armure cirée",
+   "Marquer la croix",
+   "Enregistrer les testaments",
+   "Esquiver l'émeute",
+   "La charrette sans fin",
+   "Le dernier patient",
+   "L'indemnité périlleuse",
+   "Auriez-vous survécu ?",
+   "Un samouraï sans maître dans le Japon de 1600"
+  ]
+ },
+ "de": {
+  "title": "Dein Leben als Pestdoktor im Jahr 1348",
+  "intro": "Du greifst nach deinem Zedernstock, während der Stadtrat dich anfleht, die infizierten Tore zu betreten.",
+  "chapters": [
+   "Das verlassene Tor",
+   "Die gewachste Rüstung",
+   "Das Setzen des Kreuzes",
+   "Testamente aufzeichnen",
+   "Dem Aufstand entkommen",
+   "Der endlose Karren",
+   "Der letzte Patient",
+   "Das gefährliche Honorar",
+   "Hättest du überlebt?",
+   "Ein herrenloser Samurai im Japan des Jahres 1600"
+  ]
+ }
+}
