@@ -1,0 +1,384 @@
+{
+ "episode": 16,
+ "slug": "masterless-samurai",
+ "topic": "a Masterless Samurai in 1600 Japan",
+ "title": "Your Life As a Masterless Samurai in 1600 Japan: The Last Blade",
+ "short_kicker": "FROM CLAN CASTLE TO RONIN WANDERER",
+ "next_topic": "a Coal Stoker on the Titanic",
+ "shorts": [
+  "c1",
+  "c3",
+  "c5",
+  "c6",
+  "c7"
+ ],
+ "thumb": {
+  "word": "THE LAST BLADE",
+  "badge": "1600 • TOKAIDO",
+  "archetype": "",
+  "landmark": ""
+ },
+ "scenes": [
+  {
+   "id": "intro",
+   "level": 0,
+   "tag": "INTRO",
+   "name": "Cold Open",
+   "lines": [
+    [
+     "Rain lashes the muddy slopes of Sekigahara as your lord's banner falls in the mud."
+    ],
+    [
+     "You are a masterless samurai with two swords, no rice, and nowhere left to run."
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "level": 1,
+   "tag": "1587 • AGE 7",
+   "name": "The Wooden Bokken",
+   "payoff_headline": "TRAINED TO KILL",
+   "short_hook": "Raised inside a proud clan castle.",
+   "fact": "Samurai training began with wooden bokken at age 7.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As a young samurai born into a proud regional clan, your earliest memories smell of cold polished pine and iron armor."
+    ],
+    [
+     "Your father places a heavy wooden bokken into your small hands before you even understand the weight of duty."
+    ],
+    [
+     "Every dawn begins with a thousand barefoot strikes across frost-covered wooden verandas until your palms split and bleed."
+    ],
+    [
+     "You study the lethal geometry of the katana, learning how a single clean stroke can sever a helmet or a limb."
+    ],
+    [
+     "Your instructors drill bushido into your skull until loyalty to your daimyo feels as absolute as the beating of your heart."
+    ],
+    [
+     "You eat cold rice and salted plum in the austere fortress barracks while elders whisper of looming wars across the provinces."
+    ],
+    [
+     "By age fifteen, real steel replaces wood at your hip, marking your formal entry into the bloody service of your lord."
+    ],
+    [
+     "You march behind the clan mon with absolute faith, believing your house will rule the fractured realm for a thousand years."
+    ],
+    [
+     "But the grand armies of Tokugawa Ieyasu are already gathering in the mountain passes to crush every loyalist lord in their path."
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "level": 2,
+   "tag": "1600 • AGE 20",
+   "name": "Sekigahara Mud",
+   "payoff_headline": "YOUR LORD IS DEAD",
+   "short_hook": "Losing everything at Sekigahara.",
+   "fact": "The Battle of Sekigahara lasted just six hours in 1600.",
+   "fact_at": 4,
+   "lines": [
+    [
+     "As a twenty-year-old warrior at Sekigahara, thick morning fog hides the slaughter until arquebus volleys tear through your vanguard."
+    ],
+    [
+     "Mud slicks your straw sandals as you charge up the embankment through screams of dying horses and splintered timber."
+    ],
+    [
+     "Matchlock smoke burns your eyes and coats your throat in bitter sulfur while enemy spearmen thrust from the swirling gray haze."
+    ],
+    [
+     "By midday, the western army shatters, and word reaches your trench that your daimyo has committed seppuku in a burning tent."
+    ],
+    [
+     "Your clan is erased from the land registers in a single afternoon, leaving you stripped of status, castle, and rice stipend."
+    ],
+    [
+     "You unstring your yari spear and tuck your long swords into your dirty sash, becoming an unattached ronin overnight."
+    ],
+    [
+     "The victorious Tokugawa shogunate brands men like you as outlaws and potential rebels across every province you traverse."
+    ],
+    [
+     "You slip away from the battlefield under a crescent moon, dodging samurai patrols hunting for survivors of the defeated faction."
+    ],
+    [
+     "What happens when you walk onto the great Tokaido highway with empty pockets and a bounty on your head?"
+    ]
+   ]
+  },
+  {
+   "id": "c3",
+   "level": 3,
+   "tag": "1603 • AGE 23",
+   "name": "The Tokaido Road",
+   "payoff_headline": "WALKING THE ROAD",
+   "short_hook": "Wandering the Tokaido road.",
+   "fact": "Ronin often worked as umbrella makers or hired guards.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As a wandering ronin on the Tokaido road, you sleep under stone bridges and beg for cold barley from suspicious village priests."
+    ],
+    [
+     "Your lacquered armor is long gone, sold piece by piece in wayside towns just to buy enough millet to stay alive."
+    ],
+    [
+     "You keep your hands close to your guarded tsuka hilt as merchants and pilgrims eye your dual swords with nervous suspicion."
+    ],
+    [
+     "Highway bandits and rival masterless drifters test your blade in muddy rice paddies where no magistrate asks questions."
+    ],
+    [
+     "Your belly aches with chronic hunger, and the winter wind cuts right through your frayed hemp kimono on mountain passes."
+    ],
+    [
+     "You sharpen your katana on river stones by moonlight, terrified that rust will dull the edge when the next challenge comes."
+    ],
+    [
+     "Rumors spread along the highway of wealthy Edo merchants paying top coin for fierce swordsmen to protect their silk warehouses."
+    ],
+    [
+     "You face a split-second choice: sell your sword to rough urban syndicates or starve slowly in the freezing mountain mud."
+    ],
+    [
+     "You choose Edo, turning your back on the ancient code of the provinces to enter the chaotic neon-and-paper capital."
+    ],
+    [
+     "Can a masterless warrior survive the bustling merchant quarters without losing his remaining soul?"
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "level": 4,
+   "tag": "1612 • AGE 32",
+   "name": "Edo Merchant Quarters",
+   "payoff_headline": "GUNS AND RICE",
+   "short_hook": "Hired muscle in booming Edo.",
+   "fact": "Edo grew from a fishing village to a million-person city.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As a hired bodyguard in Edo's booming pleasure quarters, you stand watch outside noisy sake dens filled with wealthy commoners."
+    ],
+    [
+     "The old world of noble clan wars is dead, replaced by a neon-lit world of kabuki theaters, geisha houses, and rising merchant lords."
+    ],
+    [
+     "You break up brawls between arrogant domain retainers and drunken dockworkers using only the flat of your wooden-sheathed blade."
+    ],
+    [
+     "Merchants treat you with casual disrespect, paying you in copper coins while flaunting fortunes greater than fallen daimyo."
+    ],
+    [
+     "Your swords feel increasingly like theatrical props in a peaceful city ruled by iron-fisted shogunate magistrates and spies."
+    ],
+    [
+     "You supplement your meager bodyguard wages by teaching sword forms to wealthy commoner sons who have never seen a battlefield."
+    ],
+    [
+     "A rival duelist from a disgraced northern clan corners you in a narrow alley behind the fish market at midnight."
+    ],
+    [
+     "He draws his blade with a flash of cold moonlight, mocking your drift from noble samurai to common bouncer."
+    ],
+    [
+     "You grip your hilt tightly, knowing the shogunate will execute any ronin who spills blood on the public streets."
+    ],
+    [
+     "Do you kill him and flee into the dark canals, or accept public humiliation to keep your head attached to your neck?"
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "level": 5,
+   "tag": "1625 • AGE 45",
+   "name": "The Ink Brush",
+   "payoff_headline": "SWORD TO BRUSH",
+   "short_hook": "Adapting to peace in Edo.",
+   "fact": "Many ronin became scholars, calligraphers, or bureaucrats.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As a aging masterless samurai in middle-aged Edo, you trade your blood-stained sword guard for an inkstone and calligraphy brushes."
+    ],
+    [
+     "The long decades of peace under the Tokugawa Shogunate mean actual sword fights are now punished by immediate public execution."
+    ],
+    [
+     "You sit in a cramped tatami room teaching young merchants how to read classical Chinese texts and draft trade ledgers."
+    ],
+    [
+     "Your calloused fingers struggle to hold the delicate animal-hair brush after decades of gripping iron sword hilts in combat."
+    ],
+    [
+     "Former warriors crowd the teahouses, bitter and impoverished, drinking cheap sake and boasting about battles they barely survived."
+    ],
+    [
+     "You keep your old katana hanging quietly on the wall, cleaned and oiled every morning despite the thickening dust."
+    ],
+    [
+     "A government official visits your school, offering you a minor civil service post inspecting merchant tax records in the ward."
+    ],
+    [
+     "It is a humiliating descent for a proud warrior whose ancestors charged across provincial battlefields with banners flying."
+    ],
+    [
+     "Do you accept the secure pen-pusher life, or tear up the contract and walk back out into the violent rainy streets?"
+    ],
+    [
+     "You pick up the ink brush, realizing the era of the sword is over and a new world belongs to the literate."
+    ],
+    [
+     "Yet out on the harbor, rumors spread of ronin gathering in secret societies to plot an uprising against the Shogun."
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "level": 6,
+   "tag": "1638 • AGE 58",
+   "name": "Shimabara Smoke",
+   "payoff_headline": "THE FINAL SIEGE",
+   "short_hook": "The final peasant revolt at Shimabara.",
+   "fact": "Over 37,000 rebels died at the siege of Shimabara Castle.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As an aging veteran watching the Shimabara rebellion unfold, you witness the shogunate call upon every available swordsman."
+    ],
+    [
+     "Tens of thousands of starving Christian peasants and masterless ronin have barricaded themselves inside Hara Castle ruins."
+    ],
+    [
+     "The Shogun dispatches Dutch warships to bombard the fortress from the bay while samurai armies surround the stone walls."
+    ],
+    [
+     "You join a regiment of aging ronin, hungry for one last chance to die with honor instead of rotting in an Edo alley."
+    ],
+    [
+     "Cannon fire shatters the ancient masonry, raining jagged rocks and timber down upon the desperate defenders below."
+    ],
+    [
+     "You charge across the drawbridge through a wall of musket smoke, your aging joints screaming with every single stride."
+    ],
+    [
+     "The revolt ends in absolute massacre, with no quarter given to men, women, or children inside the smoking citadel."
+    ],
+    [
+     "You stand knee-deep in ash and seawater among thousands of fallen rebels, realizing your entire generation has been wiped out."
+    ],
+    [
+     "You sheath your blade for the very last time, knowing no more wars will ever break the long peace of Japan."
+    ],
+    [
+     "What legacy remains for a masterless samurai when the entire nation closes its borders to the outside world?"
+    ]
+   ]
+  },
+  {
+   "id": "c7",
+   "level": 7,
+   "tag": "1650 • AGE 70",
+   "name": "The Closed Country",
+   "payoff_headline": "SAKOKU EDICT",
+   "short_hook": "Growing old in locked Japan.",
+   "fact": "Japan's Sakoku isolation policy lasted over 200 years.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "As an old grey-haired pensioner in sakoku-era Japan, you watch foreign ships vanish from the horizon as borders seal forever."
+    ],
+    [
+     "Edo has grown into the largest metropolis on earth, filled with bustling markets, kabuki stages, and quiet wooden temples."
+    ],
+    [
+     "You sit on your porch in the autumn sun, teaching neighborhood children how to fold paper cranes and recite poetry."
+    ],
+    [
+     "Your dual swords rest in a cedar box under your floorboards, gathering dust in a country that has forgotten the taste of blood."
+    ],
+    [
+     "Young samurai walk past your gate wearing pristine armor, practicing choreographed katas for ceremonies rather than real combat."
+    ],
+    [
+     "You close your eyes and still hear the drums of Sekigahara echoing across the misty mountains of your distant youth."
+    ],
+    [
+     "Your breathing grows shallow as the evening chill settles over the quiet alleys of the capital city."
+    ],
+    [
+     "You survived the fall of your clan, the starvation of the Tokaido road, and the brutal peace of the Tokugawa Shogunate."
+    ],
+    [
+     "Your life as a masterless samurai ends not in a blaze of glory on the battlefield, but in quiet, forgotten obscurity."
+    ],
+    [
+     "As your spirit slips away into the quiet Edo night, a very different kind of freezing disaster is unfolding across the freezing ocean."
+    ]
+   ]
+  },
+  {
+   "id": "c8",
+   "level": 8,
+   "tag": "1655 • AGE 75",
+   "name": "The Final Bow",
+   "payoff_headline": "LEGACY OF STEEL",
+   "short_hook": "The final rest of a ronin.",
+   "fact": "Ronin culture later inspired Japan's legendary samurai code tales.",
+   "fact_at": 3,
+   "lines": [
+    [
+     "Your name is never recorded in official shogunate chronicles, lost among tens of thousands of forgotten drifters."
+    ],
+    [
+     "Yet the legend of the masterless samurai lives on in village plays and epic ballads sung by blind traveling musicians."
+    ],
+    [
+     "You endured a world torn apart by civil war and rebuilt into an unyielding cage of absolute peace and order."
+    ],
+    [
+     "Your rusted swords remain in the cedar box, silent witnesses to an age when honor could be bought with blood."
+    ],
+    [
+     "The wooden bokken from your childhood castle has long since rotted into rich black earth beneath the moss."
+    ],
+    [
+     "You drew your weapon in defense of a doomed lord and lived to see your entire universe transformed beyond recognition."
+    ],
+    [
+     "The sakura petals fall softly across your unmarked grave in the temple yard as the wind sweeps down from Mount Fuji."
+    ],
+    [
+     "You survived every storm the Sengoku and Tokugawa eras could throw at a lonely warrior without a master."
+    ],
+    [
+     "And now, your watch in the floating world is finally over."
+    ],
+    [
+     "Step off the peaceful shores of Edo straight into the roaring boiler rooms of an unsinkable ocean liner."
+    ]
+   ]
+  },
+  {
+   "id": "outro",
+   "level": 9,
+   "tag": "NEXT LIFE",
+   "name": "Would you have survived?",
+   "lines": [
+    [
+     "You survived the harshest century in Japanese history with two swords and zero fear. Drop your survival score in the comments."
+    ],
+    [
+     "Next, step into a Coal Stoker on the Titanic."
+    ]
+   ]
+  }
+ ]
+}

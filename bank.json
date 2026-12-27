@@ -38,5 +38,15 @@
   "asset_id": 946644836,
   "size_mb": 98.5,
   "created_at": "2026-12-26T13:36:34Z"
+ },
+ {
+  "episode": 16,
+  "slug": "masterless-samurai",
+  "title": "Your Life As a Masterless Samurai in 1600 Japan: The Last Blade",
+  "ep_dir": "episodes/ep16-masterless-samurai",
+  "asset": "ep16-masterless-samurai.tar.gz",
+  "asset_id": 952304010,
+  "size_mb": 112.6,
+  "created_at": "2026-12-27T13:07:21Z"
  }
 ]

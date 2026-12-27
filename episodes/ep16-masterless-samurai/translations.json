@@ -1,0 +1,82 @@
+{
+ "es": {
+  "title": "Tu vida como samurái sin señor en el Japón de 1600",
+  "intro": "La lluvia azota las laderas de Sekigahara mientras el estandarte de tu señor cae en el barro. Eres un samurái sin amo con dos espadas, sin arroz y sin ningún lugar adonde huir.",
+  "chapters": [
+   "El bokken de madera",
+   "El barro de Sekigahara",
+   "El camino del Tokaido",
+   "Los barrios mercantes de Edo",
+   "El pincel de tinta",
+   "El humo de Shimabara",
+   "El país cerrado",
+   "El último adiós",
+   "¿Habrías sobrevivido?",
+   "Siguiente vida"
+  ]
+ },
+ "pt": {
+  "title": "A sua vida como um samurai sem mestre no Japão de 1600",
+  "intro": "A chuva açoita as encostas de Sekigahara enquanto o estandarte do seu lorde cai na lama. Você é um samurai sem mestre com duas espadas, sem arroz e sem para onde fugir.",
+  "chapters": [
+   "O bokken de madeira",
+   "A lama de Sekigahara",
+   "A estrada de Tokaido",
+   "Os bairros mercantes de Edo",
+   "O pincel de tinta",
+   "A fumaça de Shimabara",
+   "O país fechado",
+   "A última reverência",
+   "Você teria sobrevivido?",
+   "Próxima vida"
+  ]
+ },
+ "hi": {
+  "title": "1600 के जापान में एक मालिकहीन समुराई के रूप में आपका जीवन",
+  "intro": "सेकिगाहारा की ढलानों पर बारिश हो रही है और आपके भगवान का झंडा कीचड़ में गिर जाता है। आप दो तलवारों और बिना चावल के एक मास्टरलेस समुराई हैं।",
+  "chapters": [
+   "लकड़ी का बोक्केन",
+   "सेकिगाहारा का कीचड़",
+   "टोकाइदो सड़क",
+   "एदो व्यापारी क्वार्टर",
+   "स्याही का ब्रश",
+   "शिमाबारा का धुआं",
+   "बंद देश",
+   "अंतिम नमन",
+   "क्या आप जीवित बचते?",
+   "अगला जीवन"
+  ]
+ },
+ "fr": {
+  "title": "Votre vie de samouraï sans maître dans le Japon de 1600",
+  "intro": "La pluie fouette les pentes de Sekigahara alors que l'étendard de votre seigneur tombe dans la boue. Vous êtes un rônin sans maître avec deux épées et aucun riz.",
+  "chapters": [
+   "Le bokken en bois",
+   "La boue de Sekigahara",
+   "La route du Tokaido",
+   "Les quartiers marchands d'Edo",
+   "Le pinceau d'encre",
+   "La fumée de Shimabara",
+   "Le pays fermé",
+   "Le dernier salut",
+   "Auriez-vous survécu ?",
+   "Prochaine vie"
+  ]
+ },
+ "de": {
+  "title": "Dein Leben als herrenloser Samurai im Japan des Jahres 1600",
+  "intro": "Regen peitscht über die Hänge von Sekigahara, während das Banner deines Herrn in den Schlamm sinkt. Du bist ein herrenloser Samurai mit zwei Schwertern.",
+  "chapters": [
+   "Das Holzschwert",
+   "Sekigahara-Schlamm",
+   "Die Tokaido-Straße",
+   "Edo-Handelsviertel",
+   "Der Tuschepinsel",
+   "Shimabara-Rauch",
+   "Das geschlossene Land",
+   "Der letzte Verbeugung",
+   "Hättest du überlebt?",
+   "Nächstes Leben"
+  ]
+ }
+}
