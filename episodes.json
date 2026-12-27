@@ -97,5 +97,14 @@
   "publish_at_local": "Mon Dec 28 2026 03:00 PM ET",
   "duration_s": 661.0,
   "created_at": "2026-12-25T16:36:55Z"
+ },
+ {
+  "episode": 12,
+  "slug": "roman-gladiator",
+  "title": "Your Life As a Roman Gladiator: 10 Years to Freedom",
+  "publish_at": "2026-12-30T20:00:00Z",
+  "publish_at_local": "Wed Dec 30 2026 03:00 PM ET",
+  "duration_s": 667.1,
+  "created_at": "2026-12-27T16:12:13Z"
  }
 ]
