@@ -106,5 +106,14 @@
   "publish_at_local": "Wed Dec 30 2026 03:00 PM ET",
   "duration_s": 667.1,
   "created_at": "2026-12-27T16:12:13Z"
+ },
+ {
+  "episode": 13,
+  "slug": "victorian-chimney-sweep",
+  "title": "Your Life As a Victorian Chimney Sweep in 1848: Six Years Old and Going Down",
+  "publish_at": "2027-01-01T20:00:00Z",
+  "publish_at_local": "Fri Jan 01 2027 03:00 PM ET",
+  "duration_s": 673.5,
+  "created_at": "2026-12-29T17:27:40Z"
  }
 ]
